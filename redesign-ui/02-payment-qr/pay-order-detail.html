@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi tiết đơn hàng & Thanh toán QR — Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+        <a href="../06-dashboard-qa/dash-student.html" class="btn btn-outline btn-sm">Quay lại tổng quan</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container container-narrow flex flex-col gap-6">
+      <!-- State switcher for QA -->
+      <div class="alert alert-info items-center justify-between flex-wrap">
+        <span class="text-sm"><strong>Mô phỏng trạng thái đơn hàng:</strong></span>
+        <div class="tabs-list" id="orderStateTabs">
+          <button class="tab-btn active" data-state="pending_qr">QR Auto + Timer</button>
+          <button class="tab-btn" data-state="pending_bank">Chuyển khoản</button>
+          <button class="tab-btn" data-state="confirmed">Đã xác nhận</button>
+          <button class="tab-btn" data-state="rejected">Từ chối</button>
+          <button class="tab-btn" data-state="refunded">Hoàn tiền</button>
+        </div>
+      </div>
+
+      <div class="flex justify-between items-start flex-wrap gap-3">
+        <div>
+          <h1 class="h1 font-mono">Đơn hàng PO20260813-0225</h1>
+          <p class="text-secondary">Kế toán thuế thực hành trên chứng từ thật</p>
+        </div>
+        <span id="statusBadge" class="badge badge-warning">Đang chờ quét mã QR</span>
+      </div>
+
+      <!-- Dynamic state container -->
+      <div id="stateContainer"></div>
+
+      <!-- Order Summary -->
+      <section class="card">
+        <div class="card-header flex justify-between items-center">
+          <h2 class="h3">Thông tin đơn hàng</h2>
+          <a href="../03-invoice/inv-vat-form.html" class="btn btn-outline btn-sm">Yêu cầu hóa đơn VAT</a>
+        </div>
+        <div class="card-body flex flex-col gap-3 text-sm">
+          <div class="flex justify-between"><span class="text-secondary">Số tiền</span><span class="font-bold font-mono">2.490.000 ₫</span></div>
+          <div class="flex justify-between"><span class="text-secondary">Hình thức</span><span id="payMethodLabel">VietQR Tự động</span></div>
+          <div class="flex justify-between items-center">
+            <span class="text-secondary">Nội dung chuyển khoản</span>
+            <div class="flex items-center gap-2">
+              <strong class="font-mono">PO20260813-0225</strong>
+              <button class="btn btn-outline btn-sm" data-copy="PO20260813-0225">Sao chép</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="../01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="../01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="../01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="../01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="../01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="../04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="../02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="../03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="../05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="../06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="../06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="../INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="../01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="../01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="../01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+  <script>
+    const container = document.getElementById('stateContainer');
+    const badge = document.getElementById('statusBadge');
+    const methodLabel = document.getElementById('payMethodLabel');
+    let activeTimer = null;
+
+    const qrSvg = `
+      <svg viewBox="0 0 120 120" width="180" height="180" style="background:#fff;padding:10px;border-radius:12px;border:1px solid #e2e8f0;margin-inline:auto;">
+        <rect x="8" y="8" width="32" height="32" fill="none" stroke="#0f172a" stroke-width="6"/><rect x="18" y="18" width="12" height="12" fill="#0f172a"/>
+        <rect x="80" y="8" width="32" height="32" fill="none" stroke="#0f172a" stroke-width="6"/><rect x="90" y="18" width="12" height="12" fill="#0f172a"/>
+        <rect x="8" y="80" width="32" height="32" fill="none" stroke="#0f172a" stroke-width="6"/><rect x="18" y="90" width="12" height="12" fill="#0f172a"/>
+        <path d="M50 10h8v8h-8zm12 0h8v16h-8zm-12 16h8v12h-8zm12 12h16v8H62zM10 50h16v8H10zm24 0h16v8H34zm24 0h12v16H58zm20 0h12v8H78zm18 0h14v12H96zM50 72h16v8H50zm24 6h12v14H74zm18 6h18v12H92zM50 92h14v18H50zm20 10h16v8H70z" fill="#1d4ed8"/>
+      </svg>`;
+
+    function renderState(state) {
+      if (activeTimer) clearInterval(activeTimer);
+      if (state === 'pending_qr') {
+        badge.className = 'badge badge-warning';
+        badge.textContent = 'Đang chờ quét mã QR';
+        methodLabel.textContent = 'VietQR Tự động';
+        container.innerHTML = `
+          <div class="card" style="border-color:var(--primary-border);">
+            <div class="card-body grid grid-2 items-center" style="gap:2rem;">
+              <div class="flex flex-col gap-3" style="text-align:center;">
+                ${qrSvg}
+                <div class="text-xs text-muted">Hỗ trợ mọi ứng dụng Ngân hàng & Ví MoMo/ZaloPay</div>
+              </div>
+              <div class="flex flex-col gap-4">
+                <div class="flex justify-between items-center">
+                  <span class="text-sm text-secondary">Thời gian giữ mã</span>
+                  <span id="qrTimer" class="font-bold font-mono text-primary-color" style="font-size:1.375rem;">15:00</span>
+                </div>
+                <div class="alert alert-info text-xs">
+                  <span>🔄 Đang tự động kiểm tra giao dịch mỗi 5 giây...</span>
+                </div>
+                <div class="flex flex-col gap-2 text-sm">
+                  <div class="flex justify-between"><span class="text-muted">Ngân hàng</span><strong>Vietcombank (Demo)</strong></div>
+                  <div class="flex justify-between"><span class="text-muted">Số tài khoản</span><strong>0000000000</strong></div>
+                  <div class="flex justify-between"><span class="text-muted">Chủ TK</span><strong>CTK CGKT DEMO</strong></div>
+                </div>
+                <button class="btn btn-primary btn-sm" onclick="renderState('confirmed'); CGKT.toast('Thanh toán thành công! Khóa học đã mở.');">Mô phỏng: Đã chuyển khoản thành công</button>
+              </div>
+            </div>
+          </div>`;
+        activeTimer = CGKT.startTimer(document.getElementById('qrTimer'), 900, () => {
+          CGKT.toast('Mã QR đã hết hạn, vui lòng tạo mã mới.');
+        });
+      } else if (state === 'pending_bank') {
+        badge.className = 'badge badge-warning';
+        badge.textContent = 'Chờ xác nhận chuyển khoản';
+        methodLabel.textContent = 'Chuyển khoản ngân hàng';
+        container.innerHTML = `
+          <div class="card">
+            <div class="card-body flex flex-col gap-3">
+              <div class="alert alert-warning">Vui lòng chuyển khoản đúng số tiền và nội dung <strong>PO20260813-0225</strong>. Hệ thống sẽ kích hoạt trong vòng 24 giờ.</div>
+              <div class="flex justify-between text-sm"><span>Ngân hàng</span><strong>Ngân hàng Demo</strong></div>
+              <div class="flex justify-between text-sm"><span>Số tài khoản</span><strong class="font-mono">0000000000</strong></div>
+              <div class="flex justify-between text-sm"><span>Chủ tài khoản</span><strong>CTK CGKT DEMO</strong></div>
+            </div>
+          </div>`;
+      } else if (state === 'confirmed') {
+        badge.className = 'badge badge-success';
+        badge.textContent = 'Đã xác nhận';
+        container.innerHTML = `
+          <div class="alert alert-success items-center justify-between flex-wrap">
+            <div><strong>Thanh toán thành công!</strong> Khóa học đã được mở khóa trong tài khoản của bạn.</div>
+            <div class="flex gap-2">
+              <a href="../03-invoice/inv-pdf-template.html" class="btn btn-outline btn-sm">Xem hóa đơn</a>
+              <a href="../04-learning-quiz/learn-player.html" class="btn btn-primary btn-sm">Vào học ngay →</a>
+            </div>
+          </div>`;
+      } else if (state === 'rejected') {
+        badge.className = 'badge badge-danger';
+        badge.textContent = 'Bị từ chối';
+        container.innerHTML = `
+          <div class="alert alert-danger">
+            <div><strong>Đơn hàng bị từ chối:</strong> Không nhận được khoản thanh toán hợp lệ sau thời gian quy định. Vui lòng tạo đơn mới hoặc liên hệ hỗ trợ.</div>
+          </div>`;
+      } else if (state === 'refunded') {
+        badge.className = 'badge badge-neutral';
+        badge.textContent = 'Đã hoàn tiền';
+        container.innerHTML = `
+          <div class="alert alert-info">
+            <div><strong>Đã hoàn tiền:</strong> Số tiền 2.490.000 ₫ đã được hoàn về tài khoản nguồn của bạn theo yêu cầu.</div>
+          </div>`;
+      }
+    }
+
+    document.querySelectorAll('#orderStateTabs .tab-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('#orderStateTabs .tab-btn').forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+        renderState(b.dataset.state);
+      });
+    });
+    renderState('pending_qr');
+  </script>
+</body>
+</html>

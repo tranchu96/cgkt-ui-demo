@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yêu cầu xuất hóa đơn VAT — Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+        <a href="../02-payment-qr/pay-order-detail.html" class="btn btn-outline btn-sm">Quay lại đơn hàng</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container container-narrow flex flex-col gap-6">
+      <div>
+        <span class="badge badge-primary">DS-03 · Hóa đơn điện tử</span>
+        <h1 class="h1" style="margin-top:0.5rem;">Thông tin xuất hóa đơn GTGT</h1>
+        <p class="text-secondary">Áp dụng cho đơn hàng <strong class="font-mono">PO20260805-0176</strong> · Số tiền: <strong class="font-mono">2.490.000 ₫</strong></p>
+      </div>
+
+      <div class="card">
+        <form class="card-body flex flex-col gap-5" onsubmit="event.preventDefault(); CGKT.toast('Đã lưu thông tin xuất hóa đơn VAT!');">
+          <div class="form-group">
+            <label class="label">Đối tượng nhận hóa đơn</label>
+            <div class="tabs-list" id="vatTypeTabs">
+              <button type="button" class="tab-btn active" data-type="company">Doanh nghiệp / Tổ chức</button>
+              <button type="button" class="tab-btn" data-type="personal">Cá nhân</button>
+            </div>
+          </div>
+
+          <div id="companyFields" class="flex flex-col gap-4">
+            <div class="grid grid-2">
+              <div class="form-group">
+                <label class="label">Mã số thuế (MST) *</label>
+                <input class="input font-mono" required value="0108912345" placeholder="10 hoặc 13 chữ số" />
+              </div>
+              <div class="form-group">
+                <label class="label">Tên đơn vị / Công ty *</label>
+                <input class="input" required value="Công ty TNHH Dịch vụ Kế toán Minh Tâm" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="label">Địa chỉ trên giấy phép kinh doanh *</label>
+              <input class="input" required value="Số 45 Duy Tân, Cầu Giấy, Hà Nội" />
+            </div>
+          </div>
+
+          <div id="personalFields" class="flex flex-col gap-4" style="display:none;">
+            <div class="form-group">
+              <label class="label">Họ và tên người mua *</label>
+              <input class="input" placeholder="Nguyễn Thị Minh Anh" />
+            </div>
+            <div class="form-group">
+              <label class="label">Số CCCD (không bắt buộc)</label>
+              <input class="input font-mono" placeholder="001199001234" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="label">Email nhận hóa đơn điện tử *</label>
+            <input class="input" type="email" required value="ketoan@minhtam.vn" />
+          </div>
+
+          <div class="flex gap-3">
+            <button type="submit" class="btn btn-primary">Gửi yêu cầu xuất hóa đơn</button>
+            <a href="inv-pdf-template.html" class="btn btn-outline">Xem trước mẫu PDF →</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="../01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="../01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="../01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="../01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="../01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="../04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="../02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="../03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="../05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="../06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="../06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="../INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="../01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="../01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="../01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+  <script>
+    const cFields = document.getElementById('companyFields');
+    const pFields = document.getElementById('personalFields');
+    document.querySelectorAll('#vatTypeTabs .tab-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('#vatTypeTabs .tab-btn').forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+        const isCo = b.dataset.type === 'company';
+        cFields.style.display = isCo ? 'flex' : 'none';
+        pFields.style.display = isCo ? 'none' : 'flex';
+      });
+    });
+  </script>
+</body>
+</html>

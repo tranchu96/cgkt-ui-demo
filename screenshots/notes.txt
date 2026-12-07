@@ -1,0 +1,71 @@
+Tester screenshot notes — design-handoff current-ui snapshot
+Captured: 2026-08-13, against local dev stack at http://cgkt.test (NOT production)
+Method: playwright-core driving the machine's cached Chromium (ToolSearch /
+mcp__claude-in-chrome__* browser tools were not available in this agent
+session, so screenshots were taken via a throwaway Node/Playwright script
+instead of the chrome extension — same rendered output, different tooling).
+Fixture accounts used (dev/staging seeder Modules\Core\Database\Seeders\CoreDatabaseSeeder,
+password Password123! for all): admin.test@cgkt.local (admin),
+hocvien.dahoc@cgkt.local (student, owns courses 18 + 21), hocvien.moi@cgkt.local
+(student, owns courses 18/19/20/24, has a fresh/failed quiz attempt). No real
+student PII or production credentials were used.
+
+=== Vietnamese UI strings worth double-checking spelling on ===
+- "Đơn hàng đã được ghi nhận, đang chờ xác nhận" (pay-order-pending-bank)
+- "Vui lòng chuyển khoản đúng nội dung bên dưới..." (pay-order-pending-bank)
+- "Đơn hàng đã bị từ chối" / "Không thấy giao dịch chuyển khoản sau 24h" (pay-order-rejected)
+- "Chưa đạt yêu cầu" / "Điểm số: 0/100 (cần ≥ 60 để đạt)" (learn-quiz-fail)
+- "Đạt yêu cầu" / "Điểm số: 100/100 (≥ 60 — đạt)" (learn-quiz-pass, exam-result — note
+  the two screens phrase the passing threshold slightly differently: "cần ≥ 60 để đạt"
+  vs "≥ 60 — đạt" — flag to design/copy review, may just be two different components)
+- "Bài học này chưa có video" (empty-state placeholder, learn-quiz screen — lesson 2
+  has no video attached in fixture data)
+- "Trợ lý hỗ trợ" / "Trợ lý AI KHÔNG xác nhận thanh toán, hoàn tiền, hoặc cấp/thu
+  quyền truy cập khóa học" (dash-support disclaimer banner)
+- "3 đơn chuyển khoản đang chờ chị xác nhận" (admin-home banner — informal "chị"
+  pronoun, product copy addresses the store owner directly)
+
+=== Flagged for masking (per prompt instruction, PNG not redacted by tester) ===
+- pay-order-pending-bank-desktop.png shows a bank transfer info block (Ngân hàng /
+  Số tài khoản / Chủ tài khoản). This is CLEARLY placeholder/demo data already
+  ("Ngân hàng Demo", STK "0000000000", CTK "CGKT DEMO") per backend
+  Modules/Payment/config/config.php default — not a real bank account — but
+  flagging anyway since the prompt asked to flag any STK shown. No masking
+  strictly required since it's not real-looking, but frontend agent may still
+  want to visually mark it as placeholder in the HTML export for clarity.
+
+=== Gaps / screens that don't exist as distinct states (informational — frontend
+    agent owns GAPS.md, this is just what I observed while capturing) ===
+- pay-order-pending-qr: no order in current dev DB is in qr_auto + pending state
+  (only qr_auto orders present are id=8 rejected and id=3 confirmed). Skipped —
+  did not fabricate. The pending-bank screen and the confirmed/rejected screens
+  cover the other 3 order-state variants.
+- exam-confirm: submitting the final test goes straight from "Nộp bài" click to
+  the graded result — no intermediate confirm modal exists.
+- exam-timeout: no visible countdown/timer anywhere in the exam runner UI.
+- qa-offline: no offline/service-worker screen exists.
+- inv-vat-form: grepped frontend for MST/VAT form fields, found nothing (matches
+  CLAUDE.md's known gap — Product/Offer/Entitlement + real VAT invoicing not
+  built yet).
+- inv-pdf-template: the "Hóa đơn (PDF)" button on /admin/students/[id] triggers a
+  direct file download (blob), not a navigable/previewable page — could not
+  screenshot a rendered preview. Backend HTML/PDF template would need to be
+  pulled from source by the frontend/backend agent instead.
+- qa-404: this is Next.js's built-in default not-found page (English "404 This
+  page could not be found", no custom Vietnamese copy) — no app/not-found.tsx
+  exists in the repo.
+
+=== Other notes ===
+- admin-orders-desktop.png is a very tall full-page capture (~100+ rows, mostly
+  "Load Test User N" seed/load-test data from prior k6 runs, not curated demo
+  data) — full page height ended up ~6700px. Content is real UI, just long.
+- learn-player / learn-quiz / learn-gating / exam-runner / exam-result all came
+  from the same fixture course (id=18, "Nguyên lý kế toán từ con số 0") to keep
+  a consistent story: learn-player shows curriculum with a locked lesson
+  (gating) and an already-passed quiz lesson; learn-quiz/-pass/-fail were
+  produced by actually answering the "Bài 2" quiz right and wrong in the
+  browser; exam-runner/exam-result required marking "Bài 1" as complete first
+  (dev DB write via the app's own "Hoàn thành bài học" button, not a direct DB
+  mutation) so the final test would unlock.
+- Screens not explicitly requiring mobile per the prompt (acc-*, auth-verify-email,
+  admin-*, inv-*, exam-*, pay-*) were only captured at 1440x900 desktop.

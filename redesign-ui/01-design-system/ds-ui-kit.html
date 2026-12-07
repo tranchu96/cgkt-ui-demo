@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Kit — Chị Gái Kế Toán (CGKT)</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+      <nav class="nav-links">
+        <a href="p-home.html" class="nav-link">Trang chủ</a>
+        <a href="p-khoa-hoc-list.html" class="nav-link">Khóa học</a>
+        <a href="ds-ui-kit.html" class="nav-link active">UI Kit</a>
+        <a href="../tokens/tokens.html" class="nav-link">Tokens</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+        <a href="../INDEX.html" class="btn btn-ghost btn-sm">Hub tổng</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container flex flex-col gap-8">
+      <div>
+        <span class="badge badge-primary">DS-01 · Component Library</span>
+        <h1 class="h1" style="margin-top:0.5rem;">CGKT UI Kit</h1>
+        <p class="text-secondary">Thư viện component chuẩn hóa cho toàn bộ 6 gói giao diện.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <section class="card">
+          <div class="card-header"><h2 class="h3">Buttons</h2></div>
+          <div class="card-body flex flex-wrap gap-3">
+            <button class="btn btn-primary" onclick="CGKT.toast('Primary button clicked')">Primary</button>
+            <button class="btn btn-secondary">Secondary</button>
+            <button class="btn btn-outline">Outline</button>
+            <button class="btn btn-ghost">Ghost</button>
+            <button class="btn btn-destructive">Destructive</button>
+            <button class="btn btn-primary" disabled>Disabled</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header"><h2 class="h3">Badges & Progress</h2></div>
+          <div class="card-body flex flex-col gap-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="badge badge-primary">Đang học</span>
+              <span class="badge badge-success">Đã xác nhận</span>
+              <span class="badge badge-warning">Chờ thanh toán</span>
+              <span class="badge badge-danger">Từ chối</span>
+              <span class="badge badge-neutral">Hoàn tiền</span>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-muted" style="margin-bottom:0.375rem;">
+                <span>Tiến độ khóa học</span><span>83%</span>
+              </div>
+              <div class="progress"><div class="progress-bar" style="width:83%;"></div></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="card-header"><h2 class="h3">Alerts</h2></div>
+        <div class="card-body flex flex-col gap-3">
+          <div class="alert alert-info"><strong>Thông tin:</strong> Hệ thống tự động xác nhận đơn hàng trong 30 giây sau khi chuyển khoản QR.</div>
+          <div class="alert alert-success"><strong>Thành công:</strong> Bạn đã đạt 90% bài kiểm tra cuối khóa và đủ điều kiện nhận chứng chỉ.</div>
+          <div class="alert alert-warning"><strong>Lưu ý:</strong> Mã QR sẽ hết hạn sau 15 phút. Vui lòng không tắt trình duyệt khi đang thanh toán.</div>
+          <div class="alert alert-danger"><strong>Lỗi:</strong> Thời gian làm bài đã hết, hệ thống đã tự động lưu các câu bạn đã chọn.</div>
+        </div>
+      </section>
+
+      <div class="grid grid-2">
+        <section class="card">
+          <div class="card-header"><h2 class="h3">Form Controls</h2></div>
+          <div class="card-body flex flex-col gap-4">
+            <div class="form-group">
+              <label class="label">Họ và tên</label>
+              <input class="input" type="text" placeholder="Nguyễn Thị Minh Anh" />
+            </div>
+            <div class="form-group">
+              <label class="label">Loại hóa đơn</label>
+              <select class="select">
+                <option>Cá nhân</option>
+                <option>Doanh nghiệp (Xuất VAT)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="label">Ghi chú</label>
+              <textarea class="textarea" placeholder="Nhập nội dung cần hỗ trợ..."></textarea>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header"><h2 class="h3">Tabs & Modal Demo</h2></div>
+          <div class="card-body flex flex-col gap-4" data-tab-group>
+            <div class="tabs-list">
+              <button class="tab-btn active" data-tab-target="t1">Tổng quan</button>
+              <button class="tab-btn" data-tab-target="t2">Chứng từ</button>
+              <button class="tab-btn" data-tab-target="t3">Hỏi đáp</button>
+            </div>
+            <div class="tab-panel active text-sm text-secondary" data-tab-panel="t1">Nội dung tab Tổng quan: Học viên thực hành trực tiếp trên bộ chứng từ doanh nghiệp thực tế.</div>
+            <div class="tab-panel text-sm text-secondary" data-tab-panel="t2">Nội dung tab Chứng từ: Bao gồm hóa đơn GTGT, phiếu thu/chi, sổ phụ ngân hàng.</div>
+            <div class="tab-panel text-sm text-secondary" data-tab-panel="t3">Nội dung tab Hỏi đáp: Giải đáp 1-1 cùng Chị Gái Kế Toán.</div>
+            <div>
+              <button class="btn btn-primary" data-modal-open="demoModal">Mở Modal xác nhận</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="demoModal">
+    <div class="modal">
+      <div class="card-header flex justify-between items-center">
+        <h3 class="h4">Xác nhận thao tác</h3>
+        <button class="btn btn-ghost btn-sm" data-modal-close>✕</button>
+      </div>
+      <div class="card-body text-sm text-secondary">Đây là thành phần Modal chuẩn của hệ thống CGKT. Hỗ trợ đóng bằng phím Escape hoặc click nền.</div>
+      <div class="card-footer flex justify-end gap-2">
+        <button class="btn btn-outline btn-sm" data-modal-close>Đóng</button>
+        <button class="btn btn-primary btn-sm" data-modal-close onclick="CGKT.toast('Đã xác nhận!')">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="../01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="../01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="../01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="../01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="../01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="../04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="../02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="../03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="../05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="../06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="../06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="../INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="../01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="../01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="../01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

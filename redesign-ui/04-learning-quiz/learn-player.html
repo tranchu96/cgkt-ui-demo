@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học tập: Nguyên lý kế toán từ con số 0 — Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../06-dashboard-qa/dash-student.html" class="brand"><span class="brand-mark">CK</span><span>Nguyên lý kế toán từ con số 0</span></a>
+      <div class="nav-actions">
+        <span class="badge badge-primary">Tiến độ: 5/6 bài (83%)</span>
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+        <a href="../06-dashboard-qa/dash-student.html" class="btn btn-outline btn-sm">Thoát lớp</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container learning-layout">
+      <!-- Curriculum Sidebar -->
+      <aside class="card" style="position:sticky;top:88px;">
+        <div class="card-header">
+          <div class="flex justify-between items-center" style="margin-bottom:0.5rem;">
+            <span class="font-semibold text-sm">Nội dung khóa học</span>
+            <span class="text-xs text-muted">83%</span>
+          </div>
+          <div class="progress"><div class="progress-bar" style="width:83%;"></div></div>
+        </div>
+        <div class="card-body flex flex-col gap-3" style="padding:1rem;">
+          <div class="text-xs font-semibold text-muted" style="text-transform:uppercase;">Chương 1: Nhập môn kế toán</div>
+          <div class="curriculum-item active"><span>▶</span><div><div>Bài 1: Giới thiệu ngành kế toán</div><div class="text-xs text-muted">15:20 · Đang học</div></div></div>
+          <div class="curriculum-item locked" title="Hoàn thành Bài 1 để mở khóa"><span>🔒</span><div><div>Bài 2: Nguyên lý ghi sổ kép</div><div class="text-xs text-muted">Cần hoàn thành bài trước</div></div></div>
+          <div class="curriculum-item"><span>✅</span><div><div>Bài 3: Tài khoản kế toán & định khoản</div><div class="text-xs text-success">Đã hoàn thành</div></div></div>
+
+          <div class="text-xs font-semibold text-muted" style="text-transform:uppercase;margin-top:0.5rem;">Chương 2: Ghi sổ & BCTC</div>
+          <div class="curriculum-item"><span>✅</span><div><div>Bài 4: Chứng từ kế toán</div><div class="text-xs text-success">Đã hoàn thành</div></div></div>
+          <div class="curriculum-item"><span>✅</span><div><div>Bài 5: Sổ sách kế toán</div><div class="text-xs text-success">Đã hoàn thành</div></div></div>
+          <div class="curriculum-item"><span>✅</span><div><div>Bài 6: Bảng cân đối kế toán</div><div class="text-xs text-success">Đã hoàn thành</div></div></div>
+
+          <a href="../05-exam-tracking/exam-runner.html" class="btn btn-secondary" style="margin-top:0.5rem;width:100%;">Làm bài kiểm tra cuối khóa →</a>
+        </div>
+      </aside>
+
+      <!-- Main Lesson Area -->
+      <section class="card">
+        <div class="card-header flex justify-between items-center flex-wrap gap-3">
+          <div>
+            <span class="badge badge-primary">Chương 1 · Bài 1</span>
+            <h1 class="h2" style="margin-top:0.375rem;">Giới thiệu ngành kế toán</h1>
+          </div>
+          <button class="btn btn-primary" onclick="CGKT.toast('Đã đánh dấu hoàn thành Bài 1!')">✓ Hoàn thành bài học</button>
+        </div>
+
+        <div class="card-body flex flex-col gap-6" data-tab-group>
+          <div class="tabs-list">
+            <button class="tab-btn active" data-tab-target="video">Video bài giảng</button>
+            <button class="tab-btn" data-tab-target="pdf">Tài liệu PDF (2)</button>
+            <button class="tab-btn" data-tab-target="quiz">Quiz ôn tập (3 câu)</button>
+          </div>
+
+          <!-- Video Tab -->
+          <div class="tab-panel active" data-tab-panel="video">
+            <div class="video-frame">
+              <div class="flex justify-between items-center">
+                <span class="badge" style="background:rgba(255,255,255,0.15);color:#fff;">HD 1080p</span>
+                <span class="text-xs" style="opacity:0.65;">Học viên đã học · CGKT-5A88</span>
+              </div>
+              <div style="text-align:center;">
+                <button class="btn btn-primary btn-lg" style="border-radius:9999px;padding-inline:1.75rem;" onclick="CGKT.toast('Đang phát video bài giảng...')">▶ Phát bài giảng</button>
+              </div>
+              <div class="flex justify-between items-center text-xs" style="opacity:0.85;">
+                <span>00:00 / 15:20</span>
+                <span>Tốc độ: 1.0x · Phụ đề: Tiếng Việt</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PDF Tab -->
+          <div class="tab-panel" data-tab-panel="pdf">
+            <div class="flex flex-col gap-3">
+              <div class="stat-card flex justify-between items-center">
+                <div>
+                  <div class="font-semibold text-sm">Slide Bài 1: Tổng quan nghề kế toán doanh nghiệp.pdf</div>
+                  <div class="text-xs text-muted">2.4 MB · Cập nhật Thông tư 133/200</div>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="CGKT.toast('Đang tải xuống Slide Bài 1.pdf')">⬇ Tải tài liệu</button>
+              </div>
+              <div class="stat-card flex justify-between items-center">
+                <div>
+                  <div class="font-semibold text-sm">Bộ chứng từ thực hành mẫu (Hóa đơn GTGT + Phiếu thu chi).pdf</div>
+                  <div class="text-xs text-muted">5.1 MB · 12 trang chứng từ thật</div>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="CGKT.toast('Đang tải xuống Bộ chứng từ.pdf')">⬇ Tải tài liệu</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quiz Tab -->
+          <div class="tab-panel" data-tab-panel="quiz">
+            <div class="flex flex-col gap-5" id="lessonQuiz">
+              <div class="alert alert-info text-sm">Hoàn thành đúng từ 2/3 câu trở lên để đạt yêu cầu bài học.</div>
+              <div class="flex flex-col gap-3">
+                <div class="font-semibold">Câu 1: Theo nguyên lý ghi sổ kép, mỗi nghiệp vụ kinh tế phát sinh đều phải ghi vào ít nhất bao nhiêu tài khoản?</div>
+                <label class="quiz-option"><input type="radio" name="q1" value="0" /> 1 tài khoản</label>
+                <label class="quiz-option"><input type="radio" name="q1" value="1" /> 2 tài khoản đối ứng (Nợ - Có)</label>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div class="font-semibold">Câu 2: Tài khoản loại 1 và loại 2 thuộc nhóm nào trên Bảng cân đối kế toán?</div>
+                <label class="quiz-option"><input type="radio" name="q2" value="1" /> Tài sản</label>
+                <label class="quiz-option"><input type="radio" name="q2" value="0" /> Nguồn vốn</label>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div class="font-semibold">Câu 3: Hóa đơn GTGT đầu vào từ 20 triệu đồng trở lên muốn được khấu trừ cần điều kiện gì?</div>
+                <label class="quiz-option"><input type="radio" name="q3" value="0" /> Thanh toán tiền mặt có phiếu chi</label>
+                <label class="quiz-option"><input type="radio" name="q3" value="1" /> Có chứng từ thanh toán không dùng tiền mặt</label>
+              </div>
+              <div class="flex gap-3 items-center">
+                <button class="btn btn-primary" onclick="gradeLessonQuiz()">Nộp bài Quiz</button>
+                <button class="btn btn-outline" onclick="resetLessonQuiz()">Làm lại</button>
+              </div>
+              <div id="quizFeedback"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="../01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="../01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="../01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="../01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="../01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="../04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="../02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="../03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="../05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="../06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="../06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="../INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="../01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="../01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="../01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+  <script>
+    function gradeLessonQuiz() {
+      let score = 0;
+      ['q1', 'q2', 'q3'].forEach((name) => {
+        const checked = document.querySelector(`input[name="${name}"]:checked`);
+        if (checked && checked.value === '1') score += 1;
+      });
+      const fb = document.getElementById('quizFeedback');
+      if (score >= 2) {
+        fb.innerHTML = `<div class="alert alert-success"><strong>Đạt yêu cầu (${score}/3 câu đúng)!</strong> Bạn đã nắm vững kiến thức bài học.</div>`;
+      } else {
+        fb.innerHTML = `<div class="alert alert-danger"><strong>Chưa đạt yêu cầu (${score}/3 câu đúng).</strong> Vui lòng xem lại bài giảng và thử lại.</div>`;
+      }
+    }
+    function resetLessonQuiz() {
+      document.querySelectorAll('#lessonQuiz input[type="radio"]').forEach((r) => (r.checked = false));
+      document.getElementById('quizFeedback').innerHTML = '';
+    }
+  </script>
+</body>
+</html>

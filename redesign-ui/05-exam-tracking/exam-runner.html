@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài kiểm tra cuối khóa — Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../04-learning-quiz/learn-player.html" class="brand"><span class="brand-mark">CK</span><span>Kiểm tra cuối khóa</span></a>
+      <div class="nav-actions">
+        <div class="badge badge-warning font-mono" style="font-size:0.9375rem;padding:0.4rem 0.85rem;">⏱ <span id="examTimer">30:00</span></div>
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container container-narrow flex flex-col gap-6">
+      <div class="flex justify-between items-center flex-wrap gap-3">
+        <div>
+          <span class="badge badge-primary">DS-05 · Final Exam</span>
+          <h1 class="h1" style="margin-top:0.375rem;">Nguyên lý kế toán từ con số 0</h1>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="simulateTimeout()">Mô phỏng hết giờ (00:00)</button>
+      </div>
+
+      <div id="examCard" class="card">
+        <div class="card-header flex justify-between items-center">
+          <span class="font-semibold">4 câu hỏi trắc nghiệm · Điểm đạt tối thiểu: 75% (3/4)</span>
+          <span class="text-xs text-muted" id="answeredCount">Đã chọn: 0/4</span>
+        </div>
+        <div class="card-body flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <div class="font-semibold">Câu 1: Tài khoản 111 dùng để phản ánh khoản mục nào?</div>
+            <label class="quiz-option"><input type="radio" name="e1" value="1" /> Tiền mặt tại quỹ</label>
+            <label class="quiz-option"><input type="radio" name="e1" value="0" /> Tiền gửi ngân hàng</label>
+          </div>
+          <div class="flex flex-col gap-2">
+            <div class="font-semibold">Câu 2: Bên Nợ của tài khoản Tài sản phản ánh biến động gì?</div>
+            <label class="quiz-option"><input type="radio" name="e2" value="1" /> Tăng tài sản</label>
+            <label class="quiz-option"><input type="radio" name="e2" value="0" /> Giảm tài sản</label>
+          </div>
+          <div class="flex flex-col gap-2">
+            <div class="font-semibold">Câu 3: Báo cáo tài chính nào phản ánh tình hình tài sản và nguồn vốn tại một thời điểm?</div>
+            <label class="quiz-option"><input type="radio" name="e3" value="1" /> Bảng cân đối kế toán</label>
+            <label class="quiz-option"><input type="radio" name="e3" value="0" /> Báo cáo kết quả hoạt động kinh doanh</label>
+          </div>
+          <div class="flex flex-col gap-2">
+            <div class="font-semibold">Câu 4: Khi mua hàng hóa nhập kho chưa thanh toán cho người bán, kế toán ghi Có vào tài khoản nào?</div>
+            <label class="quiz-option"><input type="radio" name="e4" value="0" /> TK 131 - Phải thu khách hàng</label>
+            <label class="quiz-option"><input type="radio" name="e4" value="1" /> TK 331 - Phải trả người bán</label>
+          </div>
+        </div>
+        <div class="card-footer flex justify-between items-center">
+          <a href="../04-learning-quiz/learn-player.html" class="btn btn-outline">← Quay lại bài học</a>
+          <button class="btn btn-primary" onclick="openConfirmModal()">Nộp bài thi</button>
+        </div>
+      </div>
+
+      <div id="examResult"></div>
+    </div>
+  </main>
+
+  <!-- Exam Confirm Modal (Fixes GAPS.md: exam-confirm) -->
+  <div class="modal-backdrop" id="examConfirmModal">
+    <div class="modal">
+      <div class="card-header flex justify-between items-center">
+        <h2 class="h3">Xác nhận nộp bài thi</h2>
+        <button class="btn btn-ghost btn-sm" data-modal-close>✕</button>
+      </div>
+      <div class="card-body flex flex-col gap-3">
+        <p class="text-sm text-secondary" id="confirmText">Bạn có chắc chắn muốn nộp bài thi ngay bây giờ?</p>
+        <div class="alert alert-warning text-xs">Sau khi nộp bài, bạn không thể chỉnh sửa các đáp án đã chọn.</div>
+      </div>
+      <div class="card-footer flex justify-end gap-2">
+        <button class="btn btn-outline btn-sm" data-modal-close>Kiểm tra lại</button>
+        <button class="btn btn-primary btn-sm" data-modal-close onclick="submitExam(false)">Xác nhận nộp bài</button>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="../01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="../01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="../01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="../01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="../01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="../04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="../02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="../03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="../05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="../06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="../06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="../INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="../01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="../01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="../01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+  <script>
+    const timerEl = document.getElementById('examTimer');
+    const examTimer = CGKT.startTimer(timerEl, 1800, simulateTimeout);
+
+    document.querySelectorAll('#examCard input[type="radio"]').forEach((r) => {
+      r.addEventListener('change', () => {
+        const count = document.querySelectorAll('#examCard input[type="radio"]:checked').length;
+        document.getElementById('answeredCount').textContent = `Đã chọn: ${count}/4`;
+      });
+    });
+
+    function openConfirmModal() {
+      const count = document.querySelectorAll('#examCard input[type="radio"]:checked').length;
+      document.getElementById('confirmText').textContent = count < 4
+        ? `Bạn mới trả lời ${count}/4 câu hỏi. Bạn vẫn muốn nộp bài ngay chứ?`
+        : 'Bạn đã hoàn thành 4/4 câu hỏi. Xác nhận nộp bài để xem kết quả?';
+      CGKT.openModal('examConfirmModal');
+    }
+
+    function submitExam(isTimeout) {
+      clearInterval(examTimer);
+      let score = 0;
+      ['e1', 'e2', 'e3', 'e4'].forEach((n) => {
+        const c = document.querySelector(`input[name="${n}"]:checked`);
+        if (c && c.value === '1') score += 1;
+      });
+      const pct = Math.round((score / 4) * 100);
+      const passed = score >= 3;
+      const res = document.getElementById('examResult');
+      res.innerHTML = `
+        <div class="card" style="border-color:${passed ? 'var(--success)' : 'var(--destructive)'};">
+          <div class="card-body flex flex-col gap-4">
+            ${isTimeout ? '<div class="alert alert-danger"><strong>Hết giờ làm bài!</strong> Hệ thống đã tự động thu bài của bạn.</div>' : ''}
+            <div class="flex justify-between items-center flex-wrap gap-3">
+              <div>
+                <h2 class="h2">${passed ? '🎉 Chúc mừng! Bạn đã Đạt yêu cầu' : 'Chưa đạt yêu cầu'}</h2>
+                <p class="text-secondary">Kết quả: <strong class="font-mono">${score}/4 câu đúng (${pct}%)</strong></p>
+              </div>
+              <span class="badge ${passed ? 'badge-success' : 'badge-danger'}">${passed ? 'ĐẠT' : 'CHƯA ĐẠT'}</span>
+            </div>
+            <div class="flex gap-3">
+              ${passed ? '<a href="exam-certificate.html" class="btn btn-primary">Nhận chứng chỉ hoàn thành →</a>' : '<button class="btn btn-primary" onclick="location.reload()">Thi lại ngay</button>'}
+              <a href="../06-dashboard-qa/dash-student.html" class="btn btn-outline">Về trang tài khoản</a>
+            </div>
+          </div>
+        </div>`;
+      res.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function simulateTimeout() {
+      timerEl.textContent = '00:00';
+      timerEl.classList.add('text-danger');
+      submitExam(true);
+    }
+  </script>
+</body>
+</html>

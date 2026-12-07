@@ -1,0 +1,64 @@
+package,screen_id,route,source_file,html_path,states
+DS-01,ds-tokens,(reference sheet),frontend/app/globals.css,tokens/tokens.html,n/a (light theme only)
+DS-01,acc-email-change,/email/change,frontend/app/(account)/email/change/page.tsx,01-design-system-p1-p2/acc-email-change.html,default
+DS-01,acc-email-verify,/email/verify,frontend/app/(account)/email/verify/page.tsx,01-design-system-p1-p2/acc-email-verify.html,no token in URL
+DS-01,acc-profile,/profile,frontend/app/(account)/profile/page.tsx,01-design-system-p1-p2/acc-profile.html,"default, logged-in student"
+DS-01,auth-login-mobile,/login,frontend/app/(auth)/login/page.tsx,01-design-system-p1-p2/auth-login-mobile.html,390px
+DS-01,auth-login,/login,frontend/app/(auth)/login/page.tsx + components/LoginForm.tsx,01-design-system-p1-p2/auth-login.html,default (empty form)
+DS-01,auth-register-mobile,/register,frontend/app/(auth)/register/page.tsx,01-design-system-p1-p2/auth-register-mobile.html,390px
+DS-01,auth-register,/register,frontend/app/(auth)/register/page.tsx + components/RegisterForm.tsx,01-design-system-p1-p2/auth-register.html,default (empty form)
+DS-01,auth-verify-email,/verify-email,frontend/app/(auth)/verify-email/page.tsx,01-design-system-p1-p2/auth-verify-email.html,no token in URL -> missing-token error state
+DS-01,chrome-footer,/,frontend/components/Footer.tsx,01-design-system-p1-p2/chrome-footer.html,default
+DS-01,chrome-navbar-guest,/,frontend/components/Navbar.tsx,01-design-system-p1-p2/chrome-navbar-guest.html,logged out (desktop)
+DS-01,chrome-navbar-mobile-menu,/,frontend/components/Navbar.tsx,01-design-system-p1-p2/chrome-navbar-mobile-menu.html,"guest, mobile hamburger sheet open (390px)"
+DS-01,chrome-navbar-user,/tai-khoan,frontend/components/Navbar.tsx,01-design-system-p1-p2/chrome-navbar-user.html,"logged-in, avatar dropdown open (desktop, full page for portal content)"
+DS-01,ds-ui-kit,"/design-handoff-kit-tmp (temporary scratch route, deleted after capture)","frontend/components/ui/* (button,input,textarea,select,checkbox,radio,switch,card,badge,dialog,alert,table,tabs,progress,skeleton)",01-design-system-p1-p2/ds-ui-kit.html,"all variants, dialog open"
+DS-01,p-doi-tac-mobile,/doi-tac,frontend/app/doi-tac/page.tsx,01-design-system-p1-p2/p-doi-tac-mobile.html,390px
+DS-01,p-doi-tac,/doi-tac,frontend/app/doi-tac/page.tsx,01-design-system-p1-p2/p-doi-tac.html,default
+DS-01,p-gioi-thieu-mobile,/gioi-thieu,frontend/app/gioi-thieu/page.tsx,01-design-system-p1-p2/p-gioi-thieu-mobile.html,390px
+DS-01,p-gioi-thieu,/gioi-thieu,frontend/app/gioi-thieu/page.tsx,01-design-system-p1-p2/p-gioi-thieu.html,default
+DS-01,p-home-mobile,/,frontend/app/page.tsx,01-design-system-p1-p2/p-home-mobile.html,"default (guest), 390px"
+DS-01,p-home,/,frontend/app/page.tsx,01-design-system-p1-p2/p-home.html,default (guest)
+DS-01,p-khoa-hoc-detail-entitled,/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0,frontend/app/khoa-hoc/[slug]/page.tsx,01-design-system-p1-p2/p-khoa-hoc-detail-entitled.html,CTA state 3/3: already entitled (Vao hoc)
+DS-01,p-khoa-hoc-detail-mobile,/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0,frontend/app/khoa-hoc/[slug]/page.tsx,01-design-system-p1-p2/p-khoa-hoc-detail-guest-mobile.html,"guest, 390px"
+DS-01,p-khoa-hoc-detail-guest,/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0,frontend/app/khoa-hoc/[slug]/page.tsx,01-design-system-p1-p2/p-khoa-hoc-detail-guest.html,CTA state 1/3: guest (not logged in)
+DS-01,p-khoa-hoc-detail-not-purchased,/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0,frontend/app/khoa-hoc/[slug]/page.tsx,01-design-system-p1-p2/p-khoa-hoc-detail-not-purchased.html,"CTA state 2/3: logged-in, not purchased (this course) — screen_id aligned with tester's screenshot naming"
+DS-01,p-khoa-hoc-list-mobile,/khoa-hoc,frontend/app/khoa-hoc/page.tsx,01-design-system-p1-p2/p-khoa-hoc-list-mobile.html,390px
+DS-01,p-khoa-hoc-list,/khoa-hoc,frontend/app/khoa-hoc/page.tsx,01-design-system-p1-p2/p-khoa-hoc-list.html,default (guest)
+DS-01,p-lien-he-mobile,/lien-he,frontend/app/lien-he/page.tsx,01-design-system-p1-p2/p-lien-he-mobile.html,390px
+DS-01,p-lien-he,/lien-he,frontend/app/lien-he/page.tsx,01-design-system-p1-p2/p-lien-he.html,default (empty form)
+DS-01,p-tin-tuc-detail-mobile,/tin-tuc/5-sai-lam-ke-toan-moi-hay-mac-phai,frontend/app/tin-tuc/[slug]/page.tsx,01-design-system-p1-p2/p-tin-tuc-detail-mobile.html,390px
+DS-01,p-tin-tuc-detail,/tin-tuc/5-sai-lam-ke-toan-moi-hay-mac-phai,frontend/app/tin-tuc/[slug]/page.tsx,01-design-system-p1-p2/p-tin-tuc-detail.html,default
+DS-01,p-tin-tuc-list-mobile,/tin-tuc,frontend/app/tin-tuc/page.tsx,01-design-system-p1-p2/p-tin-tuc-list-mobile.html,390px
+DS-01,p-tin-tuc-list,/tin-tuc,frontend/app/tin-tuc/page.tsx,01-design-system-p1-p2/p-tin-tuc-list.html,"default, 1 published article seeded"
+DS-02,admin-orders,/admin/orders,frontend/app/admin/orders/page.tsx,02-payment-qr/admin-orders.html,"default list, mixed statuses"
+DS-02,pay-checkout-cta,/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0,frontend/app/khoa-hoc/[slug]/page.tsx,02-payment-qr/pay-checkout-cta.html,"CTA ""Đăng ký ngay"" visible (logged-in, not purchased) — same screen as p-khoa-hoc-detail-logged-in, duplicated here per DS-02 mapping"
+DS-02,pay-order-confirmed,/don-hang/222,frontend/app/(account)/don-hang/[id]/page.tsx,02-payment-qr/pay-order-confirmed.html,status=confirmed
+DS-02,pay-order-pending-bank,/don-hang/221,frontend/app/(account)/don-hang/[id]/page.tsx,02-payment-qr/pay-order-pending-bank.html,"status=pending, payment_method=bank_transfer_manual — STK/CTK already demo placeholder values (Ngân hàng Demo / 0000000000), not real production bank data"
+DS-02,pay-order-pending-qr,/don-hang/225,frontend/app/(account)/don-hang/[id]/page.tsx,02-payment-qr/pay-order-pending-qr.html,"status=pending, payment_method=qr_auto, purpose=course_renewal — no QR image/countdown rendered, see GAPS.md"
+DS-02,pay-order-refunded,/don-hang/223,frontend/app/(account)/don-hang/[id]/page.tsx,02-payment-qr/pay-order-refunded.html,"status=refunded (bonus state, not explicitly requested but exists in code)"
+DS-02,pay-order-rejected,/don-hang/224,frontend/app/(account)/don-hang/[id]/page.tsx,02-payment-qr/pay-order-rejected.html,"status=rejected, with rejected_reason"
+DS-03,inv-admin-download-ui-orders,/admin/orders,frontend/app/admin/orders/page.tsx (Hóa đơn PDF/Excel buttons),03-invoice/inv-admin-download-ui-orders.html,orders list with per-row invoice download buttons
+DS-03,inv-admin-download-ui-student,/admin/students/258,frontend/app/admin/students/[id]/page.tsx (Hóa đơn PDF/Excel buttons),03-invoice/inv-admin-download-ui-student.html,student detail with order history + invoice download buttons
+DS-03,inv-excel-headers,GET /api/payment/admin/orders/{id}/invoice?format=excel (backend Modules/Payment/Services/PaymentInvoiceService.php exportCsv()),backend/Modules/Payment/Services/PaymentInvoiceService.php invoiceRows(),03-invoice/inv-excel-headers.html,"default — this is the full row set, not a truncated sample"
+DS-03,inv-pdf-template,GET /api/payment/admin/orders/{id}/invoice?format=pdf (backend Modules/Payment/Services/PaymentInvoiceService.php exportHtml()),backend/Modules/Payment/Services/PaymentInvoiceService.php,03-invoice/inv-pdf-template.html,"default — this IS the entire real output, not a truncated preview"
+DS-03,inv-student-order,/don-hang/222,frontend/app/(account)/don-hang/[id]/page.tsx,03-invoice/inv-student-order.html,"status=confirmed — order detail page shows amount/payment method/transfer content but NO separate invoice/VAT fields (see GAPS.md, no inv-vat-form exists)"
+DS-04,learn-gating,/hoc/18,frontend/app/(learning)/hoc/[courseId]/page.tsx + CurriculumList + MediaVideoPlayer,04-learning-quiz/learn-gating.html,curriculum sidebar — Bài 4/5/6 locked (chapter 2 gated behind chapter 1 completion)
+DS-04,learn-pdf,/hoc/18,frontend/components/learning/PdfDownloadButton.tsx (same lesson panel as learn-player),04-learning-quiz/learn-pdf.html,PdfDownloadButton visible (course-level PDFs shown on every lesson panel)
+DS-04,learn-player-mobile,/hoc/18,frontend/app/(learning)/hoc/[courseId]/page.tsx,04-learning-quiz/learn-player-mobile.html,390px
+DS-04,learn-player,/hoc/18,frontend/app/(learning)/hoc/[courseId]/page.tsx + CurriculumList + MediaVideoPlayer,04-learning-quiz/learn-player.html,"default lesson selected, curriculum sidebar with locked/unlocked lessons"
+DS-04,learn-quiz-fail,/hoc/18,frontend/components/learning/QuizRunner.tsx,04-learning-quiz/learn-quiz-fail.html,"submitted, all 3 answers wrong -> Chưa đạt yêu cầu"
+DS-04,learn-quiz-pass,/hoc/18,frontend/components/learning/QuizRunner.tsx,04-learning-quiz/learn-quiz-pass.html,"submitted, all 3 answers correct -> Đạt yêu cầu, review with check/x icons"
+DS-04,learn-quiz,/hoc/18,frontend/components/learning/QuizRunner.tsx,04-learning-quiz/learn-quiz.html,"fresh quiz, question 1/2, no answer selected yet"
+DS-05,exam-result,/hoc/18,frontend/components/learning/QuizRunner.tsx (TestPanel reuses QuizRunner),05-exam-tracking/exam-result.html,all 4 answers correct -> Đạt yêu cầu
+DS-05,exam-runner,/hoc/18,frontend/app/(learning)/hoc/[courseId]/page.tsx TestPanel + QuizRunner,05-exam-tracking/exam-runner.html,"fresh final test, question 1"
+DS-05,progress-account,/tai-khoan,frontend/app/(account)/tai-khoan/page.tsx,05-exam-tracking/progress-account.html,"per-course progress bar + test_passed, mixed active/refunded courses"
+DS-05,progress-sidebar,/hoc/18,frontend/components/learning/CurriculumList.tsx,05-exam-tracking/progress-sidebar.html,chapter/lesson progress with lock icons
+DS-06,admin-home,/admin,frontend/app/admin/page.tsx,06-dashboard-qa/admin-home.html,"KPI/todo overview (mock data per CLAUDE.md known issue, not real backend aggregation)"
+DS-06,dash-my-courses-mobile,/courses,frontend/app/(account)/courses/page.tsx,06-dashboard-qa/dash-my-courses-mobile.html,390px
+DS-06,dash-my-courses,/courses,frontend/app/(account)/courses/page.tsx,06-dashboard-qa/dash-my-courses.html,default
+DS-06,dash-student-mobile,/tai-khoan,frontend/app/(account)/tai-khoan/page.tsx,06-dashboard-qa/dash-student-mobile.html,390px
+DS-06,dash-student,/tai-khoan,frontend/app/(account)/tai-khoan/page.tsx,06-dashboard-qa/dash-student.html,"default, stats + courses + order history"
+DS-06,dash-support-mobile,/ho-tro,frontend/app/(account)/ho-tro/page.tsx,06-dashboard-qa/dash-support-mobile.html,390px
+DS-06,dash-support,/ho-tro,frontend/app/(account)/ho-tro/page.tsx,06-dashboard-qa/dash-support.html,"default, AI support disclaimer + empty thread list"
+DS-06,qa-404,/this-route-does-not-exist-abc123,Next.js built-in default not-found (no app/not-found.tsx exists),06-dashboard-qa/qa-404.html,"default Next.js 404, English copy, no custom Vietnamese page"

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGKT Redesign Hub — Bộ giao diện hoàn chỉnh v2.0</title>
+  <link rel="stylesheet" href="tokens/tokens.css" />
+  <link rel="stylesheet" href="assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="INDEX.html" class="brand"><span class="brand-mark">CK</span><span>CGKT Redesign Hub v2.0</span></a>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+        <a href="01-design-system/p-home.html" class="btn btn-primary btn-pill btn-sm">Mở Trang chủ →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container flex flex-col gap-8">
+      <div class="flex justify-between items-end flex-wrap gap-4 reveal">
+        <div>
+          <span class="badge badge-accent">CGKT v3.0 · Indigo-Navy & San Hô Ấm</span>
+          <h1 class="h1" style="margin-top:0.5rem;">Bộ giao diện Chị Gái Kế Toán</h1>
+          <p class="text-secondary">Interactive Static Prototype — Đồng bộ màu sắc, hình ảnh thương hiệu, hiệu ứng Scroll Reveal & Hover tinh tế.</p>
+        </div>
+        <input id="hubSearch" class="input" type="search" placeholder="Tìm màn hình (vd: QR, VAT, 404)..." style="width:280px;" />
+      </div>
+
+      <!-- DS-01 -->
+      <section class="card hub-group reveal">
+        <div class="card-header flex justify-between items-center">
+          <h2 class="h3">DS-01 · Design System, Public Pages, Auth & Account</h2>
+          <span class="badge badge-neutral">16 màn hình</span>
+        </div>
+        <div class="card-body grid grid-3">
+          <a href="tokens/tokens.html" class="stat-card card-hover"><div class="font-semibold">Design Tokens</div><div class="text-xs text-muted">Bảng màu Light/Dark & Typography</div></a>
+          <a href="01-design-system/ds-ui-kit.html" class="stat-card card-hover"><div class="font-semibold">UI Component Kit</div><div class="text-xs text-muted">Buttons, Forms, Tabs, Modals, Alerts</div></a>
+          <a href="01-design-system/p-home.html" class="stat-card card-hover"><div class="font-semibold">Trang chủ (Home)</div><div class="text-xs text-muted">Hero, Lộ trình 3 bước, Khóa học nổi bật</div></a>
+          <a href="01-design-system/p-gioi-thieu.html" class="stat-card card-hover"><div class="font-semibold">Giới thiệu</div><div class="text-xs text-muted">Sứ mệnh & Triết lý đào tạo</div></a>
+          <a href="01-design-system/p-khoa-hoc-list.html" class="stat-card card-hover"><div class="font-semibold">Danh sách khóa học</div><div class="text-xs text-muted">Lọc trình độ & tìm kiếm</div></a>
+          <a href="01-design-system/p-khoa-hoc-detail.html" class="stat-card card-hover"><div class="font-semibold">Chi tiết khóa học</div><div class="text-xs text-muted">3 trạng thái CTA: Guest / Chưa mua / Đã mua</div></a>
+          <a href="01-design-system/p-tin-tuc-list.html" class="stat-card card-hover"><div class="font-semibold">Tin tức chuyên ngành</div><div class="text-xs text-muted">Danh sách bài viết</div></a>
+          <a href="01-design-system/p-tin-tuc-detail.html" class="stat-card card-hover"><div class="font-semibold">Chi tiết bài viết</div><div class="text-xs text-muted">Bài viết & gợi ý khóa học</div></a>
+          <a href="01-design-system/p-doi-tac.html" class="stat-card card-hover"><div class="font-semibold">Đối tác</div><div class="text-xs text-muted">Hệ sinh thái phần mềm & tuyển dụng</div></a>
+          <a href="01-design-system/p-lien-he.html" class="stat-card card-hover"><div class="font-semibold">Liên hệ</div><div class="text-xs text-muted">Form tư vấn lộ trình</div></a>
+          <a href="01-design-system/auth-login.html" class="stat-card card-hover"><div class="font-semibold">Đăng nhập (100% Tiếng Việt)</div><div class="text-xs text-success">✓ Đã chuẩn hóa ngôn ngữ từ GAPS.md</div></a>
+          <a href="01-design-system/auth-register.html" class="stat-card card-hover"><div class="font-semibold">Đăng ký tài khoản</div><div class="text-xs text-success">✓ Đã chuẩn hóa ngôn ngữ từ GAPS.md</div></a>
+          <a href="01-design-system/auth-verify-email.html" class="stat-card card-hover"><div class="font-semibold">Xác thực email</div><div class="text-xs text-muted">Trạng thái gửi lại / hết hạn</div></a>
+          <a href="01-design-system/acc-profile.html" class="stat-card card-hover"><div class="font-semibold">Hồ sơ cá nhân</div><div class="text-xs text-muted">Cập nhật thông tin học viên</div></a>
+          <a href="01-design-system/acc-email-change.html" class="stat-card card-hover"><div class="font-semibold">Đổi địa chỉ email</div><div class="text-xs text-muted">Form xác nhận mật khẩu</div></a>
+          <a href="01-design-system/acc-email-verify.html" class="stat-card card-hover"><div class="font-semibold">Xác nhận đổi email</div><div class="text-xs text-muted">Trạng thái hoàn tất</div></a>
+        </div>
+      </section>
+
+      <!-- DS-02 -->
+      <section class="card hub-group reveal">
+        <div class="card-header flex justify-between items-center">
+          <h2 class="h3">DS-02 · Thanh toán & Mã QR</h2>
+          <span class="badge badge-neutral">3 màn hình (5 trạng thái)</span>
+        </div>
+        <div class="card-body grid grid-3">
+          <a href="02-payment-qr/pay-checkout.html" class="stat-card card-hover"><div class="font-semibold">Checkout & Chọn phương thức</div><div class="text-xs text-muted">VietQR / Chuyển khoản + Tùy chọn VAT</div></a>
+          <a href="02-payment-qr/pay-order-detail.html" class="stat-card card-hover"><div class="font-semibold">Chi tiết đơn hàng & VietQR</div><div class="text-xs text-success">✓ Mới: Mã QR + Đếm ngược 15:00 + Polling</div></a>
+          <a href="02-payment-qr/admin-orders.html" class="stat-card card-hover"><div class="font-semibold">Quản lý đơn hàng (Admin)</div><div class="text-xs text-muted">Duyệt / Từ chối / Xuất hóa đơn</div></a>
+        </div>
+      </section>
+
+      <!-- DS-03 -->
+      <section class="card hub-group reveal">
+        <div class="card-header flex justify-between items-center">
+          <h2 class="h3">DS-03 · Form & Template Hóa đơn VAT</h2>
+          <span class="badge badge-neutral">3 màn hình</span>
+        </div>
+        <div class="card-body grid grid-3">
+          <a href="03-invoice/inv-vat-form.html" class="stat-card card-hover"><div class="font-semibold">Form yêu cầu hóa đơn VAT</div><div class="text-xs text-success">✓ Mới: Cá nhân / Doanh nghiệp + MST</div></a>
+          <a href="03-invoice/inv-pdf-template.html" class="stat-card card-hover"><div class="font-semibold">Mẫu Hóa đơn GTGT (PDF)</div><div class="text-xs text-success">✓ Mới: Chuẩn chứng từ kế toán + In A4</div></a>
+          <a href="03-invoice/inv-excel-headers.html" class="stat-card card-hover"><div class="font-semibold">Bảng kê Excel / CSV</div><div class="text-xs text-success">✓ Mới: Nhiều cột + Tải file CSV thật</div></a>
+        </div>
+      </section>
+
+      <!-- DS-04 & DS-05 -->
+      <section class="card hub-group reveal">
+        <div class="card-header flex justify-between items-center">
+          <h2 class="h3">DS-04 & DS-05 · Học tập, Quiz, Thi cuối khóa & Chứng chỉ</h2>
+          <span class="badge badge-neutral">3 màn hình</span>
+        </div>
+        <div class="card-body grid grid-3">
+          <a href="04-learning-quiz/learn-player.html" class="stat-card card-hover"><div class="font-semibold">Trình phát bài giảng & Quiz</div><div class="text-xs text-muted">Video, Gating, PDF, Quiz tương tác</div></a>
+          <a href="05-exam-tracking/exam-runner.html" class="stat-card card-hover"><div class="font-semibold">Thi cuối khóa + Timer</div><div class="text-xs text-success">✓ Mới: Đếm ngược + Modal nộp bài + Timeout</div></a>
+          <a href="05-exam-tracking/exam-certificate.html" class="stat-card card-hover"><div class="font-semibold">Chứng chỉ hoàn thành</div><div class="text-xs text-success">✓ Mới: Bằng chứng nhận + In PDF</div></a>
+        </div>
+      </section>
+
+      <!-- DS-06 -->
+      <section class="card hub-group reveal">
+        <div class="card-header flex justify-between items-center">
+          <h2 class="h3">DS-06 · Dashboard, Hỗ trợ & Design QA</h2>
+          <span class="badge badge-neutral">6 màn hình</span>
+        </div>
+        <div class="card-body grid grid-3">
+          <a href="06-dashboard-qa/dash-student.html" class="stat-card card-hover"><div class="font-semibold">Tổng quan học viên</div><div class="text-xs text-muted">KPI, Tiến độ, Lịch sử đơn hàng</div></a>
+          <a href="06-dashboard-qa/dash-my-courses.html" class="stat-card card-hover"><div class="font-semibold">Khóa học của tôi</div><div class="text-xs text-muted">Danh sách khóa đã kích hoạt</div></a>
+          <a href="06-dashboard-qa/dash-support.html" class="stat-card card-hover"><div class="font-semibold">Trung tâm hỗ trợ</div><div class="text-xs text-muted">Khung chat AI & Giảng viên</div></a>
+          <a href="06-dashboard-qa/admin-home.html" class="stat-card card-hover"><div class="font-semibold">Admin Dashboard</div><div class="text-xs text-muted">Doanh thu, Đơn chờ duyệt, Biểu đồ</div></a>
+          <a href="06-dashboard-qa/qa-404.html" class="stat-card card-hover"><div class="font-semibold">Trang lỗi 404 (Tiếng Việt)</div><div class="text-xs text-success">✓ Mới: Đồng bộ thương hiệu CGKT</div></a>
+          <a href="06-dashboard-qa/qa-offline.html" class="stat-card card-hover"><div class="font-semibold">Trang Offline Fallback</div><div class="text-xs text-success">✓ Mới: Thông báo mất kết nối</div></a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+  <script>
+    document.getElementById('hubSearch').addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll('.hub-group a.stat-card').forEach((card) => {
+        card.style.display = !q || card.textContent.toLowerCase().includes(q) ? 'block' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>

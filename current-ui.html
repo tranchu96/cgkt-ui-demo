@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<title>CGKT — Current UI snapshot (design handoff)</title>
+<link rel="stylesheet" href="tokens/tokens.css"/>
+<style>
+  body { margin:0; padding:2rem 2.5rem 4rem; max-width:1400px; margin-inline:auto; }
+  h1 { font-family:var(--font-display); font-size:1.75rem; font-weight:800; }
+  .intro { color:hsl(var(--muted-foreground)); max-width:70ch; margin-bottom:2rem; }
+  .intro a { color:hsl(var(--primary)); }
+  .toplinks { display:flex; gap:1.5rem; margin-bottom:2.5rem; font-size:.9rem; }
+  .toplinks a { color:hsl(var(--primary)); font-weight:600; text-decoration:underline; }
+  h2 { font-family:var(--font-display); font-size:1.15rem; font-weight:700; margin:2.5rem 0 1rem; border-bottom:1px solid hsl(var(--border)); padding-bottom:.5rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:1.25rem; }
+  .card { display:block; border:1px solid hsl(var(--border)); border-radius:var(--radius-md); overflow:hidden; text-decoration:none; color:inherit; background:#fff; transition:box-shadow .15s ease, transform .15s ease; }
+  .card:hover { box-shadow:0 8px 24px rgb(0 0 0 / .12); transform:translateY(-2px); }
+  .card img { width:100%; height:150px; object-fit:cover; object-position:top; display:block; background:hsl(var(--muted)); border-bottom:1px solid hsl(var(--border)); }
+  .no-shot { width:100%; height:150px; display:flex; align-items:center; justify-content:center; background:hsl(var(--muted)); color:hsl(var(--muted-foreground)); font-size:.75rem; text-align:center; padding:0 1rem; border-bottom:1px solid hsl(var(--border)); }
+  .meta { padding:.75rem .9rem; }
+  .sid { font-weight:700; font-size:.875rem; }
+  .route { font-size:.75rem; color:hsl(var(--primary)); font-family:monospace; margin-top:.15rem; }
+  .states { font-size:.7rem; color:hsl(var(--muted-foreground)); margin-top:.35rem; line-height:1.3; }
+</style>
+</head>
+<body>
+  <h1>CGKT — Current live UI snapshot (design handoff)</h1>
+  <p class="intro">
+    Static HTML/CSS + screenshot export of the developer's CURRENT UI (Next.js + Tailwind v4 +
+    shadcn/ui, captured 2026-08-13 against the local dev stack, not production). For redesign
+    reference only — nothing here was redesigned. See <a href="README.md">README.md</a> for how
+    to use this, <a href="GAPS.md">GAPS.md</a> for screens the designer table expects but code
+    doesn't have, and <a href="inventory.csv">inventory.csv</a> for the full package/screen/route
+    mapping.
+  </p>
+  <div class="toplinks">
+    <a href="tokens/tokens.html">→ Design tokens (colors/type/radius)</a>
+    <a href="README.md">→ README</a>
+    <a href="GAPS.md">→ GAPS.md</a>
+    <a href="inventory.csv">→ inventory.csv</a>
+  </div>
+<section class="pkg"><h2>DS-01 — Design System & chuẩn hóa (P1, P2)</h2><div class="grid">
+
+        <a class="card" href="tokens/tokens.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">ds-tokens</div>
+            <div class="route">(reference sheet)</div>
+            <div class="states">n/a (light theme only)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/acc-email-change.html">
+          <img src="screenshots/acc-email-change-desktop.png" loading="lazy" alt="acc-email-change"/>
+          <div class="meta">
+            <div class="sid">acc-email-change</div>
+            <div class="route">/email/change</div>
+            <div class="states">default</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/acc-email-verify.html">
+          <img src="screenshots/acc-email-verify-desktop.png" loading="lazy" alt="acc-email-verify"/>
+          <div class="meta">
+            <div class="sid">acc-email-verify</div>
+            <div class="route">/email/verify</div>
+            <div class="states">no token in URL</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/acc-profile.html">
+          <img src="screenshots/acc-profile-desktop.png" loading="lazy" alt="acc-profile"/>
+          <div class="meta">
+            <div class="sid">acc-profile</div>
+            <div class="route">/profile</div>
+            <div class="states">default, logged-in student</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/auth-login-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">auth-login-mobile</div>
+            <div class="route">/login</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/auth-login.html">
+          <img src="screenshots/auth-login-desktop.png" loading="lazy" alt="auth-login"/>
+          <div class="meta">
+            <div class="sid">auth-login</div>
+            <div class="route">/login</div>
+            <div class="states">default (empty form)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/auth-register-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">auth-register-mobile</div>
+            <div class="route">/register</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/auth-register.html">
+          <img src="screenshots/auth-register-desktop.png" loading="lazy" alt="auth-register"/>
+          <div class="meta">
+            <div class="sid">auth-register</div>
+            <div class="route">/register</div>
+            <div class="states">default (empty form)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/auth-verify-email.html">
+          <img src="screenshots/auth-verify-email-desktop.png" loading="lazy" alt="auth-verify-email"/>
+          <div class="meta">
+            <div class="sid">auth-verify-email</div>
+            <div class="route">/verify-email</div>
+            <div class="states">no token in URL -> missing-token error state</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/chrome-footer.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">chrome-footer</div>
+            <div class="route">/</div>
+            <div class="states">default</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/chrome-navbar-guest.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">chrome-navbar-guest</div>
+            <div class="route">/</div>
+            <div class="states">logged out (desktop)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/chrome-navbar-mobile-menu.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">chrome-navbar-mobile-menu</div>
+            <div class="route">/</div>
+            <div class="states">guest, mobile hamburger sheet open (390px)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/chrome-navbar-user.html">
+          <img src="screenshots/chrome-navbar-user-desktop.png" loading="lazy" alt="chrome-navbar-user"/>
+          <div class="meta">
+            <div class="sid">chrome-navbar-user</div>
+            <div class="route">/tai-khoan</div>
+            <div class="states">logged-in, avatar dropdown open (desktop, full page for portal content)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/ds-ui-kit.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">ds-ui-kit</div>
+            <div class="route">/design-handoff-kit-tmp (temporary scratch route, deleted after capture)</div>
+            <div class="states">all variants, dialog open</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-doi-tac-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-doi-tac-mobile</div>
+            <div class="route">/doi-tac</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-doi-tac.html">
+          <img src="screenshots/p-doi-tac-desktop.png" loading="lazy" alt="p-doi-tac"/>
+          <div class="meta">
+            <div class="sid">p-doi-tac</div>
+            <div class="route">/doi-tac</div>
+            <div class="states">default</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-gioi-thieu-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-gioi-thieu-mobile</div>
+            <div class="route">/gioi-thieu</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-gioi-thieu.html">
+          <img src="screenshots/p-gioi-thieu-desktop.png" loading="lazy" alt="p-gioi-thieu"/>
+          <div class="meta">
+            <div class="sid">p-gioi-thieu</div>
+            <div class="route">/gioi-thieu</div>
+            <div class="states">default</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-home-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-home-mobile</div>
+            <div class="route">/</div>
+            <div class="states">default (guest), 390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-home.html">
+          <img src="screenshots/p-home-desktop.png" loading="lazy" alt="p-home"/>
+          <div class="meta">
+            <div class="sid">p-home</div>
+            <div class="route">/</div>
+            <div class="states">default (guest)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-khoa-hoc-detail-entitled.html">
+          <img src="screenshots/p-khoa-hoc-detail-entitled-desktop.png" loading="lazy" alt="p-khoa-hoc-detail-entitled"/>
+          <div class="meta">
+            <div class="sid">p-khoa-hoc-detail-entitled</div>
+            <div class="route">/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0</div>
+            <div class="states">CTA state 3/3: already entitled (Vao hoc)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-khoa-hoc-detail-guest-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-khoa-hoc-detail-mobile</div>
+            <div class="route">/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0</div>
+            <div class="states">guest, 390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-khoa-hoc-detail-guest.html">
+          <img src="screenshots/p-khoa-hoc-detail-guest-desktop.png" loading="lazy" alt="p-khoa-hoc-detail-guest"/>
+          <div class="meta">
+            <div class="sid">p-khoa-hoc-detail-guest</div>
+            <div class="route">/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0</div>
+            <div class="states">CTA state 1/3: guest (not logged in)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-khoa-hoc-detail-not-purchased.html">
+          <img src="screenshots/p-khoa-hoc-detail-not-purchased-desktop.png" loading="lazy" alt="p-khoa-hoc-detail-not-purchased"/>
+          <div class="meta">
+            <div class="sid">p-khoa-hoc-detail-not-purchased</div>
+            <div class="route">/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0</div>
+            <div class="states">CTA state 2/3: logged-in, not purchased (this course) — screen_id aligned with tester's screenshot naming</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-khoa-hoc-list-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-khoa-hoc-list-mobile</div>
+            <div class="route">/khoa-hoc</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-khoa-hoc-list.html">
+          <img src="screenshots/p-khoa-hoc-list-desktop.png" loading="lazy" alt="p-khoa-hoc-list"/>
+          <div class="meta">
+            <div class="sid">p-khoa-hoc-list</div>
+            <div class="route">/khoa-hoc</div>
+            <div class="states">default (guest)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-lien-he-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-lien-he-mobile</div>
+            <div class="route">/lien-he</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-lien-he.html">
+          <img src="screenshots/p-lien-he-desktop.png" loading="lazy" alt="p-lien-he"/>
+          <div class="meta">
+            <div class="sid">p-lien-he</div>
+            <div class="route">/lien-he</div>
+            <div class="states">default (empty form)</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-tin-tuc-detail-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-tin-tuc-detail-mobile</div>
+            <div class="route">/tin-tuc/5-sai-lam-ke-toan-moi-hay-mac-phai</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-tin-tuc-detail.html">
+          <img src="screenshots/p-tin-tuc-detail-desktop.png" loading="lazy" alt="p-tin-tuc-detail"/>
+          <div class="meta">
+            <div class="sid">p-tin-tuc-detail</div>
+            <div class="route">/tin-tuc/5-sai-lam-ke-toan-moi-hay-mac-phai</div>
+            <div class="states">default</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-tin-tuc-list-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">p-tin-tuc-list-mobile</div>
+            <div class="route">/tin-tuc</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="01-design-system-p1-p2/p-tin-tuc-list.html">
+          <img src="screenshots/p-tin-tuc-list-desktop.png" loading="lazy" alt="p-tin-tuc-list"/>
+          <div class="meta">
+            <div class="sid">p-tin-tuc-list</div>
+            <div class="route">/tin-tuc</div>
+            <div class="states">default, 1 published article seeded</div>
+          </div>
+        </a>
+</div></section>
+<section class="pkg"><h2>DS-02 — Thanh toán & mã QR (Phase 3)</h2><div class="grid">
+
+        <a class="card" href="02-payment-qr/admin-orders.html">
+          <img src="screenshots/admin-orders-desktop.png" loading="lazy" alt="admin-orders"/>
+          <div class="meta">
+            <div class="sid">admin-orders</div>
+            <div class="route">/admin/orders</div>
+            <div class="states">default list, mixed statuses</div>
+          </div>
+        </a>
+
+        <a class="card" href="02-payment-qr/pay-checkout-cta.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">pay-checkout-cta</div>
+            <div class="route">/khoa-hoc/nguyen-ly-ke-toan-tu-con-so-0</div>
+            <div class="states">CTA "Đăng ký ngay" visible (logged-in, not purchased) — same screen as p-khoa-hoc-detail-logged-in, duplicated here per DS-02 mapping</div>
+          </div>
+        </a>
+
+        <a class="card" href="02-payment-qr/pay-order-confirmed.html">
+          <img src="screenshots/pay-order-confirmed-desktop.png" loading="lazy" alt="pay-order-confirmed"/>
+          <div class="meta">
+            <div class="sid">pay-order-confirmed</div>
+            <div class="route">/don-hang/222</div>
+            <div class="states">status=confirmed</div>
+          </div>
+        </a>
+
+        <a class="card" href="02-payment-qr/pay-order-pending-bank.html">
+          <img src="screenshots/pay-order-pending-bank-desktop.png" loading="lazy" alt="pay-order-pending-bank"/>
+          <div class="meta">
+            <div class="sid">pay-order-pending-bank</div>
+            <div class="route">/don-hang/221</div>
+            <div class="states">status=pending, payment_method=bank_transfer_manual — STK/CTK already demo placeholder values (Ngân hàng Demo / 0000000000), not real production bank data</div>
+          </div>
+        </a>
+
+        <a class="card" href="02-payment-qr/pay-order-pending-qr.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">pay-order-pending-qr</div>
+            <div class="route">/don-hang/225</div>
+            <div class="states">status=pending, payment_method=qr_auto, purpose=course_renewal — no QR image/countdown rendered, see GAPS.md</div>
+          </div>
+        </a>
+
+        <a class="card" href="02-payment-qr/pay-order-refunded.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">pay-order-refunded</div>
+            <div class="route">/don-hang/223</div>
+            <div class="states">status=refunded (bonus state, not explicitly requested but exists in code)</div>
+          </div>
+        </a>
+
+        <a class="card" href="02-payment-qr/pay-order-rejected.html">
+          <img src="screenshots/pay-order-rejected-desktop.png" loading="lazy" alt="pay-order-rejected"/>
+          <div class="meta">
+            <div class="sid">pay-order-rejected</div>
+            <div class="route">/don-hang/224</div>
+            <div class="states">status=rejected, with rejected_reason</div>
+          </div>
+        </a>
+</div></section>
+<section class="pkg"><h2>DS-03 — Form & template hóa đơn (Phase 3)</h2><div class="grid">
+
+        <a class="card" href="03-invoice/inv-admin-download-ui-orders.html">
+          <img src="screenshots/inv-admin-download-ui-orders-desktop.png" loading="lazy" alt="inv-admin-download-ui-orders"/>
+          <div class="meta">
+            <div class="sid">inv-admin-download-ui-orders</div>
+            <div class="route">/admin/orders</div>
+            <div class="states">orders list with per-row invoice download buttons</div>
+          </div>
+        </a>
+
+        <a class="card" href="03-invoice/inv-admin-download-ui-student.html">
+          <img src="screenshots/inv-admin-download-ui-student-desktop.png" loading="lazy" alt="inv-admin-download-ui-student"/>
+          <div class="meta">
+            <div class="sid">inv-admin-download-ui-student</div>
+            <div class="route">/admin/students/258</div>
+            <div class="states">student detail with order history + invoice download buttons</div>
+          </div>
+        </a>
+
+        <a class="card" href="03-invoice/inv-excel-headers.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">inv-excel-headers</div>
+            <div class="route">GET /api/payment/admin/orders/{id}/invoice?format=excel (backend Modules/Payment/Services/PaymentInvoiceService.php exportCsv())</div>
+            <div class="states">default — this is the full row set, not a truncated sample</div>
+          </div>
+        </a>
+
+        <a class="card" href="03-invoice/inv-pdf-template.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">inv-pdf-template</div>
+            <div class="route">GET /api/payment/admin/orders/{id}/invoice?format=pdf (backend Modules/Payment/Services/PaymentInvoiceService.php exportHtml())</div>
+            <div class="states">default — this IS the entire real output, not a truncated preview</div>
+          </div>
+        </a>
+
+        <a class="card" href="03-invoice/inv-student-order.html">
+          <img src="screenshots/inv-student-order-desktop.png" loading="lazy" alt="inv-student-order"/>
+          <div class="meta">
+            <div class="sid">inv-student-order</div>
+            <div class="route">/don-hang/222</div>
+            <div class="states">status=confirmed — order detail page shows amount/payment method/transfer content but NO separate invoice/VAT fields (see GAPS.md, no inv-vat-form exists)</div>
+          </div>
+        </a>
+</div></section>
+<section class="pkg"><h2>DS-04 — Học tập & quiz bài học (Phase 4 tuần 8)</h2><div class="grid">
+
+        <a class="card" href="04-learning-quiz/learn-gating.html">
+          <img src="screenshots/learn-gating-desktop.png" loading="lazy" alt="learn-gating"/>
+          <div class="meta">
+            <div class="sid">learn-gating</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">curriculum sidebar — Bài 4/5/6 locked (chapter 2 gated behind chapter 1 completion)</div>
+          </div>
+        </a>
+
+        <a class="card" href="04-learning-quiz/learn-pdf.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">learn-pdf</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">PdfDownloadButton visible (course-level PDFs shown on every lesson panel)</div>
+          </div>
+        </a>
+
+        <a class="card" href="04-learning-quiz/learn-player-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">learn-player-mobile</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="04-learning-quiz/learn-player.html">
+          <img src="screenshots/learn-player-desktop.png" loading="lazy" alt="learn-player"/>
+          <div class="meta">
+            <div class="sid">learn-player</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">default lesson selected, curriculum sidebar with locked/unlocked lessons</div>
+          </div>
+        </a>
+
+        <a class="card" href="04-learning-quiz/learn-quiz-fail.html">
+          <img src="screenshots/learn-quiz-fail-desktop.png" loading="lazy" alt="learn-quiz-fail"/>
+          <div class="meta">
+            <div class="sid">learn-quiz-fail</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">submitted, all 3 answers wrong -> Chưa đạt yêu cầu</div>
+          </div>
+        </a>
+
+        <a class="card" href="04-learning-quiz/learn-quiz-pass.html">
+          <img src="screenshots/learn-quiz-pass-desktop.png" loading="lazy" alt="learn-quiz-pass"/>
+          <div class="meta">
+            <div class="sid">learn-quiz-pass</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">submitted, all 3 answers correct -> Đạt yêu cầu, review with check/x icons</div>
+          </div>
+        </a>
+
+        <a class="card" href="04-learning-quiz/learn-quiz.html">
+          <img src="screenshots/learn-quiz-desktop.png" loading="lazy" alt="learn-quiz"/>
+          <div class="meta">
+            <div class="sid">learn-quiz</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">fresh quiz, question 1/2, no answer selected yet</div>
+          </div>
+        </a>
+</div></section>
+<section class="pkg"><h2>DS-05 — Bài kiểm tra lớn & tracking (Phase 4 tuần 9)</h2><div class="grid">
+
+        <a class="card" href="05-exam-tracking/exam-result.html">
+          <img src="screenshots/exam-result-desktop.png" loading="lazy" alt="exam-result"/>
+          <div class="meta">
+            <div class="sid">exam-result</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">all 4 answers correct -> Đạt yêu cầu</div>
+          </div>
+        </a>
+
+        <a class="card" href="05-exam-tracking/exam-runner.html">
+          <img src="screenshots/exam-runner-desktop.png" loading="lazy" alt="exam-runner"/>
+          <div class="meta">
+            <div class="sid">exam-runner</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">fresh final test, question 1</div>
+          </div>
+        </a>
+
+        <a class="card" href="05-exam-tracking/progress-account.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">progress-account</div>
+            <div class="route">/tai-khoan</div>
+            <div class="states">per-course progress bar + test_passed, mixed active/refunded courses</div>
+          </div>
+        </a>
+
+        <a class="card" href="05-exam-tracking/progress-sidebar.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">progress-sidebar</div>
+            <div class="route">/hoc/18</div>
+            <div class="states">chapter/lesson progress with lock icons</div>
+          </div>
+        </a>
+</div></section>
+<section class="pkg"><h2>DS-06 — Dashboard học viên & Design QA (Phase 4 tuần 10)</h2><div class="grid">
+
+        <a class="card" href="06-dashboard-qa/admin-home.html">
+          <img src="screenshots/admin-home-desktop.png" loading="lazy" alt="admin-home"/>
+          <div class="meta">
+            <div class="sid">admin-home</div>
+            <div class="route">/admin</div>
+            <div class="states">KPI/todo overview (mock data per CLAUDE.md known issue, not real backend aggregation)</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/dash-my-courses-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">dash-my-courses-mobile</div>
+            <div class="route">/courses</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/dash-my-courses.html">
+          <img src="screenshots/dash-my-courses-desktop.png" loading="lazy" alt="dash-my-courses"/>
+          <div class="meta">
+            <div class="sid">dash-my-courses</div>
+            <div class="route">/courses</div>
+            <div class="states">default</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/dash-student-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">dash-student-mobile</div>
+            <div class="route">/tai-khoan</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/dash-student.html">
+          <img src="screenshots/dash-student-desktop.png" loading="lazy" alt="dash-student"/>
+          <div class="meta">
+            <div class="sid">dash-student</div>
+            <div class="route">/tai-khoan</div>
+            <div class="states">default, stats + courses + order history</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/dash-support-mobile.html">
+          <div class="no-shot">Không có PNG (chỉ HTML)</div>
+          <div class="meta">
+            <div class="sid">dash-support-mobile</div>
+            <div class="route">/ho-tro</div>
+            <div class="states">390px</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/dash-support.html">
+          <img src="screenshots/dash-support-desktop.png" loading="lazy" alt="dash-support"/>
+          <div class="meta">
+            <div class="sid">dash-support</div>
+            <div class="route">/ho-tro</div>
+            <div class="states">default, AI support disclaimer + empty thread list</div>
+          </div>
+        </a>
+
+        <a class="card" href="06-dashboard-qa/qa-404.html">
+          <img src="screenshots/qa-404-desktop.png" loading="lazy" alt="qa-404"/>
+          <div class="meta">
+            <div class="sid">qa-404</div>
+            <div class="route">/this-route-does-not-exist-abc123</div>
+            <div class="states">default Next.js 404, English copy, no custom Vietnamese page</div>
+          </div>
+        </a>
+</div></section>
+</body>
+</html>

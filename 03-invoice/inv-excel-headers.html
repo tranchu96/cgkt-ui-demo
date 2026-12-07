@@ -1,0 +1,49 @@
+<!--
+  screen export (method A: real response body fetched via GET /api/payment/admin/orders/{id}/invoice?format=excel,
+  rendered as an HTML table mock for readability — order/customer replaced with fixture test data)
+  screen_id: inv-excel-headers
+  route: GET /api/payment/admin/orders/{id}/invoice?format=excel (backend Modules/Payment/Services/PaymentInvoiceService.php exportCsv())
+  source: backend/Modules/Payment/Services/PaymentInvoiceService.php invoiceRows()
+  captured: 2026-08-13
+  states: default — this is the full row set, not a truncated sample
+-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<title>inv-excel-headers — raw CSV columns</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin:0; padding:2rem; max-width: 700px; }
+  .warning { background:#fef2f2; border:1px solid #fecaca; color:#991b1b; padding:1rem 1.25rem; border-radius:.5rem; margin-bottom:1.5rem; font-size:.9rem; }
+  table { border-collapse:collapse; width:100%; }
+  th, td { border:1px solid #cbd5e1; padding:.5rem .75rem; text-align:left; font-size:.875rem; }
+  th { background:#f1f5f9; }
+</style>
+</head>
+<body>
+  <div class="warning">
+    <strong>Không phải file Excel (.xlsx) thật.</strong> Nút "Hóa đơn (Excel)" gọi
+    <code>GET /api/payment/admin/orders/{id}/invoice?format=excel</code>, backend trả về
+    một file <strong>CSV thuần</strong> (đặt tên <code>invoice-{order_code}.csv</code>, mime
+    <code>text/csv</code>) — mở được bằng Excel nhưng không có sheet/style/formula nào,
+    2 cột duy nhất: tên trường + giá trị (không phải bảng dữ liệu nhiều dòng/nhiều cột kiểu
+    sổ sách). Không dùng maatwebsite/excel hay bất kỳ thư viện Excel nào.
+  </div>
+  <table>
+    <thead><tr><th>Field (col A)</th><th>Value (col B)</th></tr></thead>
+    <tbody>
+      <tr><td>Order code</td><td>PO-FIXTURE-0001</td></tr>
+      <tr><td>Customer name</td><td>Học viên mới</td></tr>
+      <tr><td>Customer email</td><td>hocvien.moi@cgkt.local</td></tr>
+      <tr><td>Course</td><td>Kế toán trưởng: Quản trị tài chính doanh nghiệp</td></tr>
+      <tr><td>Purpose</td><td>course_purchase</td></tr>
+      <tr><td>Amount</td><td>3490000.00</td></tr>
+      <tr><td>Currency</td><td>VND</td></tr>
+      <tr><td>Payment method</td><td>bank_transfer_manual</td></tr>
+      <tr><td>Status</td><td>confirmed</td></tr>
+      <tr><td>Confirmed at</td><td>2026-08-13T02:49:43.000000Z</td></tr>
+      <tr><td>Refunded at</td><td>(empty — order not refunded)</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

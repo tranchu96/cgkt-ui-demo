@@ -1,0 +1,77 @@
+<!--
+  screen export (hand-authored token reference — derived from frontend/app/globals.css @theme block,
+  read directly from source, not rendered via browser since this is documentation, not a product screen)
+  screen_id: ds-tokens
+  route: (none — reference sheet)
+  source: frontend/app/globals.css
+  captured: 2026-08-13
+  states: n/a (only 1 theme exists: light. No dark theme in current codebase — see GAPS.md)
+-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<title>CGKT Design Tokens</title>
+<link rel="stylesheet" href="tokens.css"/>
+<style>
+  body { margin:0; padding:2.5rem; max-width:1100px; margin-inline:auto; }
+  h1 { font-family: var(--font-display); font-size:1.75rem; font-weight:800; margin-bottom:.25rem;}
+  h2 { font-family: var(--font-display); font-size:1.25rem; font-weight:700; margin:2.5rem 0 1rem; border-bottom:1px solid hsl(var(--border)); padding-bottom:.5rem;}
+  .note { color: hsl(var(--muted-foreground)); font-size:.875rem; margin-bottom:1.5rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1rem; }
+  .swatch { border-radius: var(--radius-md); border:1px solid hsl(var(--border)); overflow:hidden; }
+  .swatch-color { height:4.5rem; }
+  .swatch-label { padding:.5rem .75rem; font-size:.75rem; background:#fff; }
+  .swatch-label code { font-size:.7rem; color: hsl(var(--muted-foreground)); display:block; }
+  .radius-row { display:flex; gap:1rem; flex-wrap:wrap; }
+  .radius-box { width:6rem; height:6rem; background: hsl(var(--muted)); border:1px solid hsl(var(--border)); display:flex; align-items:center; justify-content:center; font-size:.75rem; }
+  .type-row { display:flex; align-items:baseline; gap:1rem; padding:.5rem 0; border-bottom: 1px dashed hsl(var(--border)); }
+  .type-row code { color:hsl(var(--muted-foreground)); font-size:.7rem; min-width:8rem; }
+  a.kit-link { display:inline-block; margin-top:.5rem; color:hsl(var(--primary)); font-weight:600; text-decoration:underline; }
+</style>
+</head>
+<body>
+
+<h1>CGKT — Design Tokens (current live UI)</h1>
+<p class="note">Trích xuất từ <code>frontend/app/globals.css</code> (Tailwind v4 <code>@theme</code> + shadcn/ui CSS variables). Font: <strong>Be Vietnam Pro</strong> (qua next/font). Chỉ có 1 theme (light) — codebase hiện KHÔNG có dark mode, xem GAPS.md.</p>
+
+<h2>Colors</h2>
+<div class="grid">
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--background));border-bottom:1px solid hsl(var(--border))"></div><div class="swatch-label">background<code>hsl(0 0% 100%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--foreground))"></div><div class="swatch-label">foreground<code>hsl(222.2 84% 4.9%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--primary))"></div><div class="swatch-label">primary<code>hsl(224 76% 48%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--secondary))"></div><div class="swatch-label">secondary<code>hsl(198.6 88.7% 48.4%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--muted))"></div><div class="swatch-label">muted<code>hsl(210 40% 96.1%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--accent))"></div><div class="swatch-label">accent<code>hsl(210 40% 96.1%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--success))"></div><div class="swatch-label">success<code>hsl(142.1 76.2% 36.3%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--warning))"></div><div class="swatch-label">warning<code>hsl(37.7 92.1% 50.2%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--destructive))"></div><div class="swatch-label">destructive<code>hsl(0 72.2% 50.6%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--card));border-bottom:1px solid hsl(var(--border))"></div><div class="swatch-label">card<code>hsl(0 0% 100%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--border))"></div><div class="swatch-label">border<code>hsl(214.3 31.8% 91.4%)</code></div></div>
+  <div class="swatch"><div class="swatch-color" style="background:hsl(var(--ring))"></div><div class="swatch-label">ring<code>hsl(224 76% 48%)</code></div></div>
+</div>
+<p class="note">Không có theme "dark" — <code>globals.css</code> chỉ định nghĩa <code>:root</code>, không có block <code>.dark</code>. Component nào set <code>className="dark"</code> vẫn sẽ dùng đúng các biến này (chưa được test/thiết kế riêng cho dark mode).</p>
+
+<h2>Border radius</h2>
+<div class="radius-row">
+  <div class="radius-box" style="border-radius:var(--radius-sm)">sm · 8px</div>
+  <div class="radius-box" style="border-radius:var(--radius-md)">md · 12px</div>
+  <div class="radius-box" style="border-radius:var(--radius-lg)">lg · 14px</div>
+  <div class="radius-box" style="border-radius:var(--radius-xl)">xl · 16px</div>
+</div>
+
+<h2>Typography</h2>
+<div class="type-row"><code>text-3xl font-extrabold / font-display</code><span style="font-family:var(--font-display);font-weight:800;font-size:1.875rem;">Chị gái kế toán</span></div>
+<div class="type-row"><code>text-2xl font-bold</code><span style="font-family:var(--font-display);font-weight:700;font-size:1.5rem;">Đơn hàng PO20260813-0001</span></div>
+<div class="type-row"><code>text-lg font-semibold</code><span style="font-family:var(--font-display);font-weight:600;font-size:1.125rem;">Chi tiết đơn hàng</span></div>
+<div class="type-row"><code>text-sm font-medium</code><span style="font-size:.875rem;font-weight:500;">Email address</span></div>
+<div class="type-row"><code>text-sm text-muted-foreground</code><span style="font-size:.875rem;color:hsl(var(--muted-foreground));">Nền tảng học kế toán online — thực hành thật trên chứng từ thật.</span></div>
+<div class="type-row"><code>text-xs text-muted-foreground</code><span style="font-size:.75rem;color:hsl(var(--muted-foreground));">© 2026 Chị gái kế toán. Bảo lưu mọi quyền.</span></div>
+<p class="note">Font family duy nhất: <strong>Be Vietnam Pro</strong> cho cả body lẫn heading (<code>--font-sans</code> = <code>--font-display</code>). Không có font monospace riêng dùng trong UI (chỉ khai báo <code>--font-mono</code> cho code block, ít dùng).</p>
+
+<h2>Component gallery</h2>
+<p class="note">Xem đầy đủ Button/Input/Select/Checkbox/Radio/Switch/Card/Badge/Dialog/Alert/Table/Tabs/Progress/Skeleton variants (real DOM, captured từ app đang chạy) tại:</p>
+<a class="kit-link" href="../01-design-system-p1-p2/ds-ui-kit.html">→ 01-design-system-p1-p2/ds-ui-kit.html</a>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thanh toán khóa học — Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" data-theme-toggle><span data-theme-label>🌙 Tối</span></button>
+        <a href="../06-dashboard-qa/dash-student.html" class="btn btn-ghost btn-sm">Tài khoản</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container flex flex-col gap-6">
+      <div>
+        <span class="badge badge-primary">DS-02 · Checkout</span>
+        <h1 class="h1" style="margin-top:0.5rem;">Xác nhận đăng ký khóa học</h1>
+      </div>
+
+      <div class="grid" style="grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:2rem;align-items:start;">
+        <div class="flex flex-col gap-6">
+          <section class="card">
+            <div class="card-header"><h2 class="h3">1. Chọn phương thức thanh toán</h2></div>
+            <div class="card-body flex flex-col gap-3">
+              <label class="quiz-option selected" id="optQr">
+                <input type="radio" name="payMethod" value="qr_auto" checked />
+                <div>
+                  <div class="font-semibold">Quét mã VietQR tự động (Khuyên dùng)</div>
+                  <div class="text-xs text-muted">Kích hoạt khóa học tức thì trong 30 giây, không cần chờ duyệt.</div>
+                </div>
+              </label>
+              <label class="quiz-option" id="optBank">
+                <input type="radio" name="payMethod" value="bank_transfer" />
+                <div>
+                  <div class="font-semibold">Chuyển khoản ngân hàng thủ công</div>
+                  <div class="text-xs text-muted">Chuyển khoản theo cú pháp và chờ kế toán viên xác nhận trong 24h.</div>
+                </div>
+              </label>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header flex justify-between items-center">
+              <h2 class="h3">2. Yêu cầu xuất hóa đơn VAT</h2>
+              <label class="flex items-center gap-2 text-sm cursor-pointer">
+                <input type="checkbox" id="needVat" /> <span>Xuất hóa đơn công ty</span>
+              </label>
+            </div>
+            <div class="card-body flex flex-col gap-4" id="vatFields" style="display:none;">
+              <div class="grid grid-2">
+                <div class="form-group"><label class="label">Mã số thuế (MST)</label><input class="input" placeholder="0101234567" /></div>
+                <div class="form-group"><label class="label">Tên doanh nghiệp</label><input class="input" placeholder="Công ty TNHH ABC" /></div>
+              </div>
+              <div class="form-group"><label class="label">Email nhận hóa đơn điện tử</label><input class="input" type="email" placeholder="ketoan@congty.vn" /></div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="card" style="box-shadow:var(--shadow-md);">
+          <div class="card-header"><h2 class="h3">Tóm tắt đơn hàng</h2></div>
+          <div class="card-body flex flex-col gap-4">
+            <div>
+              <div class="font-semibold">Kế toán thuế thực hành trên chứng từ thật</div>
+              <div class="text-xs text-muted">Thời hạn truy cập: 12 tháng</div>
+            </div>
+            <div class="flex justify-between text-sm" style="padding-top:0.75rem;border-top:1px solid var(--border);">
+              <span class="text-secondary">Học phí</span>
+              <span class="font-mono">2.490.000 ₫</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-secondary">Thuế GTGT (đã bao gồm)</span>
+              <span class="font-mono">0 ₫</span>
+            </div>
+            <div class="flex justify-between items-center" style="padding-top:0.75rem;border-top:1px solid var(--border);">
+              <span class="font-semibold">Tổng thanh toán</span>
+              <span class="font-bold font-mono text-primary-color" style="font-size:1.5rem;">2.490.000 ₫</span>
+            </div>
+            <a href="pay-order-detail.html" class="btn btn-primary btn-lg" style="width:100%;">Tạo đơn & Thanh toán →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../01-design-system/p-home.html" class="brand"><span class="brand-mark">CK</span><span>Chị Gái Kế Toán</span></a>
+        <p class="footer-text">Nền tảng học kế toán online — thực hành thật trên chứng từ thật theo Thông tư 200 &amp; 133. Đồng hành tận tâm cùng kế toán Việt.</p>
+        <p class="footer-form-label">Nhận bản tin Thuế &amp; Chứng từ hàng tháng</p>
+        <form class="footer-form" novalidate>
+          <div class="footer-form-field">
+            <input class="footer-form-input" type="email" required placeholder="Nhập email của bạn..." aria-label="Địa chỉ email" />
+            <button type="submit" class="footer-form-submit">Đăng ký</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-column">
+          <p class="footer-column-title">Nền tảng</p>
+          <a href="../01-design-system/p-gioi-thieu.html" class="footer-link">Giới thiệu</a>
+          <a href="../01-design-system/p-khoa-hoc-list.html" class="footer-link">Khóa học</a>
+          <a href="../01-design-system/p-tin-tuc-list.html" class="footer-link">Tin tức</a>
+          <a href="../01-design-system/p-doi-tac.html" class="footer-link">Đối tác</a>
+          <a href="../01-design-system/p-lien-he.html" class="footer-link">Liên hệ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Nghiệp vụ</p>
+          <a href="../04-learning-quiz/learn-player.html" class="footer-link">Học thử miễn phí</a>
+          <a href="../02-payment-qr/pay-checkout.html" class="footer-link">Thanh toán VietQR</a>
+          <a href="../03-invoice/inv-vat-form.html" class="footer-link">Yêu cầu hóa đơn VAT</a>
+          <a href="../05-exam-tracking/exam-certificate.html" class="footer-link">Thi &amp; Chứng chỉ</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-column-title">Hệ thống</p>
+          <a href="../06-dashboard-qa/dash-student.html" class="footer-link">Tổng quan học viên</a>
+          <a href="../06-dashboard-qa/dash-support.html" class="footer-link">Trung tâm hỗ trợ</a>
+          <a href="../INDEX.html" class="footer-link">Design Hub</a>
+          <div class="footer-socials">
+            <a href="../01-design-system/p-lien-he.html" class="footer-social-link" aria-label="Zalo hỗ trợ">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="../01-design-system/p-tin-tuc-list.html" class="footer-social-link" aria-label="YouTube bài giảng">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </a>
+            <a href="../01-design-system/p-doi-tac.html" class="footer-social-link" aria-label="Cộng đồng kế toán">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chị Gái Kế Toán. Bảo lưu mọi quyền.</span>
+      <span class="font-mono">CHUẨN THÔNG TƯ 200 &amp; 133</span>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+  <script>
+    const needVat = document.getElementById('needVat');
+    const vatFields = document.getElementById('vatFields');
+    needVat.addEventListener('change', () => {
+      vatFields.style.display = needVat.checked ? 'flex' : 'none';
+    });
+    document.querySelectorAll('input[name="payMethod"]').forEach((r) => {
+      r.addEventListener('change', () => {
+        document.getElementById('optQr').classList.toggle('selected', r.value === 'qr_auto');
+        document.getElementById('optBank').classList.toggle('selected', r.value === 'bank_transfer');
+      });
+    });
+  </script>
+</body>
+</html>

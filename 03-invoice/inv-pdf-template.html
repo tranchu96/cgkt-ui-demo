@@ -1,0 +1,51 @@
+<!--
+  screen export (method A: real response body fetched via GET /api/payment/admin/orders/{id}/invoice?format=pdf,
+  saved verbatim except order/customer replaced with fixture test data — same shape as real response)
+  screen_id: inv-pdf-template
+  route: GET /api/payment/admin/orders/{id}/invoice?format=pdf (backend Modules/Payment/Services/PaymentInvoiceService.php exportHtml())
+  source: backend/Modules/Payment/Services/PaymentInvoiceService.php
+  captured: 2026-08-13
+  states: default — this IS the entire real output, not a truncated preview
+-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<title>inv-pdf-template — raw backend output</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin:0; padding:2rem; max-width: 900px; }
+  .warning { background:#fef2f2; border:1px solid #fecaca; color:#991b1b; padding:1rem 1.25rem; border-radius:.5rem; margin-bottom:1.5rem; font-size:.9rem; }
+  .raw-frame { border:2px dashed #cbd5e1; border-radius:.5rem; padding:1.5rem; }
+  .raw-frame h2 { margin-top:0; font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:#64748b; }
+</style>
+</head>
+<body>
+  <div class="warning">
+    <strong>Không phải PDF thật.</strong> Nút "Hóa đơn (PDF)" trong admin hiện tại gọi
+    <code>GET /api/payment/admin/orders/{id}/invoice?format=pdf</code>, và backend trả về
+    một file <strong>HTML tối giản</strong> (đặt tên <code>invoice-{order_code}.html</code>,
+    mime <code>text/html</code>) — KHÔNG dùng thư viện PDF nào (không dompdf, không TCPDF cho invoice).
+    Không có logo, không có bảng VAT/MST, không có định dạng công ty. Xem CLAUDE.md
+    mục "Hóa đơn điện tử hiện tại KHÔNG PHẢI hóa đơn thật" và GAPS.md.
+  </div>
+  <div class="raw-frame">
+    <h2>Toàn bộ nội dung response thật (đã đổi order_code/customer sang dữ liệu fixture)</h2>
+    <!-- BEGIN raw backend HTML response, byte-for-byte except substituted fixture values -->
+    <h1>Hóa đơn PO-FIXTURE-0001</h1>
+    <table border="1" cellpadding="6" cellspacing="0">
+      <tr><th align="left">Order code</th><td>PO-FIXTURE-0001</td></tr>
+      <tr><th align="left">Customer name</th><td>Học viên mới</td></tr>
+      <tr><th align="left">Customer email</th><td>hocvien.moi@cgkt.local</td></tr>
+      <tr><th align="left">Course</th><td>Kế toán trưởng: Quản trị tài chính doanh nghiệp</td></tr>
+      <tr><th align="left">Purpose</th><td>course_purchase</td></tr>
+      <tr><th align="left">Amount</th><td>3490000.00</td></tr>
+      <tr><th align="left">Currency</th><td>VND</td></tr>
+      <tr><th align="left">Payment method</th><td>bank_transfer_manual</td></tr>
+      <tr><th align="left">Status</th><td>confirmed</td></tr>
+      <tr><th align="left">Confirmed at</th><td>2026-08-13T02:49:43.000000Z</td></tr>
+      <tr><th align="left">Refunded at</th><td></td></tr>
+    </table>
+    <!-- END raw backend HTML response -->
+  </div>
+</body>
+</html>
