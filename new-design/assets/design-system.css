@@ -122,6 +122,10 @@ h4 { font-size: 1.05rem; }
   width: 100%;
   margin-bottom: 20px;
 }
+.flex-between > .section-header {
+  width: auto;
+  flex: 1 1 320px;
+}
 .section-header > p {
   max-width: 820px;
 }
@@ -161,6 +165,26 @@ h4 { font-size: 1.05rem; }
 .flex { display: flex; }
 .flex-between { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; }
 .flex-between > * { min-width: 0; }
+.flex-between > .btn { flex-shrink: 0; }
+
+@media (min-width: 769px) {
+  .flex-between:has(> .section-header),
+  .flex-between.section-header,
+  .admin-content > .flex-between:first-child,
+  main.section > .container > .flex-between:first-child {
+    flex-wrap: nowrap !important;
+  }
+  .admin-content > .flex-between:first-child > :first-child,
+  main.section > .container > .flex-between:first-child > :first-child,
+  .flex-between.section-header > :first-child {
+    flex: 1 1 0%;
+  }
+  .admin-content > .flex-between:first-child > :last-child,
+  main.section > .container > .flex-between:first-child > :last-child,
+  .flex-between.section-header > :last-child {
+    flex-shrink: 0;
+  }
+}
 .flex-center { display: flex; align-items: center; justify-content: center; gap: 12px; }
 .flex-wrap { display: flex; flex-wrap: wrap; align-items: center; }
 .stack-sm { display: flex; flex-direction: column; gap: 12px; }
