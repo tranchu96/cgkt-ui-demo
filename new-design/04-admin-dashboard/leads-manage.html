@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A06: Quản lý Liên hệ & Đăng ký Tư vấn — Admin Bình Vũ</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="bv-admin-sidebar"></aside>
+    <div class="admin-main">
+      <header class="admin-topbar" id="bv-admin-topbar"></header>
+      <main class="admin-content">
+        <div class="flex-between mb-6" style="flex-wrap:wrap;">
+          <div>
+            <span class="badge badge-primary mb-1">A06 • Leads & Consultation</span>
+            <h1>Quản lý Danh sách Liên hệ & Đăng ký Tư vấn</h1>
+          </div>
+          <button class="btn btn-outline" onclick="BV.toast('Đã xuất danh sách khách hàng ra file CSV.')">⬇ Xuất Excel / CSV</button>
+        </div>
+
+        <div class="card mb-6">
+          <div class="card-body grid-3">
+            <input class="input" type="date" id="lead-date" />
+            <select class="select" id="lead-course">
+              <option value="all">Tất cả khóa học quan tâm</option>
+              <option value="Thông tư 99">Thông tư 99/2025</option>
+              <option value="HKD">Thuế Hộ Kinh Doanh 2026</option>
+              <option value="AI">Ứng dụng AI & Thuế</option>
+            </select>
+            <select class="select" id="lead-status">
+              <option value="all">Tất cả trạng thái</option>
+              <option value="Chưa xử lý">Chưa xử lý</option>
+              <option value="Đang tư vấn">Đang tư vấn</option>
+              <option value="Đã chốt thành công">Đã chốt thành công</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Khách hàng</th>
+                <th>SĐT / Zalo</th>
+                <th>Khóa học / Nhu cầu</th>
+                <th>Ngày ĐK</th>
+                <th>Trạng thái xử lý</th>
+              </tr>
+            </thead>
+            <tbody id="leads-tbody"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/admin-shell.js"></script>
+  <script>
+    const tbody = document.getElementById('leads-tbody');
+    const cFilter = document.getElementById('lead-course');
+    const sFilter = document.getElementById('lead-status');
+
+    function badgeClass(st) {
+      if (st === 'Đã chốt thành công') return 'badge-success';
+      if (st === 'Đang tư vấn') return 'badge-warning';
+      return 'badge-danger';
+    }
+
+    function renderLeads() {
+      const cf = cFilter.value;
+      const sf = sFilter.value;
+      const rows = window.BV_DATA.leads.filter(l =>
+        (cf === 'all' || l.course.includes(cf)) &&
+        (sf === 'all' || l.status === sf)
+      );
+      tbody.innerHTML = rows.map(l => `
+        <tr>
+          <td class="num font-semibold">${l.id}</td>
+          <td><strong>${l.name}</strong></td>
+          <td class="num">${l.phone}</td>
+          <td>${l.course}</td>
+          <td class="num text-xs text-muted">${l.date}</td>
+          <td>
+            <select class="select" style="padding:6px 10px;font-size:12px;width:auto;" onchange="BV.toast('Đã cập nhật trạng thái ' + '${l.id}' + ' → ' + this.value)">
+              <option ${l.status === 'Chưa xử lý' ? 'selected' : ''}>Chưa xử lý</option>
+              <option ${l.status === 'Đang tư vấn' ? 'selected' : ''}>Đang tư vấn</option>
+              <option ${l.status === 'Đã chốt thành công' ? 'selected' : ''}>Đã chốt thành công</option>
+            </select>
+          </td>
+        </tr>
+      `).join('');
+    }
+    cFilter.addEventListener('change', renderLeads);
+    sFilter.addEventListener('change', renderLeads);
+    renderLeads();
+  </script>
+</body>
+</html>

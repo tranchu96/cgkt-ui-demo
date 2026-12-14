@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khóa học của tôi (My Courses) — Student Portal Bình Vũ LMS</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="flex-between mb-8" style="flex-wrap:wrap;" data-reveal>
+        <div>
+          <span class="badge badge-primary mb-2">S01 • Student Portal / LMS</span>
+          <h1>Khóa học Đang Theo Học</h1>
+          <p class="text-secondary">Xin chào <strong>Nguyễn Thị Minh Anh</strong> — Tiếp tục lộ trình làm chủ Thuế & Kế toán của bạn.</p>
+        </div>
+        <div class="flex-wrap gap-2">
+          <a href="profile.html" class="btn btn-outline">🏅 Hồ sơ & Chứng chỉ</a>
+          <a href="../02-public-portal/courses.html" class="btn btn-primary">+ Đăng ký thêm khóa học</a>
+        </div>
+      </div>
+
+      <!-- Summary Stats -->
+      <div class="grid-3 mb-8" data-reveal>
+        <div class="card"><div class="card-body">
+          <div class="text-xs text-muted">Khóa học đã đăng ký</div>
+          <div class="text-2xl font-bold text-navy num mt-1">03 khóa học</div>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <div class="text-xs text-muted">Tổng số buổi đã hoàn thành</div>
+          <div class="text-2xl font-bold text-primary num mt-1">42 / 62 buổi (68%)</div>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <div class="text-xs text-muted">Chứng chỉ điện tử đã cấp</div>
+          <div class="text-2xl font-bold text-accent num mt-1">01 chứng chỉ</div>
+        </div></div>
+      </div>
+
+      <!-- My Courses Grid -->
+      <div class="grid-3" id="my-courses-grid" data-reveal></div>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script>
+    const D = window.BV_DATA;
+    document.getElementById('my-courses-grid').innerHTML = D.studentProgress.map(sp => {
+      const c = D.courses.find(x => x.id === sp.courseId);
+      const pct = Math.round((sp.completedLessons / sp.totalLessons) * 100);
+      const isDone = pct === 100;
+      return `
+        <article class="card card-hover">
+          <div class="course-thumb">
+            <img src="../media/images/${c.thumb}" alt="${c.title}" />
+            <div class="course-badge-float">
+              <span class="badge ${isDone ? 'badge-success' : 'badge-warning'}">${sp.status}</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="mb-3">${c.title}</h3>
+            <div class="flex-between text-xs text-muted mb-2">
+              <span>Tiến độ: <strong>${sp.completedLessons}/${sp.totalLessons} buổi</strong></span>
+              <span class="font-bold text-primary num">${pct}%</span>
+            </div>
+            <div class="progress mb-4"><div class="progress-bar" style="width:${pct}%"></div></div>
+            <div class="flex-between text-xs text-muted mb-4">
+              <span>Điểm bài tập gần nhất: <strong class="text-navy">${sp.lastScore}</strong></span>
+            </div>
+            <div class="flex gap-2">
+              <a href="learning-player.html" class="btn btn-primary btn-sm" style="flex:1;">${isDone ? 'Xem lại bài giảng' : '▶ Tiếp tục học'}</a>
+              ${isDone ? '<a href="profile.html#certs" class="btn btn-outline btn-sm">Chứng chỉ</a>' : ''}
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+  </script>
+</body>
+</html>

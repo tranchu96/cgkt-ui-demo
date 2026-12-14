@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danh sách Khóa học (Course Catalog) — Bình Vũ LMS</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="badge badge-primary">P03 • Course Catalog</span>
+        <h1>Khóa học Kế toán — Thuế — Tài chính Thực chiến</h1>
+        <p class="text-secondary">Tìm kiếm và lọc theo chuyên mục, đối tượng hoặc mức độ để chọn lộ trình phù hợp nhất cho doanh nghiệp của bạn.</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="card filter-card mb-8" data-reveal>
+        <div class="card-body filter-bar">
+          <div class="form-group mb-0">
+            <label class="form-label" for="cat-search">Tìm kiếm theo tên khóa học</label>
+            <input class="input" type="search" id="cat-search" placeholder="VD: Thông tư 99, Hộ kinh doanh, AI, BCTC..." />
+          </div>
+          <div class="form-group mb-0">
+            <span class="form-label">Lĩnh vực / Chuyên mục</span>
+            <div class="bv-select" data-dropdown>
+              <input type="hidden" id="cat-filter" value="all" />
+              <button type="button" class="bv-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span class="bv-select-label">Tất cả chuyên mục</span>
+                <svg class="bv-select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="bv-select-menu" role="listbox">
+                <li class="bv-select-option is-selected" role="option" data-value="all">Tất cả chuyên mục</li>
+                <li class="bv-select-option" role="option" data-value="Thông tư & Chuẩn mực">Thông tư & Chuẩn mực</li>
+                <li class="bv-select-option" role="option" data-value="Thuế Doanh nghiệp">Thuế Doanh nghiệp</li>
+                <li class="bv-select-option" role="option" data-value="Hộ kinh doanh">Hộ kinh doanh</li>
+                <li class="bv-select-option" role="option" data-value="Báo cáo tài chính">Báo cáo tài chính</li>
+              </ul>
+            </div>
+          </div>
+          <div class="form-group mb-0">
+            <span class="form-label">Sắp xếp</span>
+            <div class="bv-select" data-dropdown>
+              <input type="hidden" id="cat-sort" value="popular" />
+              <button type="button" class="bv-select-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span class="bv-select-label">Phổ biến nhất</span>
+                <svg class="bv-select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="bv-select-menu" role="listbox">
+                <li class="bv-select-option is-selected" role="option" data-value="popular">Phổ biến nhất</li>
+                <li class="bv-select-option" role="option" data-value="price-asc">Học phí: Thấp → Cao</li>
+                <li class="bv-select-option" role="option" data-value="price-desc">Học phí: Cao → Thấp</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course Grid -->
+      <div class="grid-3 mb-8" id="catalog-grid"></div>
+
+      <!-- Pagination -->
+      <div class="flex-center gap-2" data-reveal>
+        <button class="btn btn-outline btn-sm">« Trước</button>
+        <button class="btn btn-primary btn-sm">1</button>
+        <button class="btn btn-outline btn-sm">2</button>
+        <button class="btn btn-outline btn-sm">Sau »</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script>
+    const grid = document.getElementById('catalog-grid');
+    const searchEl = document.getElementById('cat-search');
+    const filterEl = document.getElementById('cat-filter');
+    const sortEl = document.getElementById('cat-sort');
+
+    function renderCatalog() {
+      const q = searchEl.value.trim().toLowerCase();
+      const cat = filterEl.value;
+      const sort = sortEl.value;
+      let list = window.BV_DATA.courses.filter(c =>
+        (cat === 'all' || c.category === cat) &&
+        (c.title.toLowerCase().includes(q) || c.summary.toLowerCase().includes(q))
+      );
+      if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+
+      grid.innerHTML = list.length ? list.map(c => `
+        <article class="card card-hover">
+          <div class="course-thumb">
+            <img src="../media/images/${c.thumb}" alt="${c.title}" />
+            <div class="course-badge-float">
+              <span class="badge badge-accent">${c.discount}</span>
+              <span class="badge badge-navy">${c.category}</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="flex-between text-xs text-muted mb-2">
+              <span class="text-accent font-bold">★ ${c.rating} (${c.reviewsCount})</span>
+              <span>📚 ${c.lessons} bài • ${c.duration}</span>
+            </div>
+            <h3 class="mb-2"><a href="course-detail.html">${c.title}</a></h3>
+            <p class="text-sm text-secondary mb-4">${c.summary.slice(0, 100)}...</p>
+            <div class="flex-between" style="border-top:1px solid var(--border);padding-top:12px;">
+              <div>
+                <div class="price-old num">${BV.formatVND(c.oldPrice)}</div>
+                <div class="price-new num">${BV.formatVND(c.price)}</div>
+              </div>
+              <a href="course-detail.html" class="btn btn-primary btn-sm">Xem chi tiết</a>
+            </div>
+          </div>
+        </article>
+      `).join('') : `<div class="card" style="grid-column:1/-1;"><div class="card-body text-center">Không tìm thấy khóa học phù hợp.</div></div>`;
+    }
+
+    [searchEl, filterEl, sortEl].forEach(el => el.addEventListener('input', renderCatalog));
+    renderCatalog();
+  </script>
+</body>
+</html>

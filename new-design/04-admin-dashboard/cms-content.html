@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A05: Quản lý Tin tức & Tài nguyên (CMS) — Admin Bình Vũ</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="bv-admin-sidebar"></aside>
+    <div class="admin-main">
+      <header class="admin-topbar" id="bv-admin-topbar"></header>
+      <main class="admin-content">
+        <div class="flex-between mb-6" style="flex-wrap:wrap;">
+          <div>
+            <span class="badge badge-primary mb-1">A05 • CMS Content</span>
+            <h1>Quản lý Tin tức, Sự kiện & Tài nguyên</h1>
+          </div>
+          <button class="btn btn-primary" onclick="BV.toast('Mở form soạn bài viết / tài nguyên mới.')">+ Đăng bài / Tài liệu mới</button>
+        </div>
+
+        <div class="grid-sidebar">
+          <div class="card">
+            <div class="card-header"><h3>Danh sách Bài viết & Tài liệu</h3></div>
+            <div class="table-wrap" style="border:none;border-radius:0;">
+              <table class="table">
+                <thead><tr><th>Tiêu đề</th><th>Phân loại</th><th>Đính kèm</th><th>Thao tác</th></tr></thead>
+                <tbody id="cms-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Quick Add / Edit CMS Form -->
+          <div class="card">
+            <div class="card-header"><h4>Thêm nhanh / Sửa Nội dung</h4></div>
+            <form class="card-body" data-validate-form>
+              <div class="form-group">
+                <label class="form-label">Tiêu đề bài viết / tài liệu <span class="req">*</span></label>
+                <input class="input" type="text" required placeholder="VD: Cập nhật Thông tư 99/2025" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Chuyên mục <span class="req">*</span></label>
+                <select class="select" required>
+                  <option>Sự kiện & Hội thảo</option>
+                  <option>Phân tích chính sách</option>
+                  <option>Tài nguyên miễn phí (PDF/Slide)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Quản lý File đính kèm</label>
+                <input class="input" type="file" />
+                <span class="text-xs text-muted">Hỗ trợ PDF, PPTX, XLSX, ZIP (tối đa 25MB).</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Nội dung tóm tắt <span class="req">*</span></label>
+                <textarea class="textarea" required placeholder="Nhập nội dung..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Lưu nội dung CMS</button>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/admin-shell.js"></script>
+  <script>
+    const D = window.BV_DATA;
+    const rows = [
+      ...D.news.map(n => ({ title: n.title, cat: n.category, file: 'Ảnh bìa JPG' })),
+      ...D.resources.map(r => ({ title: r.title, cat: `Tài nguyên (${r.format})`, file: `${r.format} (${r.pages})` }))
+    ];
+    document.getElementById('cms-table-body').innerHTML = rows.map(r => `
+      <tr>
+        <td><strong>${r.title}</strong></td>
+        <td><span class="badge badge-navy">${r.cat}</span></td>
+        <td class="text-xs text-muted">${r.file}</td>
+        <td>
+          <div class="flex gap-2">
+            <button class="btn btn-outline btn-sm" onclick="BV.toast('Đã nạp nội dung vào form chỉnh sửa.')">Sửa</button>
+            <button class="btn btn-danger btn-sm" onclick="BV.toast('Đã xóa mục khỏi CMS demo.')">Xóa</button>
+          </div>
+        </td>
+      </tr>
+    `).join('');
+  </script>
+</body>
+</html>

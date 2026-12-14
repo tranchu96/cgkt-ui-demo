@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Tokens & Brand Styleguide — Bình Vũ | Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="badge badge-primary">Design System v1.0</span>
+        <h1>Brand Identity & Design Tokens — Bình Vũ</h1>
+        <p class="text-secondary">Hệ thống màu sắc, typography, spacing và UI components đồng bộ theo Profile Ms. Bình Vũ — Đam mê dẫn lối thành công.</p>
+      </div>
+
+      <section class="card mb-6" data-reveal>
+        <div class="card-body">
+          <h2 class="mb-4">1. Bảng màu Thương hiệu (Brand Palette)</h2>
+          <div class="grid-4">
+            <div class="token-swatch">
+              <div class="swatch-box" style="background: var(--primary);"></div>
+              <strong>Primary Olive Green</strong>
+              <code>#4D7C0F / --primary</code>
+            </div>
+            <div class="token-swatch">
+              <div class="swatch-box" style="background: var(--navy);"></div>
+              <strong>Executive Navy</strong>
+              <code>#0F2942 / --navy</code>
+            </div>
+            <div class="token-swatch">
+              <div class="swatch-box" style="background: var(--bg-subtle); border: 1px solid var(--border);"></div>
+              <strong>Sage Whisper</strong>
+              <code>#EEF3E6 / --bg-subtle</code>
+            </div>
+            <div class="token-swatch">
+              <div class="swatch-box" style="background: var(--accent);"></div>
+              <strong>Warm Amber Gold</strong>
+              <code>#D97706 / --accent</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card mb-6" data-reveal>
+        <div class="card-body">
+          <h2 class="mb-4">2. Typography (Be Vietnam Pro Offline)</h2>
+          <div class="stack-sm">
+            <h1>Heading 1 — Hơn 23 năm kinh nghiệm Kế toán, Thuế & Tài chính</h1>
+            <h2>Heading 2 — Cập nhật Thông tư 99/2025 & Dự thảo 133/2016</h2>
+            <h3>Heading 3 — Quản trị rủi ro thuế cho Doanh nghiệp & Hộ kinh doanh</h3>
+            <p class="text-secondary">Body text — Giao diện chuẩn typography dễ đọc, số liệu tài chính căn đều tabular-nums: <strong>1.890.000₫</strong> | <strong>4.900.000₫</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" data-reveal>
+        <div class="card-body">
+          <h2 class="mb-4">3. Buttons, Badges & Form Controls</h2>
+          <div class="flex-wrap gap-3 mb-6">
+            <button class="btn btn-primary">Đăng ký khóa học</button>
+            <button class="btn btn-navy">Tư vấn chuyên sâu</button>
+            <button class="btn btn-outline">Xem đề cương</button>
+            <button class="btn btn-ghost">Hủy bỏ</button>
+            <button class="btn btn-accent">Ưu đãi -30%</button>
+          </div>
+          <div class="flex-wrap gap-2 mb-6">
+            <span class="badge badge-primary">Mới cập nhật 2026</span>
+            <span class="badge badge-success">Đã hoàn thành</span>
+            <span class="badge badge-warning">Đang tư vấn</span>
+            <span class="badge badge-danger">Hết hạn ưu đãi</span>
+            <span class="badge badge-navy">Chuyên gia MISA</span>
+          </div>
+          <div class="grid-3">
+            <div class="form-group">
+              <label class="form-label">Họ và tên</label>
+              <input class="input" type="text" placeholder="VD: Nguyễn Minh Anh" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Số điện thoại</label>
+              <input class="input" type="tel" placeholder="0912 345 678" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Chuyên mục quan tâm</label>
+              <select class="select">
+                <option>Thuế Doanh nghiệp 2026</option>
+                <option>Thuế Hộ kinh doanh</option>
+                <option>Thông tư 99/2025/TT-BTC</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

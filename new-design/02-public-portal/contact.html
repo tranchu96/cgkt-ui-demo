@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên hệ & Đăng ký Tư vấn — Bình Vũ | Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="badge badge-primary">P09 • Liên hệ & Đăng ký Tư vấn</span>
+        <h1>Kết nối với Chuyên gia Bình Vũ</h1>
+        <p class="text-secondary">Đặt lịch tư vấn khóa học, đào tạo In-house cho doanh nghiệp hoặc tư vấn quyết toán, hoàn thuế trực tiếp.</p>
+      </div>
+
+      <div class="grid-split" style="gap:32px; align-items:start;">
+        <!-- Form liên hệ realtime validation -->
+        <div class="card" data-reveal>
+          <div class="card-header"><h3>Gửi yêu cầu Tư vấn Trực tuyến</h3></div>
+          <form class="card-body" data-validate-form>
+            <div class="form-group">
+              <label class="form-label">Họ và tên / Doanh nghiệp <span class="req">*</span></label>
+              <input class="input" type="text" required minlength="2" placeholder="VD: Công ty TNHH ABC / Trần Văn A" />
+              <span class="form-error">Vui lòng nhập họ tên tối thiểu 2 ký tự.</span>
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label class="form-label">Số điện thoại <span class="req">*</span></label>
+                <input class="input" type="tel" required pattern="^(0[35789])[0-9]{8}$" placeholder="0986555463" />
+                <span class="form-error">SĐT Việt Nam 10 số hợp lệ.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email <span class="req">*</span></label>
+                <input class="input" type="email" required placeholder="lienhe@doanhnghiep.vn" />
+                <span class="form-error">Email không đúng định dạng.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Chủ đề cần tư vấn <span class="req">*</span></label>
+              <select class="select" required>
+                <option value="">-- Chọn chủ đề --</option>
+                <option>Đăng ký khóa học LMS trực tuyến</option>
+                <option>Đào tạo In-house cho đội ngũ kế toán</option>
+                <option>Tư vấn quyết toán thuế & hoàn thuế DN</option>
+                <option>Mời Ms. Bình Vũ làm diễn giả hội thảo</option>
+              </select>
+              <span class="form-error">Vui lòng chọn chủ đề tư vấn.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Nội dung chi tiết <span class="req">*</span></label>
+              <textarea class="textarea" required minlength="10" placeholder="Mô tả vướng mắc hoặc nhu cầu của bạn..."></textarea>
+              <span class="form-error">Vui lòng nhập nội dung tối thiểu 10 ký tự.</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Gửi thông tin liên hệ</button>
+          </form>
+        </div>
+
+        <!-- Kênh liên hệ & Google Maps -->
+        <div class="stack-md" data-reveal>
+          <div class="card">
+            <div class="card-body stack-sm">
+              <h3>Thông tin Liên hệ Chính thức</h3>
+              <p class="text-sm text-secondary"><strong>Đơn vị:</strong> Công ty TNHH Tư vấn & Đào tạo Quản trị Doanh nghiệp Bình Vũ</p>
+              <p class="text-sm text-secondary"><strong>Mã số thuế:</strong> 0108555173</p>
+              <p class="text-sm text-secondary"><strong>Văn phòng giao dịch:</strong> Tòa nhà HH2C, Khu đô thị Linh Đàm, Hoàng Mai, Hà Nội</p>
+              <p class="text-sm text-secondary"><strong>Trụ sở chính:</strong> Số nhà 3, Ngõ 31/18m, Đường 18m, Phường Hà Đông, TP. Hà Nội</p>
+              <p class="text-sm text-secondary"><strong>Email:</strong> binh.vu@ketoanbinhvu.vn</p>
+              <div class="grid-2 mt-2">
+                <a href="tel:0986213681" class="btn btn-outline btn-sm">☎ Hotline: 0986 213 681</a>
+                <a href="https://zalo.me/0986213681" target="_blank" class="btn btn-navy btn-sm">💬 Zalo Chị Gái Kế Toán</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><h4>Bản đồ Google Maps — Văn phòng Hà Đông</h4></div>
+            <div style="position:relative;height:280px;background:var(--bg-subtle);display:grid;place-items:center;padding:24px;text-align:center;">
+              <div>
+                <div style="font-size:2.5rem;">📍</div>
+                <strong class="text-navy">Số nhà 3, Ngõ 31/18m, Đường 18m, Phường Hà Đông, Hà Nội</strong>
+                <p class="text-xs text-muted mt-2 mb-4">[BACKEND_SLOT: Google Maps Iframe Embed API]</p>
+                <a href="https://maps.google.com/?q=Phuong+Ha+Dong+Ha+Noi" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Mở trên Google Maps ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

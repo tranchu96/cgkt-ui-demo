@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A01: Tổng quan Quản trị (Admin Overview) — Bình Vũ LMS</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="bv-admin-sidebar"></aside>
+    <div class="admin-main">
+      <header class="admin-topbar" id="bv-admin-topbar"></header>
+      <main class="admin-content">
+        <div class="flex-between mb-6" style="flex-wrap:wrap;">
+          <div>
+            <span class="badge badge-primary mb-1">A01 • Admin Overview</span>
+            <h1>Tổng quan Hoạt động Đào tạo</h1>
+          </div>
+          <a href="course-editor.html" class="btn btn-primary">+ Tạo khóa học mới</a>
+        </div>
+
+        <!-- KPI Cards -->
+        <div class="grid-4 mb-6">
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Tổng Doanh thu (Tháng 12)</div>
+            <div class="text-2xl font-bold text-primary num mt-1">428.500.000₫</div>
+            <span class="badge badge-success mt-2">↑ +24.5% so với tháng trước</span>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Học viên mới đăng ký</div>
+            <div class="text-2xl font-bold text-navy num mt-1">312 học viên</div>
+            <span class="badge badge-primary mt-2">↑ +18% tuần này</span>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Tỷ lệ hoàn thành khóa học</div>
+            <div class="text-2xl font-bold text-accent num mt-1">78.4%</div>
+            <span class="badge badge-accent mt-2">★ 4.9/5.0 đánh giá TB</span>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Khách chờ tư vấn</div>
+            <div class="text-2xl font-bold text-danger num mt-1">14 yêu cầu</div>
+            <a href="leads-manage.html" class="text-xs font-semibold text-primary mt-2" style="display:inline-block;">Xử lý ngay →</a>
+          </div></div>
+        </div>
+
+        <!-- SVG Revenue & Student Charts -->
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header flex-between">
+              <h3>Biểu đồ Doanh thu 6 Tháng (Triệu VNĐ)</h3>
+              <span class="badge badge-navy">2026</span>
+            </div>
+            <div class="card-body">
+              <svg viewBox="0 0 460 220" style="width:100%;height:auto;" aria-label="Biểu đồ doanh thu">
+                <line x1="30" y1="180" x2="440" y2="180" stroke="var(--border)" />
+                <g fill="var(--primary)">
+                  <rect x="48" y="105" width="38" height="75" rx="6" opacity="0.7" />
+                  <rect x="114" y="88" width="38" height="92" rx="6" opacity="0.75" />
+                  <rect x="180" y="72" width="38" height="108" rx="6" opacity="0.8" />
+                  <rect x="246" y="60" width="38" height="120" rx="6" opacity="0.88" />
+                  <rect x="312" y="42" width="38" height="138" rx="6" opacity="0.94" />
+                  <rect x="378" y="24" width="38" height="156" rx="6" />
+                </g>
+                <g fill="var(--text-muted)" font-size="11" text-anchor="middle">
+                  <text x="67" y="198">T7</text><text x="133" y="198">T8</text>
+                  <text x="199" y="198">T9</text><text x="265" y="198">T10</text>
+                  <text x="331" y="198">T11</text><text x="397" y="198">T12</text>
+                </g>
+                <g fill="var(--text-primary)" font-size="11" font-weight="700" text-anchor="middle">
+                  <text x="67" y="98">210</text><text x="133" y="81">255</text>
+                  <text x="199" y="65">298</text><text x="265" y="53">330</text>
+                  <text x="331" y="35">382</text><text x="397" y="17">428</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header flex-between">
+              <h3>Tăng trưởng Học viên Mới</h3>
+              <span class="badge badge-primary">+312 tháng này</span>
+            </div>
+            <div class="card-body">
+              <svg viewBox="0 0 460 220" style="width:100%;height:auto;" aria-label="Biểu đồ học viên">
+                <line x1="30" y1="180" x2="440" y2="180" stroke="var(--border)" />
+                <polyline fill="none" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"
+                  points="67,140 133,122 199,104 265,92 331,64 397,36" />
+                <g fill="var(--navy)">
+                  <circle cx="67" cy="140" r="5" /><circle cx="133" cy="122" r="5" />
+                  <circle cx="199" cy="104" r="5" /><circle cx="265" cy="92" r="5" />
+                  <circle cx="331" cy="64" r="5" /><circle cx="397" cy="36" r="6" />
+                </g>
+                <g fill="var(--text-muted)" font-size="11" text-anchor="middle">
+                  <text x="67" y="198">T7 (145)</text><text x="133" y="198">T8 (178)</text>
+                  <text x="199" y="198">T9 (210)</text><text x="265" y="198">T10 (234)</text>
+                  <text x="331" y="198">T11 (276)</text><text x="397" y="198">T12 (312)</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/admin-shell.js"></script>
+</body>
+</html>

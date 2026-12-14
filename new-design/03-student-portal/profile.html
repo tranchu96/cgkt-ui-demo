@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ sơ Học viên & Chứng chỉ Điện tử — Bình Vũ LMS</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header flex-between no-print" style="flex-wrap:wrap;" data-reveal>
+        <div>
+          <span class="badge badge-primary">S03 • Student Profile & E-Certificate</span>
+          <h1>Thông tin Tài khoản & Chứng chỉ Điện tử</h1>
+        </div>
+        <a href="my-courses.html" class="btn btn-outline btn-sm">← Khóa học của tôi</a>
+      </div>
+
+      <div class="grid-split" style="gap:28px; align-items:start;">
+        <!-- Thông tin cá nhân + Đổi mật khẩu -->
+        <div class="stack-md no-print" data-reveal>
+          <div class="card">
+            <div class="card-header"><h3>Thông tin Cá nhân Học viên</h3></div>
+            <form class="card-body" data-validate-form>
+              <div class="form-group">
+                <label class="form-label">Họ và tên</label>
+                <input class="input" type="text" required value="Nguyễn Thị Minh Anh" />
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label class="form-label">Email</label>
+                  <input class="input" type="email" required value="minhanh.kt@doanhnghiep.vn" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Số điện thoại</label>
+                  <input class="input" type="tel" required pattern="^(0[35789])[0-9]{8}$" value="0912456789" />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Lưu thay đổi hồ sơ</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><h3>Đổi Mật khẩu</h3></div>
+            <form class="card-body" data-validate-form>
+              <div class="form-group">
+                <label class="form-label">Mật khẩu hiện tại</label>
+                <input class="input" type="password" required minlength="6" placeholder="••••••••" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Mật khẩu mới</label>
+                <input class="input" type="password" required minlength="6" placeholder="Tối thiểu 6 ký tự" />
+              </div>
+              <button type="submit" class="btn btn-navy">Cập nhật mật khẩu</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Lịch sử đăng ký + Chứng chỉ điện tử -->
+        <div class="stack-md" data-reveal>
+          <div class="card no-print">
+            <div class="card-header"><h3>Lịch sử Đăng ký Khóa học</h3></div>
+            <div class="table-wrap" style="border:none;border-radius:0;">
+              <table class="table">
+                <thead><tr><th>Khóa học</th><th>Ngày ĐK</th><th>Học phí</th><th>Trạng thái</th></tr></thead>
+                <tbody>
+                  <tr><td>Thông tư 99/2025/TT-BTC</td><td>12/11/2026</td><td class="num">1.890.000₫</td><td><span class="badge badge-success">Đã kích hoạt</span></td></tr>
+                  <tr><td>Quản trị Thuế HKD 2026</td><td>05/10/2026</td><td class="num">1.290.000₫</td><td><span class="badge badge-primary">Hoàn thành</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Chứng chỉ điện tử -->
+          <div class="card certificate-print" id="certs" style="border:2px solid var(--primary); background:linear-gradient(135deg, var(--bg-surface), var(--bg-subtle));">
+            <div class="card-body card-body-lg text-center">
+              <img src="../media/images/logo-binhvu.png" alt="Bình Vũ" style="height:52px;width:auto;border-radius:8px;margin:0 auto 14px;" />
+              <div><span class="badge badge-accent mb-3">CHỨNG NHẬN HOÀN THÀNH KHÓA HỌC</span></div>
+              <h2 class="text-navy mb-2">CÔNG TY TNHH TƯ VẤN & ĐÀO TẠO BÌNH VŨ</h2>
+              <p class="text-xs text-muted mb-4">Trân trọng chứng nhận học viên</p>
+              <h1 class="text-primary mb-2">Nguyễn Thị Minh Anh</h1>
+              <p class="text-sm text-secondary mb-4">Đã hoàn thành xuất sắc chương trình đào tạo:<br/><strong>Quản trị Rủi ro Thuế Hộ Kinh Doanh, Nhà Thuốc & Spa/Clinic 2026</strong></p>
+              <div class="flex-between text-xs text-muted pt-4" style="border-top:1px solid var(--border);">
+                <span>Mã CC: <strong>BV-2026-8842</strong></span>
+                <span>Giám đốc: <strong>Ms. Vũ Thị Bình</strong></span>
+              </div>
+              <div class="flex-center gap-2 mt-6 no-print" style="flex-wrap:wrap;">
+                <button class="btn btn-primary btn-sm" onclick="window.print()">🖨 In / Lưu PDF Chứng chỉ</button>
+                <button class="btn btn-outline btn-sm" onclick="BV.toast('Đã sao chép mã chứng chỉ BV-2026-8842')">📋 Copy mã xác thực</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

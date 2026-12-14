@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A04: Theo dõi Chi tiết Khóa học — Admin Bình Vũ</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="bv-admin-sidebar"></aside>
+    <div class="admin-main">
+      <header class="admin-topbar" id="bv-admin-topbar"></header>
+      <main class="admin-content">
+        <div class="flex-between mb-6" style="flex-wrap:wrap;">
+          <div>
+            <span class="badge badge-primary mb-1">A04 • Course Analytics</span>
+            <h1>Chi tiết: Làm chủ Thông tư 99/2025/TT-BTC</h1>
+          </div>
+          <a href="courses-manage.html" class="btn btn-outline">← Danh sách khóa học</a>
+        </div>
+
+        <div class="grid-3 mb-6">
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Số người đã đăng ký</div>
+            <div class="text-2xl font-bold text-navy num mt-1">1.280 học viên</div>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Tổng học phí thu được</div>
+            <div class="text-2xl font-bold text-primary num mt-1">2.419.200.000₫</div>
+          </div></div>
+          <div class="card"><div class="card-body">
+            <div class="text-xs text-muted">Đánh giá trung bình</div>
+            <div class="text-2xl font-bold text-accent num mt-1">★ 4.9 / 5.0 (342)</div>
+          </div></div>
+        </div>
+
+        <div class="grid-sidebar">
+          <div class="card">
+            <div class="card-header"><h3>Danh sách Học viên & Tiến độ Hoàn thành</h3></div>
+            <div class="table-wrap" style="border:none;border-radius:0;">
+              <table class="table">
+                <thead><tr><th>Học viên</th><th>Ngày tham gia</th><th>Tiến độ</th><th>Trạng thái</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Nguyễn Thị Minh Anh</strong><div class="text-xs text-muted">minhanh@doanhnghiep.vn</div></td>
+                    <td>12/11/2026</td>
+                    <td style="min-width:140px;"><div class="flex-between text-xs mb-1"><span>18/24 buổi</span><strong>75%</strong></div><div class="progress"><div class="progress-bar" style="width:75%"></div></div></td>
+                    <td><span class="badge badge-warning">Đang học</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Trần Quốc Khánh</strong><div class="text-xs text-muted">khanh.kt@hoangduc.vn</div></td>
+                    <td>02/11/2026</td>
+                    <td><div class="flex-between text-xs mb-1"><span>24/24 buổi</span><strong>100%</strong></div><div class="progress"><div class="progress-bar" style="width:100%"></div></div></td>
+                    <td><span class="badge badge-success">Hoàn thành</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lê Thu Hương</strong><div class="text-xs text-muted">huong.le@songcat.vn</div></td>
+                    <td>28/10/2026</td>
+                    <td><div class="flex-between text-xs mb-1"><span>12/24 buổi</span><strong>50%</strong></div><div class="progress"><div class="progress-bar" style="width:50%"></div></div></td>
+                    <td><span class="badge badge-warning">Đang học</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><h4>Nhận xét gần đây của Học viên</h4></div>
+            <div class="card-body stack-md">
+              <div>
+                <div class="flex-between text-xs mb-1"><strong>Trần Quốc Khánh</strong><span class="text-accent">★★★★★</span></div>
+                <p class="text-xs text-secondary">"Bảng đối chiếu TT200 và TT99 rất dễ tra cứu, giải thích thuyết minh BCTC cực kỳ sát thực tế."</p>
+              </div>
+              <hr style="border:none;border-top:1px solid var(--border);" />
+              <div>
+                <div class="flex-between text-xs mb-1"><strong>Nguyễn Minh Anh</strong><span class="text-accent">★★★★★</span></div>
+                <p class="text-xs text-secondary">"Cô Bình giảng nhiệt tình, bài tập Excel áp dụng được ngay cho kỳ quyết toán."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/admin-shell.js"></script>
+</body>
+</html>

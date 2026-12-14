@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A03: Thêm / Chỉnh sửa Khóa học & Đề cương — Admin Bình Vũ</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="bv-admin-sidebar"></aside>
+    <div class="admin-main">
+      <header class="admin-topbar" id="bv-admin-topbar"></header>
+      <main class="admin-content">
+        <div class="flex-between mb-6" style="flex-wrap:wrap;">
+          <div>
+            <span class="badge badge-primary mb-1">A03 • Course & Curriculum Editor</span>
+            <h1>Thêm / Chỉnh sửa Khóa học & Đề cương</h1>
+          </div>
+          <a href="courses-manage.html" class="btn btn-outline">← Danh sách khóa học</a>
+        </div>
+
+        <form class="grid-sidebar" data-validate-form>
+          <div class="stack-md">
+            <div class="card">
+              <div class="card-header"><h3>Thông tin Cơ bản Khóa học</h3></div>
+              <div class="card-body">
+                <div class="form-group">
+                  <label class="form-label">Tên khóa học <span class="req">*</span></label>
+                  <input class="input" type="text" required value="Làm chủ Thông tư 99/2025/TT-BTC & Chuyển đổi từ TT200" />
+                </div>
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label class="form-label">Danh mục <span class="req">*</span></label>
+                    <select class="select" required>
+                      <option>Thông tư & Chuẩn mực</option>
+                      <option>Thuế Doanh nghiệp</option>
+                      <option>Hộ kinh doanh</option>
+                      <option>Báo cáo tài chính</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Học phí ưu đãi (VNĐ) <span class="req">*</span></label>
+                    <input class="input num" type="number" required value="1890000" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Giảng viên phụ trách</label>
+                    <input class="input" type="text" value="Ms. Vũ Thị Bình" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Mô tả khóa học <span class="req">*</span></label>
+                  <textarea class="textarea" required>Phân tích toàn diện những điểm thay đổi mang tính đột phá của Thông tư 99/2025/TT-BTC so với Thông tư 200/2014.</textarea>
+                </div>
+              </div>
+            </div>
+
+            <!-- Curriculum Builder -->
+            <div class="card">
+              <div class="card-header flex-between">
+                <h3>Công cụ Dựng Chương học & Đề cương từng buổi</h3>
+                <button type="button" class="btn btn-outline btn-sm" onclick="addChapter()">+ Thêm chương học</button>
+              </div>
+              <div class="card-body stack-sm" id="chapters-box">
+                <div class="card" style="background:var(--bg-subtle);">
+                  <div class="card-body">
+                    <div class="flex-between mb-2">
+                      <strong>Chương 1: Tổng quan Thông tư 99/2025/TT-BTC</strong>
+                      <button type="button" class="btn btn-ghost btn-sm text-danger" onclick="this.closest('.card').remove()">Xóa</button>
+                    </div>
+                    <input class="input mb-2" type="text" value="Buổi 1.1: Bối cảnh ban hành & Bảng đối chiếu tài khoản (40 phút)" />
+                    <input class="input" type="text" value="Buổi 1.2: Thực hành chuyển đổi số dư đầu kỳ trên Excel (25 phút)" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card">
+            <div class="card-header"><h4>Xuất bản Khóa học</h4></div>
+            <div class="card-body stack-sm">
+              <div class="course-thumb" style="border-radius:var(--radius-sm);">
+                <img src="../media/images/real-classroom.jpg" alt="Thumbnail" />
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" onclick="BV.toast('Mở trình chọn ảnh thumbnail...')">Đổi ảnh Thumbnail</button>
+              <button type="submit" class="btn btn-primary btn-lg btn-block mt-2">Lưu & Xuất bản</button>
+            </div>
+          </aside>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/admin-shell.js"></script>
+  <script>
+    function addChapter() {
+      const idx = document.querySelectorAll('#chapters-box > .card').length + 1;
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.style.background = 'var(--bg-subtle)';
+      div.innerHTML = `<div class="card-body">
+        <div class="flex-between mb-2"><strong>Chương ${idx}: Nội dung mới</strong>
+        <button type="button" class="btn btn-ghost btn-sm text-danger" onclick="this.closest('.card').remove()">Xóa</button></div>
+        <input class="input" type="text" placeholder="Nhập tên buổi học & thời lượng..." />
+      </div>`;
+      document.getElementById('chapters-box').appendChild(div);
+      BV.toast(`Đã thêm Chương ${idx}`);
+    }
+  </script>
+</body>
+</html>

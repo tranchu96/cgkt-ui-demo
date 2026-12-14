@@ -1,0 +1,36 @@
+I. Thành phần dùng chung
+- C01 — Header & Navigation: Header đa cấp; Mega menu danh mục khóa học; tìm kiếm thông minh; avatar và dropdown tài khoản.
+- C02 — Footer: Liên kết điều hướng và chứng nhận đào tạo.
+- C03 — Mobile Navigation: Drawer menu dành cho điện thoại.
+- C04 — Floating Contact: Nút liên hệ nổi Zalo, Messenger, Hotline.
+- C05 — Modal tư vấn / nhận tài liệu: Form đăng ký và kiểm tra dữ liệu realtime.
+- C06 — Đăng nhập: Form đăng nhập; xác thực tài khoản.
+- C07 — Đăng ký: Form đăng ký thành viên.
+- C08 — Social Login: Đăng nhập/đăng ký Google và Facebook.
+- C09 — Xác thực OTP: Giao diện nhập mã xác thực.
+- C10 — Quên mật khẩu: Form yêu cầu khôi phục mật khẩu.
+- C11 — Thiết lập mật khẩu mới: Form nhập và xác nhận mật khẩu mới.
+
+II. Public Portal – Website khách truy cập
+- P01 — Trang chủ: Banner giới thiệu tổ chức đào tạo; 4–5 khóa học nổi bật/giảm giá kèm học phí; giới thiệu giảng viên; đánh giá học viên; 3 tin tức; 3 tài nguyên miễn phí; form tư vấn.
+- P02 — Trang giới thiệu: Lịch sử hình thành; sứ mệnh, tầm nhìn; đội ngũ chuyên gia; cơ sở vật chất; chứng nhận đối tác đào tạo.
+- P03 — Danh sách khóa học: Tìm kiếm theo tên; lọc theo lĩnh vực/chuyên mục; card có thumbnail, học phí, số sao đánh giá; phân trang.
+- P04 — Chi tiết khóa học: Tóm tắt; học phí; số bài giảng, bài tập; số học viên; đối tượng học; giảng viên; đề cương theo buổi học dạng accordion.
+- P05 — Danh sách tin tức & sự kiện: Tìm kiếm; lọc chủ đề; bài viết tiêu điểm; lưới bài viết; phân trang.
+- P06 — Chi tiết tin tức: Ảnh bìa; tác giả; ngày đăng; mục lục TOC; nội dung chuẩn typography; bài viết liên quan.
+- P07 — Danh sách tài nguyên miễn phí: Tìm kiếm; lọc chủ đề; ebook/template; định dạng PDF, Slide, Source Code; phân trang.
+- P08 — Chi tiết tài nguyên: Thông tin chi tiết; mục lục xem trước; form thu thập thông tin/email để nhận link tải.
+- P09 — Liên hệ & đăng ký tư vấn: Form liên hệ có validation realtime; Google Maps; Hotline, Email, Zalo, địa chỉ.
+
+III. Student Portal – Hệ thống học tập
+- S01 — Khóa học của tôi: Danh sách khóa học đã đăng ký; progress bar; số buổi đã học/tổng số buổi; trạng thái hoàn thành.
+- S02 — Vào học / Learning Player: Video Player; tên và thời lượng video; danh sách học phần accordion; trạng thái hoàn thành từng phần; bài tập thực hành; điểm gần nhất; nhận xét và đánh giá khóa học.
+- S03 — Hồ sơ học viên: Thông tin cá nhân; đổi mật khẩu; lịch sử đăng ký khóa học; chứng chỉ điện tử.
+
+IV. Admin Dashboard – Quản trị đào tạo
+- A01 — Dashboard tổng quan: Sidebar; header quản trị; thông báo; avatar; KPI doanh thu, học viên mới, tỷ lệ hoàn thành; biểu đồ doanh thu và học viên.
+- A02 — Quản lý danh sách khóa học: Datatable; tìm kiếm; lọc danh mục/trạng thái; phân trang; bật/tắt kích hoạt; sửa và xóa khóa học.
+- A03 — Thêm / Chỉnh sửa khóa học: Form tên khóa học, mô tả, học phí, giảng viên; công cụ xây dựng chương học và đề cương từng buổi.
+- A04 — Thống kê chi tiết khóa học: Số người đăng ký; tổng học phí; danh sách học viên; tiến độ từng học viên; nhận xét, đánh giá.
+- A05 — Quản lý tin tức & tài nguyên: Danh sách bài viết và tài liệu; form thêm mới/chỉnh sửa; phân loại chuyên mục; quản lý file đính kèm.
+- A06 — Quản lý liên hệ & tư vấn: Danh sách khách đăng ký tư vấn; lọc theo ngày và khóa học quan tâm; trạng thái chưa xử lý, đang tư vấn, đã chốt thành công.

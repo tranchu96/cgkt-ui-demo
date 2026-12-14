@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub Bộ Giao diện UX/UI — Bình Vũ | Chị Gái Kế Toán (HĐ 20261201/BV-MR.CHU)</title>
+  <link rel="stylesheet" href="tokens/tokens.css" />
+  <link rel="stylesheet" href="assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <section class="section section-navy">
+    <div class="container flex-between" style="flex-wrap:wrap; gap:24px;">
+      <div style="max-width:720px;">
+        <span class="badge badge-accent mb-3">Hợp đồng 20261201/BV-MR.CHU • Điều 4 & Profile PDF</span>
+        <h1 class="mb-3">Trung tâm Điều hướng Bộ Giao diện Bình Vũ LMS</h1>
+        <p class="text-secondary mb-6">Toàn bộ hệ thống UX/UI Website & Học tập Trực tuyến cho <strong>Công ty TNHH Tư vấn & Đào tạo Quản trị Doanh nghiệp Bình Vũ</strong> (Ms. Vũ Thị Bình — Chị Gái Kế Toán). Kiến trúc Zero-build, chạy offline 100%, sẵn sàng ghép Backend.</p>
+        <div class="flex-wrap gap-3">
+          <a href="02-public-portal/home.html" class="btn btn-primary btn-lg">Mở Trang chủ (Public) →</a>
+          <a href="03-student-portal/my-courses.html" class="btn btn-accent btn-lg">Student Portal (LMS)</a>
+          <a href="04-admin-dashboard/overview.html" class="btn btn-outline btn-lg" style="color:#fff;border-color:rgba(255,255,255,0.35);">Admin Dashboard</a>
+        </div>
+      </div>
+      <div class="stats-2" style="width:100%;max-width:340px;">
+        <div class="card" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);"><div class="card-body text-center">
+          <div class="text-3xl font-bold num" style="color:#BEF264;">21</div>
+          <div class="text-xs" style="color:#CBD5E1;">Màn hình & Styleguide</div>
+        </div></div>
+        <div class="card" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);"><div class="card-body text-center">
+          <div class="text-3xl font-bold num" style="color:#FBBF24;">100%</div>
+          <div class="text-xs" style="color:#CBD5E1;">Bám sát Điều 4 HĐ</div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container stack-md">
+      <!-- Tài liệu PM & BA -->
+      <div class="card" data-reveal>
+        <div class="card-body flex-between" style="flex-wrap:wrap;gap:16px;">
+          <div>
+            <span class="badge badge-navy mb-2">Tài liệu Dự án (PM & BA)</span>
+            <h3>PRD.md • TECH_ARCHITECTURE.md • PLAN.md</h3>
+            <p class="text-xs text-muted">Lưu trữ trong <code>new-design/docs/</code> và trực quan hóa Design System tại <code>tokens/tokens.html</code>.</p>
+          </div>
+          <div class="flex-wrap gap-2">
+            <a href="tokens/tokens.html" class="btn btn-primary btn-sm">🎨 Xem Design Tokens</a>
+            <a href="docs/PRD.md" class="btn btn-outline btn-sm">📄 PRD.md</a>
+            <a href="docs/TECH_ARCHITECTURE.md" class="btn btn-outline btn-sm">🏗 TECH_ARCHITECTURE.md</a>
+            <a href="docs/PLAN.md" class="btn btn-outline btn-sm">📅 PLAN.md</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- I. Dùng chung & Auth -->
+      <section data-reveal>
+        <h2 class="mb-4">I. Thành phần Dùng chung & Auth Flow</h2>
+        <div class="grid-3">
+          <a href="01-shared-auth/layout-components.html" class="card card-hover"><div class="card-body">
+            <span class="badge badge-primary mb-2">C01–C02</span>
+            <h4>Master Layouts & Floating Tư vấn</h4>
+            <p class="text-xs text-secondary mt-1">Header đa cấp, Mega menu, Smart search, Footer, Drawer mobile, Zalo/Msg/Hotline & Modal tư vấn.</p>
+          </div></a>
+          <a href="01-shared-auth/auth-flow.html" class="card card-hover"><div class="card-body">
+            <span class="badge badge-primary mb-2">C03</span>
+            <h4>Cụm Xác thực Tài khoản (Auth)</h4>
+            <p class="text-xs text-secondary mt-1">Đăng nhập, Đăng ký, Social Login (Google/FB), OTP 6 số, Quên & Đặt lại mật khẩu.</p>
+          </div></a>
+          <a href="tokens/tokens.html" class="card card-hover"><div class="card-body">
+            <span class="badge badge-navy mb-2">Styleguide</span>
+            <h4>Design Tokens Bình Vũ</h4>
+            <p class="text-xs text-secondary mt-1">Bảng màu Olive Green & Navy, Font Be Vietnam Pro offline, Buttons, Forms.</p>
+          </div></a>
+        </div>
+      </section>
+
+      <!-- II. Public Portal (9 màn hình) -->
+      <section data-reveal>
+        <h2 class="mb-4">II. Giao diện Khách truy cập (Public Portal — 9 màn hình)</h2>
+        <div class="grid-3">
+          <a href="02-public-portal/home.html" class="card card-hover"><div class="card-body"><span class="badge badge-accent mb-2">P01</span><h4>Trang chủ (Landing Page)</h4><p class="text-xs text-secondary mt-1">Hero Ms. Bình Vũ, 5 khóa học nổi bật, Giảng viên, Đánh giá, 3 Tin tức, 3 Tài nguyên, Tư vấn.</p></div></a>
+          <a href="02-public-portal/about.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">P02</span><h4>Giới thiệu (About Us)</h4><p class="text-xs text-secondary mt-1">Lịch sử, Sứ mệnh, 11+ cột mốc Ms. Bình Vũ, Cơ sở vật chất, Đối tác MISA/HTV9.</p></div></a>
+          <a href="02-public-portal/courses.html" class="card card-hover"><div class="card-body"><span class="badge badge-primary mb-2">P03</span><h4>Danh sách Khóa học</h4><p class="text-xs text-secondary mt-1">Tìm kiếm, lọc đa tiêu chí, card thumbnail, học phí, sao đánh giá, phân trang.</p></div></a>
+          <a href="02-public-portal/course-detail.html" class="card card-hover"><div class="card-body"><span class="badge badge-primary mb-2">P04</span><h4>Chi tiết Khóa học</h4><p class="text-xs text-secondary mt-1">Tóm tắt, học phí, đối tượng, giảng viên, đề cương từng buổi dạng accordion.</p></div></a>
+          <a href="02-public-portal/news.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">P05</span><h4>Tin tức & Sự kiện</h4><p class="text-xs text-secondary mt-1">Tìm kiếm, lọc chủ đề, bài tiêu điểm (MISA/Hoàng Đức/Song Cát), phân trang.</p></div></a>
+          <a href="02-public-portal/news-detail.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">P06</span><h4>Chi tiết Tin tức</h4><p class="text-xs text-secondary mt-1">Typography chuẩn, ảnh bìa, tác giả, mục lục TOC sticky & bài liên quan.</p></div></a>
+          <a href="02-public-portal/resources.html" class="card card-hover"><div class="card-body"><span class="badge badge-primary mb-2">P07</span><h4>Tài nguyên Miễn phí</h4><p class="text-xs text-secondary mt-1">Tìm kiếm, lọc chủ đề, định dạng tải về PDF / Slide / Source Code Excel.</p></div></a>
+          <a href="02-public-portal/resource-detail.html" class="card card-hover"><div class="card-body"><span class="badge badge-primary mb-2">P08</span><h4>Chi tiết Tài nguyên</h4><p class="text-xs text-secondary mt-1">Mục lục xem trước + Form thu thập thông tin/email nhận link tải.</p></div></a>
+          <a href="02-public-portal/contact.html" class="card card-hover"><div class="card-body"><span class="badge badge-accent mb-2">P09</span><h4>Liên hệ & Đăng ký tư vấn</h4><p class="text-xs text-secondary mt-1">Validation realtime, Google Maps Hà Đông, Hotline/Zalo/Email.</p></div></a>
+        </div>
+      </section>
+
+      <!-- III. Student Portal (3 màn hình) -->
+      <section data-reveal>
+        <h2 class="mb-4">III. Giao diện Người học (Student Portal / LMS — 3 màn hình)</h2>
+        <div class="grid-3">
+          <a href="03-student-portal/my-courses.html" class="card card-hover"><div class="card-body"><span class="badge badge-primary mb-2">S01</span><h4>Khóa học của tôi</h4><p class="text-xs text-secondary mt-1">Danh sách khóa đã ĐK, thanh tiến trình số buổi đã học/tổng số buổi.</p></div></a>
+          <a href="03-student-portal/learning-player.html" class="card card-hover"><div class="card-body"><span class="badge badge-primary mb-2">S02</span><h4>Vào học (Learning Player)</h4><p class="text-xs text-secondary mt-1">Video player, accordion học phần, bài tập thực hành + điểm, đánh giá khóa học.</p></div></a>
+          <a href="03-student-portal/profile.html" class="card card-hover"><div class="card-body"><span class="badge badge-accent mb-2">S03</span><h4>Hồ sơ & Chứng chỉ Điện tử</h4><p class="text-xs text-secondary mt-1">Thông tin cá nhân, đổi mật khẩu, lịch sử ĐK, chứng chỉ điện tử in PDF.</p></div></a>
+        </div>
+      </section>
+
+      <!-- IV. Admin Dashboard (6 màn hình) -->
+      <section data-reveal>
+        <h2 class="mb-4">IV. Giao diện Quản trị Đào tạo (Admin Dashboard — 6 màn hình)</h2>
+        <div class="grid-3">
+          <a href="04-admin-dashboard/overview.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">A01</span><h4>Admin Layout & Tổng quan</h4><p class="text-xs text-secondary mt-1">Sidebar, Topbar, KPI doanh thu/học viên/hoàn thành, biểu đồ SVG.</p></div></a>
+          <a href="04-admin-dashboard/courses-manage.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">A02</span><h4>Quản lý Danh sách Khóa học</h4><p class="text-xs text-secondary mt-1">Datatable tìm kiếm, lọc, toggle kích hoạt, sửa & xóa khóa học.</p></div></a>
+          <a href="04-admin-dashboard/course-editor.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">A03</span><h4>Thêm / Sửa Khóa học & Đề cương</h4><p class="text-xs text-secondary mt-1">Form thông tin khóa học & công cụ dựng chương/buổi học.</p></div></a>
+          <a href="04-admin-dashboard/course-analytics.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">A04</span><h4>Theo dõi chi tiết Khóa học</h4><p class="text-xs text-secondary mt-1">Tổng học phí, danh sách & tiến độ từng học viên, nhận xét đánh giá.</p></div></a>
+          <a href="04-admin-dashboard/cms-content.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">A05</span><h4>Quản lý Tin tức & Tài nguyên</h4><p class="text-xs text-secondary mt-1">Danh sách bài viết/tài liệu, form CMS & quản lý file đính kèm.</p></div></a>
+          <a href="04-admin-dashboard/leads-manage.html" class="card card-hover"><div class="card-body"><span class="badge badge-navy mb-2">A06</span><h4>Quản lý Liên hệ & Tư vấn</h4><p class="text-xs text-secondary mt-1">Lọc theo ngày/khóa học, cập nhật trạng thái xử lý tư vấn.</p></div></a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

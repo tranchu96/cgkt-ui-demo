@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tài nguyên Miễn phí (Ebook, Slide, Template) — Bình Vũ LMS</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="badge badge-primary">P07 • Kho Tài nguyên Miễn phí</span>
+        <h1>Ebook, Slide Hội thảo & Template Excel Kế toán</h1>
+        <p class="text-secondary">Tải miễn phí bộ tài liệu chuẩn hóa từ các hội thảo lớn của Ms. Bình Vũ & MISA (PDF, Slide, Source Code / Excel Macro).</p>
+      </div>
+
+      <div class="flex-between mb-6" style="flex-wrap:wrap;gap:12px;" data-reveal>
+        <div class="flex-wrap gap-2">
+          <button class="btn btn-primary btn-sm" onclick="filterRes('all', this)">Tất cả định dạng</button>
+          <button class="btn btn-outline btn-sm" onclick="filterRes('PDF', this)">PDF Ebook</button>
+          <button class="btn btn-outline btn-sm" onclick="filterRes('Slide', this)">Slide Hội thảo</button>
+          <button class="btn btn-outline btn-sm" onclick="filterRes('Source Code', this)">Source Code / Excel</button>
+        </div>
+        <input class="input inline-search-input" id="res-search" type="search" placeholder="Tìm tài liệu miễn phí..." style="max-width:280px;" />
+      </div>
+
+      <div class="grid-3 mb-8" id="res-grid"></div>
+
+      <div class="flex-center gap-2">
+        <button class="btn btn-outline btn-sm">« Trước</button>
+        <button class="btn btn-primary btn-sm">1</button>
+        <button class="btn btn-outline btn-sm">Sau »</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script>
+    let resFmt = 'all';
+    const resGrid = document.getElementById('res-grid');
+    const resSearch = document.getElementById('res-search');
+
+    function renderRes() {
+      const q = resSearch.value.trim().toLowerCase();
+      const items = window.BV_DATA.resources.filter(r =>
+        (resFmt === 'all' || r.format === resFmt) &&
+        (r.title.toLowerCase().includes(q) || r.desc.toLowerCase().includes(q))
+      );
+      resGrid.innerHTML = items.map(r => `
+        <article class="card card-hover">
+          <div class="course-thumb"><img src="../media/images/${r.thumb}" alt="${r.title}" />
+            <div class="course-badge-float"><span class="badge badge-accent">${r.format}</span></div>
+          </div>
+          <div class="card-body">
+            <div class="flex-between text-xs text-muted mb-2">
+              <span>${r.topic}</span>
+              <span>⬇ ${r.downloads.toLocaleString('vi-VN')} lượt</span>
+            </div>
+            <h3 class="mb-2"><a href="resource-detail.html">${r.title}</a></h3>
+            <p class="text-sm text-secondary mb-4">${r.desc}</p>
+            <a href="resource-detail.html" class="btn btn-primary btn-sm btn-block">Xem trước & Tải về (${r.pages})</a>
+          </div>
+        </article>
+      `).join('');
+    }
+    window.filterRes = (fmt, btn) => {
+      btn.parentElement.querySelectorAll('button').forEach(b => b.className = 'btn btn-outline btn-sm');
+      btn.className = 'btn btn-primary btn-sm';
+      resFmt = fmt;
+      renderRes();
+    };
+    resSearch.addEventListener('input', renderRes);
+    renderRes();
+  </script>
+</body>
+</html>

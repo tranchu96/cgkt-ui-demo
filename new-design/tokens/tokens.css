@@ -1,0 +1,219 @@
+/*
+  Bình Vũ | Chị Gái Kế Toán — Design Tokens v1.0
+  Brand Identity: Forest/Olive Green (#4D7C0F / #5A8322) + Deep Navy (#0F2942) + Sage Whisper (#F8FAF5) + Warm Amber (#D97706)
+  100% Offline-capable with Be Vietnam Pro .woff2
+*/
+
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../media/53e45098eac42afb-s.p.1uklb5el4zgvl.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../media/85ea1b3aadcead52-s.05i4gb4p0piv4.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../media/3c285486269019b7-s.p.2g-0we2o5_ngd.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../media/625a092f804baad3-s.p.1zvg0ggiaivzo.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../media/6afabefbb32d7517-s.0jaqhc1tb-5xm.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../media/a4f4f75ad654963f-s.p.1hvvd1t-trplq.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../media/8ffc259da9d23054-s.p.10uaeld2xxvpt.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../media/9e486ba39c38fb8a-s.2bbpeapf-lbjw.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../media/6f42e0a3b0519c4d-s.p.13y-iz2lazqtb.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../media/fcf129058e6e31f2-s.p.1ubek13yfcpkr.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../media/7b74840ea7c05e95-s.0t1_atrj_pkiu.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../media/3eca85881bcfa204-s.p.0unco9n87mni8.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* === BRAND COLORS: Bình Vũ Editorial & Executive === */
+  --primary: #4D7C0F;          /* Forest Olive Green (Logo Bình Vũ) */
+  --primary-hover: #3F6212;
+  --primary-light: #65A30D;
+  --primary-soft: #ECFCCB;
+  --primary-rgb: 77, 124, 15;
+
+  --navy: #0F2942;             /* Executive Deep Navy (Profile Heading) */
+  --navy-hover: #173B5E;
+  --navy-soft: #E8F0F8;
+
+  --accent: #D97706;           /* Warm Amber / Gold */
+  --accent-soft: #FEF3C7;
+
+  /* === SURFACES === */
+  --bg-page: #F8FAF5;          /* Sage Whisper */
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EEF3E6;        /* Soft Sage from Profile PDF */
+  --bg-glass: rgba(255, 255, 255, 0.86);
+
+  /* === TEXT === */
+  --text-primary: #0F2942;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-inverse: #FFFFFF;
+
+  /* === SEMANTIC === */
+  --success: #15803D;
+  --success-soft: #DCFCE7;
+  --warning: #D97706;
+  --warning-soft: #FEF3C7;
+  --danger: #DC2626;
+  --danger-soft: #FEE2E2;
+  --info: #0284C7;
+  --info-soft: #E0F2FE;
+
+  /* === BORDERS & SHADOWS === */
+  --border: #DCE5D3;
+  --border-strong: #C5D3B6;
+  --shadow-xs: 0 1px 2px rgba(15, 41, 66, 0.04);
+  --shadow-sm: 0 2px 6px -1px rgba(15, 41, 66, 0.06), 0 1px 2px -1px rgba(15, 41, 66, 0.04);
+  --shadow-md: 0 10px 25px -5px rgba(15, 41, 66, 0.08), 0 4px 10px -4px rgba(15, 41, 66, 0.04);
+  --shadow-lg: 0 20px 40px -10px rgba(15, 41, 66, 0.14), 0 8px 16px -6px rgba(15, 41, 66, 0.06);
+  --shadow-glow: 0 0 0 4px rgba(77, 124, 15, 0.15);
+
+  /* === TYPOGRAPHY === */
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.84375rem;   /* 13.5px — dễ đọc cho metadata & nhãn phụ */
+  --text-sm: 0.9375rem;    /* 15px — mô tả ngắn, form, nội dung card */
+  --text-base: 1.03125rem; /* 16.5px — văn bản chính */
+  --text-lg: 1.15rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.375rem;
+  --text-5xl: 3rem;
+
+  /* === RADIUS & SPACING === */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --container-max: 1240px;
+  --nav-height: 76px;
+  --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --primary: #84CC16;
+  --primary-hover: #A3E635;
+  --primary-light: #BEF264;
+  --primary-soft: rgba(132, 204, 22, 0.15);
+  --primary-rgb: 132, 204, 22;
+
+  --navy: #38BDF8;
+  --navy-hover: #7DD3FC;
+  --navy-soft: rgba(56, 189, 248, 0.12);
+
+  --accent: #FBBF24;
+  --accent-soft: rgba(251, 191, 36, 0.14);
+
+  --bg-page: #09110D;
+  --bg-surface: #111C16;
+  --bg-subtle: #1A2B22;
+  --bg-glass: rgba(17, 28, 22, 0.88);
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #A3B8AE;
+  --text-muted: #6E877B;
+  --text-inverse: #09110D;
+
+  --success: #4ADE80;
+  --success-soft: rgba(74, 222, 128, 0.15);
+  --warning: #FBBF24;
+  --warning-soft: rgba(251, 191, 36, 0.15);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+  --info: #38BDF8;
+  --info-soft: rgba(56, 189, 248, 0.15);
+
+  --border: #22352A;
+  --border-strong: #2E4839;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 40px -10px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 0 4px rgba(132, 204, 22, 0.2);
+}

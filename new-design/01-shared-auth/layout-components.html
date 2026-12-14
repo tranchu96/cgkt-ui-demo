@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C01–C02: Master Layouts & Tiện ích Tương tác — Bình Vũ</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="badge badge-primary">Điều 4 • Nhóm I — Thành phần Dùng chung</span>
+        <h1>Master Layouts, Khung Điều hướng & Tiện ích Tư vấn</h1>
+        <p class="text-secondary">Trình diễn toàn bộ thành phần dùng chung trên Desktop, Tablet và Mobile: Header đa cấp, Mega Menu khóa học, Smart Search, User Dropdown, Floating Contact và Modal Tư vấn realtime.</p>
+      </div>
+
+      <div class="grid-3 mb-8" data-reveal>
+        <div class="card card-hover">
+          <div class="card-body">
+            <span class="badge badge-navy mb-3">C01 — Master Header</span>
+            <h3>Mega Menu & Spotlight Search (Ctrl+K)</h3>
+            <p class="text-sm text-secondary mt-2 mb-4">Rê chuột vào mục <strong>"Khóa học ▾"</strong> hoặc bấm nút tìm kiếm tinh gọn (hoặc phím tắt <code>Ctrl+K</code>) để mở Spotlight phân nhóm Khóa học / Tin tức / Tài nguyên.</p>
+            <button class="btn btn-outline btn-sm" data-cmd-open>Mở Spotlight Search (Ctrl+K)</button>
+          </div>
+        </div>
+
+        <div class="card card-hover">
+          <div class="card-body">
+            <span class="badge badge-accent mb-3">C02 — Floating & Modal</span>
+            <h3>Hộp thoại Tư vấn Realtime</h3>
+            <p class="text-sm text-secondary mt-2 mb-4">Bộ nút nổi Zalo, Messenger, Hotline luôn bám góc phải màn hình. Modal đăng ký tư vấn kiểm tra SĐT Việt Nam & Email theo thời gian thực.</p>
+            <button class="btn btn-primary btn-sm" data-modal-open="modal-consult">Mở Modal Tư vấn</button>
+          </div>
+        </div>
+
+        <div class="card card-hover">
+          <div class="card-body">
+            <span class="badge badge-success mb-3">C03 — Auth Flow</span>
+            <h3>Xác thực & Social Login</h3>
+            <p class="text-sm text-secondary mt-2 mb-4">Hỗ trợ đầy đủ Đăng nhập, Đăng ký, Google/Facebook, OTP 6 số, Quên & Đặt lại mật khẩu ở cả chế độ trang riêng và popup.</p>
+            <a href="auth-flow.html" class="btn btn-navy btn-sm">Xem cụm Auth Flow →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-reveal>
+        <div class="card-header flex-between">
+          <div>
+            <h3>Ghi chú Kiến trúc ghép Backend</h3>
+            <p class="text-xs text-muted">Header, Footer, Floating Contact & Modal được inject tự động từ <code>assets/app.js</code> hoặc tách thành partial template trong Laravel/WordPress.</p>
+          </div>
+          <span class="badge badge-primary">Backend-Ready</span>
+        </div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <h4 class="mb-2">1. Dữ liệu động (<code>assets/data.js</code>)</h4>
+              <p class="text-sm text-secondary">Mọi danh mục khóa học, bài viết, tài nguyên trong Mega Menu và Smart Search đều đọc từ <code>window.BV_DATA</code>, dễ dàng thay thế bằng REST API <code>fetch()</code>.</p>
+            </div>
+            <div>
+              <h4 class="mb-2">2. Responsive & Dark Mode</h4>
+              <p class="text-sm text-secondary">Tự động chuyển sang Mobile Drawer khi màn hình &le; 768px và lưu trạng thái Light/Dark Mode vào <code>localStorage</code>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
