@@ -10,54 +10,316 @@
 <body>
   <div id="bv-header"></div>
 
-  <!-- 1. HERO BANNER -->
-  <section class="hero-section">
-    <div class="container hero-grid">
-      <div data-reveal>
-        <span class="badge badge-primary mb-4">✦ Chị Gái Kế Toán • 23+ Năm Thực Chiến</span>
-        <h1 class="mb-4">Làm chủ <span class="text-primary">Chính sách Thuế 2026</span> & Quản trị Tài chính Doanh nghiệp</h1>
-        <p class="text-lg text-secondary mb-6">Đồng hành cùng <strong>Ms. Vũ Thị Bình</strong> — Giám đốc Công ty TNHH Tư vấn & Đào tạo Quản trị Doanh nghiệp Bình Vũ. Hệ thống bài giảng chuẩn Thông tư 99/2025, Dự thảo 133 & Ứng dụng AI Kế toán.</p>
-        <div class="flex-wrap gap-3 mb-8">
-          <a href="courses.html" class="btn btn-primary btn-lg">Khám phá Khóa học →</a>
-          <button class="btn btn-outline btn-lg" data-modal-open="modal-consult">Đăng ký Tư vấn 1-1</button>
-        </div>
-        <div class="stats-3">
-          <div><div class="text-2xl font-bold text-navy num">23+ năm</div><div class="text-xs text-muted">Kinh nghiệm Thuế - Kế toán</div></div>
-          <div><div class="text-2xl font-bold text-primary num">279K+</div><div class="text-xs text-muted">Follower Chị Gái Kế Toán</div></div>
-          <div><div class="text-2xl font-bold text-navy num">1.000+</div><div class="text-xs text-muted">Khách mời / Hội thảo</div></div>
-        </div>
-      </div>
+  <!-- 1 & 2. UNIFIED HERO + TRUST BAND -->
+  <div class="hero-trust-band">
+    <!-- Decorative botanical leaves & layered organic bottom wave -->
+    <svg class="hero-decor-leaf is-top-left" viewBox="0 0 220 180" fill="none" aria-hidden="true">
+      <defs>
+        <radialGradient id="bv-leaf-tl-glow" cx="15%" cy="15%" r="85%">
+          <stop offset="0%" stop-color="#84CC16" stop-opacity="0.34"/>
+          <stop offset="55%" stop-color="#A3E635" stop-opacity="0.14"/>
+          <stop offset="100%" stop-color="#A3E635" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="bv-leaf-tl-blade" x1="0" y1="0" x2="170" y2="140" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#65A30D" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#BEF264" stop-opacity="0.04"/>
+        </linearGradient>
+        <filter id="bv-leaf-tl-blur" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="5"/>
+        </filter>
+      </defs>
+      <circle cx="30" cy="24" r="140" fill="url(#bv-leaf-tl-glow)"/>
+      <g filter="url(#bv-leaf-tl-blur)">
+        <path d="M-8 -8C42 4 84 36 106 82C56 80 14 48 -8 -8Z" fill="url(#bv-leaf-tl-blade)"/>
+        <path d="M-10 26C30 34 62 62 78 102C36 96 4 68 -10 26Z" fill="url(#bv-leaf-tl-blade)"/>
+      </g>
+    </svg>
 
-      <div class="hero-image-frame" data-reveal>
-        <img src="../media/images/real-avatar-portrait.jpg" alt="Ms. Vũ Thị Bình — Chị Gái Kế Toán" style="object-position:center top;" />
-        <div class="hero-float-badge">
-          <div>
-            <div class="font-bold text-sm">Ms. Vũ Thị Bình (Chị Gái Kế Toán)</div>
-            <div class="text-xs text-muted">279K Followers Facebook • Diễn giả MISA • HTV9</div>
+    <svg class="hero-decor-leaf is-top-right" viewBox="0 0 260 200" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-leaf-tr-1" x1="255" y1="10" x2="92" y2="74" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#3F6E0B"/>
+          <stop offset="48%" stop-color="#65A30D"/>
+          <stop offset="100%" stop-color="#9BE134"/>
+        </linearGradient>
+        <linearGradient id="bv-leaf-tr-2" x1="248" y1="4" x2="112" y2="132" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#355E08"/>
+          <stop offset="52%" stop-color="#5B9A12"/>
+          <stop offset="100%" stop-color="#A3E635"/>
+        </linearGradient>
+        <linearGradient id="bv-leaf-tr-3" x1="258" y1="48" x2="152" y2="174" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#2E5407"/>
+          <stop offset="58%" stop-color="#4D880E"/>
+          <stop offset="100%" stop-color="#84CC16"/>
+        </linearGradient>
+        <linearGradient id="bv-leaf-tr-hi" x1="240" y1="10" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ECFCCB" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#ECFCCB" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="bv-leaf-tr-shadow" x="-15%" y="-15%" width="130%" height="140%">
+          <feDropShadow dx="-4" dy="8" stdDeviation="6" flood-color="#2C5207" flood-opacity="0.18"/>
+        </filter>
+      </defs>
+      <g filter="url(#bv-leaf-tr-shadow)">
+        <!-- Upper horizontal-arching leaf -->
+        <path d="M254 4C202 -2 142 14 96 52C146 58 206 42 254 4Z" fill="url(#bv-leaf-tr-1)"/>
+        <path d="M252 6C204 12 150 28 102 50" stroke="#D9F99D" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+        <path d="M204 14C190 22 178 30 170 40M174 22C160 28 148 36 140 44" stroke="#ECFCCB" stroke-width="0.9" stroke-opacity="0.38" stroke-linecap="round"/>
+
+        <!-- Lower-right secondary leaf -->
+        <path d="M262 34C220 56 184 104 166 156C212 132 248 86 262 34Z" fill="url(#bv-leaf-tr-3)"/>
+        <path d="M258 40C228 74 196 112 170 150" stroke="#BEF264" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+        <path d="M234 74C228 90 224 104 222 116M212 98C206 112 202 124 200 134" stroke="#D9F99D" stroke-width="0.85" stroke-opacity="0.32" stroke-linecap="round"/>
+
+        <!-- Main foreground diagonal glossy leaf -->
+        <path d="M252 -2C194 14 142 54 114 116C174 106 226 64 252 -2Z" fill="url(#bv-leaf-tr-2)"/>
+        <path d="M244 4C196 24 152 62 120 112C156 84 198 52 244 4Z" fill="url(#bv-leaf-tr-hi)"/>
+        <path d="M248 2C202 32 158 70 118 112" stroke="#ECFCCB" stroke-width="1.6" stroke-opacity="0.78" stroke-linecap="round"/>
+        <path d="M214 26C198 32 184 40 174 52M190 46C174 54 160 64 150 76M166 68C152 76 140 86 132 96" stroke="#ECFCCB" stroke-width="1" stroke-opacity="0.4" stroke-linecap="round"/>
+      </g>
+    </svg>
+
+    <svg class="hero-decor-leaf is-bottom-left" viewBox="0 0 260 180" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-leaf-bl-1" x1="8" y1="176" x2="128" y2="38" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#355E08"/>
+          <stop offset="50%" stop-color="#5B9A12"/>
+          <stop offset="100%" stop-color="#A3E635"/>
+        </linearGradient>
+        <linearGradient id="bv-leaf-bl-2" x1="4" y1="176" x2="196" y2="96" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#3F6E0B"/>
+          <stop offset="52%" stop-color="#65A30D"/>
+          <stop offset="100%" stop-color="#9BE134"/>
+        </linearGradient>
+        <linearGradient id="bv-leaf-bl-3" x1="-4" y1="172" x2="66" y2="34" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#2E5407"/>
+          <stop offset="55%" stop-color="#4D880E"/>
+          <stop offset="100%" stop-color="#84CC16"/>
+        </linearGradient>
+        <linearGradient id="bv-leaf-bl-hi" x1="12" y1="168" x2="122" y2="54" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ECFCCB" stop-opacity="0.42"/>
+          <stop offset="100%" stop-color="#ECFCCB" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="bv-leaf-bl-shadow" x="-15%" y="-15%" width="135%" height="135%">
+          <feDropShadow dx="4" dy="-4" stdDeviation="6" flood-color="#2C5207" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <g filter="url(#bv-leaf-bl-shadow)">
+        <!-- Left upright leaf -->
+        <path d="M4 176C2 124 20 72 56 32C68 82 50 134 4 176Z" fill="url(#bv-leaf-bl-3)"/>
+        <path d="M8 170C20 124 36 80 54 38" stroke="#BEF264" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+
+        <!-- Lower-right sweeping leaf -->
+        <path d="M12 178C64 166 124 140 176 96C124 96 64 122 12 178Z" fill="url(#bv-leaf-bl-2)"/>
+        <path d="M16 174C68 152 120 126 170 100" stroke="#D9F99D" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+        <path d="M72 148C86 138 100 128 112 118M104 134C118 124 130 116 142 108" stroke="#ECFCCB" stroke-width="0.9" stroke-opacity="0.36" stroke-linecap="round"/>
+
+        <!-- Main foreground diagonal leaf -->
+        <path d="M6 176C32 118 76 70 134 44C122 102 74 150 6 176Z" fill="url(#bv-leaf-bl-1)"/>
+        <path d="M12 170C42 124 82 82 128 50C98 84 62 124 12 170Z" fill="url(#bv-leaf-bl-hi)"/>
+        <path d="M10 172C46 130 88 88 130 48" stroke="#ECFCCB" stroke-width="1.6" stroke-opacity="0.78" stroke-linecap="round"/>
+        <path d="M46 136C56 120 68 108 80 96M70 110C82 98 94 86 106 76" stroke="#ECFCCB" stroke-width="1" stroke-opacity="0.4" stroke-linecap="round"/>
+      </g>
+    </svg>
+
+    <svg class="hero-trust-wave" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-wave-ribbon" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#BCE08B" stop-opacity="0.34"/>
+          <stop offset="45%" stop-color="#D7EEBA" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#B5DC80" stop-opacity="0.36"/>
+        </linearGradient>
+        <linearGradient id="bv-wave-soft" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#D9EEC0" stop-opacity="0.42"/>
+          <stop offset="50%" stop-color="#EDF7DF" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#D2EAB2" stop-opacity="0.38"/>
+        </linearGradient>
+      </defs>
+      <!-- Back translucent sage wave -->
+      <path d="M0 44C240 6 480 62 760 40C1040 18 1260 4 1440 28V88H0V44Z" fill="url(#bv-wave-ribbon)"/>
+      <!-- Mid soft mint-sage sweep -->
+      <path d="M0 54C300 22 560 72 860 50C1140 30 1300 18 1440 40V88H0V54Z" fill="url(#bv-wave-soft)"/>
+      <!-- Foreground transition wave matching page background -->
+      <path d="M0 64C320 42 620 82 940 60C1180 44 1340 40 1440 54V88H0V64Z" fill="currentColor"/>
+    </svg>
+
+    <!-- 1. HERO BANNER -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+      <div class="hero-content" data-reveal>
+        <div class="hero-eyebrow">
+          <span>Ms Bình Vũ</span>
+          <span class="hero-eyebrow-line" aria-hidden="true"></span>
+        </div>
+        <h1 class="hero-title">CHUYÊN GIA TÀI CHÍNH KẾ TOÁN</h1>
+
+        <div class="hero-exp-wrap">
+          <div class="hero-exp-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="14" rx="2"/>
+              <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+              <path d="M2 13h20"/>
+            </svg>
+            <span>KINH NGHIỆM:</span>
           </div>
-          <span class="badge badge-accent">100% Đề xuất</span>
+          <div class="hero-exp-card">
+            <ul class="hero-exp-list">
+              <li>Hơn <strong>23 năm</strong> kinh nghiệm về Kế toán – Thuế – Tài chính.</li>
+              <li>Với hơn 11 năm đào tạo lãnh đạo doanh nghiệp và kế toán.</li>
+              <li>Nhiều năm giữ vị trí Giám đốc tài chính và Kế toán trưởng tại các doanh nghiệp.</li>
+              <li>Chuyên gia phân tích, tư vấn, quyết toán, hoàn thuế cho các doanh nghiệp.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-channels-bar">
+          <div class="hero-channels-label">
+            <span>Kênh của</span>
+            <strong>Chị Gái Kế Toán:</strong>
+          </div>
+          <span class="hero-channels-divider" aria-hidden="true"></span>
+          <div class="hero-channels-pills">
+            <a href="https://www.facebook.com/BinhVuACC" target="_blank" rel="noopener noreferrer" class="hero-channel-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12c0-5.52-4.48-10-10-10z"/></svg>
+              <span>Facebook</span>
+              <svg class="hero-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@chi.gai.ke.toan" target="_blank" rel="noopener noreferrer" class="hero-channel-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.7a8.18 8.18 0 0 0 4.78 1.54V6.79a4.85 4.85 0 0 1-1.01-.1z"/></svg>
+              <span>TikTok</span>
+              <svg class="hero-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@ChigaiKetoan" target="_blank" rel="noopener noreferrer" class="hero-channel-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#EF4444" aria-hidden="true"><path d="M23.5 6.2a3.01 3.01 0 0 0-2.12-2.13C19.5 3.56 12 3.56 12 3.56s-7.5 0-9.38.51A3.01 3.01 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3.01 3.01 0 0 0 2.12 2.13c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.01 3.01 0 0 0 2.12-2.13A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.27 3.6-6.27 3.6z"/></svg>
+              <span>YouTube</span>
+              <svg class="hero-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-actions-row">
+          <a href="courses.html" class="btn btn-primary">Khám phá Khóa học →</a>
+          <button type="button" class="btn btn-outline" data-modal-open="modal-consult">Tư vấn 1-1</button>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="hero-portrait-frame">
+          <img src="../media/images/real-avatar-portrait.jpg" alt="Ms. Vũ Thị Bình — Chuyên gia Tài chính Kế toán" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TRUST BAR -->
-  <section class="section-sm section-subtle">
-    <div class="container flex-between" style="flex-wrap:wrap; gap:16px;">
-      <span class="text-xs font-semibold text-muted" style="text-transform:uppercase;letter-spacing:.06em;">Đối tác Hội thảo & Báo chí ghi nhận:</span>
-      <div class="flex-wrap gap-3">
-        <span class="badge badge-navy">Tập đoàn MISA</span>
-        <span class="badge badge-primary">Softdreams Easybooks</span>
-        <span class="badge badge-navy">Dược phẩm Hoàng Đức</span>
-        <span class="badge badge-primary">Quốc tế Song Cát</span>
-        <span class="badge badge-accent">Thời sự HTV9</span>
-        <span class="badge badge-navy">Báo Chính Phủ • CafeF • Tuổi Trẻ</span>
+    <!-- 2. TRUST BAR (Infinite Partner & Press Marquee) -->
+    <section class="section-sm trust-marquee-section">
+      <div class="container">
+        <div class="trust-heading" data-reveal>
+          <span>ĐỐI TÁC ĐỒNG HÀNH &amp; DẤU ẤN TRUYỀN THÔNG</span>
+        </div>
       </div>
-    </div>
-  </section>
+
+      <!-- [BACKEND_SLOT: partner_press_logos] -->
+      <div class="trust-marquee-viewport" aria-label="Đối tác đồng hành và báo chí đưa tin">
+        <div class="trust-marquee-track">
+          <div class="trust-marquee-group">
+            <div class="trust-logo-card">
+              <span class="tl-sub">Tập đoàn</span>
+              <span class="tl-word" style="color:#0284C7;letter-spacing:.03em;font-weight:800;">MISA</span>
+            </div>
+            <div class="trust-logo-card is-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#F59E0B" stroke-width="2.5"/><path d="M9 12a3 3 0 1 1 3 3" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/></svg>
+              <div class="tl-stack"><span class="tl-mini" style="color:#475569;">Softdreams</span><span class="tl-bold" style="color:#EA580C;">Easybooks</span></div>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#334155;">Thời sự</span>
+              <span class="tl-word" style="font-style:italic;font-weight:900;letter-spacing:.02em;"><span style="color:#DC2626;">H</span><span style="color:#16A34A;">T</span><span style="color:#2563EB;">V</span><span style="color:#DC2626;">9</span></span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#1E3A8A;">Tạp chí</span>
+              <span class="tl-bold" style="color:#1D4ED8;border-bottom:2px solid #DC2626;padding-bottom:1px;">Kinh tế Tài chính</span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#475569;">Báo</span>
+              <span class="tl-bold" style="color:#0F2942;">Đầu tư Chứng khoán</span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#475569;">Thời báo</span>
+              <span class="tl-bold" style="color:#B91C1C;">Tài chính <small style="color:#1D4ED8;font-size:9px;">VIỆT NAM</small></span>
+            </div>
+            <div class="trust-logo-card is-row">
+              <span class="tl-emblem" aria-hidden="true">★</span>
+              <div class="tl-stack"><span class="tl-mini" style="color:#DC2626;">Báo</span><span class="tl-bold" style="color:#0F2942;">Chính Phủ</span></div>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-word" style="color:#0F2942;font-weight:900;letter-spacing:-.02em;">Cafe<span style="color:#2563EB;">F</span></span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-word" style="color:#DC2626;font-weight:900;letter-spacing:-.03em;">tuổi trẻ</span>
+              <span class="tl-mini" style="color:#0284C7;margin-top:-2px;">online</span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#64748B;">Báo</span>
+              <span class="tl-bold" style="color:#0284C7;font-weight:800;letter-spacing:.02em;">THANH NIÊN</span>
+            </div>
+            <div class="trust-logo-card is-row">
+              <div class="tl-stack"><span class="tl-bold" style="color:#0F2942;">LuatVietnam</span><span class="tl-mini" style="color:#64748B;">Tiện ích văn bản luật</span></div>
+              <span class="tl-lv-badge" aria-hidden="true">➔</span>
+            </div>
+          </div>
+
+          <div class="trust-marquee-group" aria-hidden="true">
+            <div class="trust-logo-card">
+              <span class="tl-sub">Tập đoàn</span>
+              <span class="tl-word" style="color:#0284C7;letter-spacing:.03em;font-weight:800;">MISA</span>
+            </div>
+            <div class="trust-logo-card is-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#F59E0B" stroke-width="2.5"/><path d="M9 12a3 3 0 1 1 3 3" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/></svg>
+              <div class="tl-stack"><span class="tl-mini" style="color:#475569;">Softdreams</span><span class="tl-bold" style="color:#EA580C;">Easybooks</span></div>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#334155;">Thời sự</span>
+              <span class="tl-word" style="font-style:italic;font-weight:900;letter-spacing:.02em;"><span style="color:#DC2626;">H</span><span style="color:#16A34A;">T</span><span style="color:#2563EB;">V</span><span style="color:#DC2626;">9</span></span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#1E3A8A;">Tạp chí</span>
+              <span class="tl-bold" style="color:#1D4ED8;border-bottom:2px solid #DC2626;padding-bottom:1px;">Kinh tế Tài chính</span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#475569;">Báo</span>
+              <span class="tl-bold" style="color:#0F2942;">Đầu tư Chứng khoán</span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#475569;">Thời báo</span>
+              <span class="tl-bold" style="color:#B91C1C;">Tài chính <small style="color:#1D4ED8;font-size:9px;">VIỆT NAM</small></span>
+            </div>
+            <div class="trust-logo-card is-row">
+              <span class="tl-emblem">★</span>
+              <div class="tl-stack"><span class="tl-mini" style="color:#DC2626;">Báo</span><span class="tl-bold" style="color:#0F2942;">Chính Phủ</span></div>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-word" style="color:#0F2942;font-weight:900;letter-spacing:-.02em;">Cafe<span style="color:#2563EB;">F</span></span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-word" style="color:#DC2626;font-weight:900;letter-spacing:-.03em;">tuổi trẻ</span>
+              <span class="tl-mini" style="color:#0284C7;margin-top:-2px;">online</span>
+            </div>
+            <div class="trust-logo-card">
+              <span class="tl-sub" style="color:#64748B;">Báo</span>
+              <span class="tl-bold" style="color:#0284C7;font-weight:800;letter-spacing:.02em;">THANH NIÊN</span>
+            </div>
+            <div class="trust-logo-card is-row">
+              <div class="tl-stack"><span class="tl-bold" style="color:#0F2942;">LuatVietnam</span><span class="tl-mini" style="color:#64748B;">Tiện ích văn bản luật</span></div>
+              <span class="tl-lv-badge">➔</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <!-- 2. KHÓA HỌC NỔI BẬT (4-5 khóa học kèm học phí & giảm giá) -->
-  <section class="section">
+  <section class="section home-band home-courses-section">
     <div class="container">
       <div class="flex-between mb-8" style="flex-wrap:wrap;" data-reveal>
         <div class="section-header mb-0">
@@ -70,30 +332,171 @@
       <!-- [BACKEND_SLOT: featured_courses_loop] -->
       <div class="grid-3" id="home-courses-grid"></div>
     </div>
+
+    <svg class="home-section-wave" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-courses-wave-1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#C2E396" stop-opacity="0.32"/>
+          <stop offset="50%" stop-color="#DFF1C4" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#BCE08B" stop-opacity="0.34"/>
+        </linearGradient>
+        <linearGradient id="bv-courses-wave-2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#DBF0BF" stop-opacity="0.40"/>
+          <stop offset="50%" stop-color="#EEF8E0" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#D4ECBA" stop-opacity="0.38"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 30C260 6 520 56 820 38C1100 22 1280 54 1440 32V88H0V30Z" fill="url(#bv-courses-wave-1)"/>
+      <path d="M0 44C280 22 580 68 880 48C1140 30 1300 62 1440 44V88H0V44Z" fill="url(#bv-courses-wave-2)"/>
+      <path d="M0 58C320 40 620 78 940 58C1180 44 1340 68 1440 56V88H0V58Z" fill="currentColor"/>
+    </svg>
   </section>
 
   <!-- 3. GIỚI THIỆU GIẢNG VIÊN CHUYÊN GIA -->
-  <section class="section section-subtle">
-    <div class="container grid-split">
-      <div class="hero-image-frame" data-reveal>
-        <img src="../media/images/real-backdrop-flowers.jpg" alt="Ms. Bình Vũ diễn giả hội thảo The Voice of The Skin 5" style="object-position:center 25%;" />
+  <section class="section about-spotlight-section">
+    <svg class="about-decor-leaf is-top-right" viewBox="0 0 260 200" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-about-leaf-1" x1="255" y1="10" x2="92" y2="74" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#3F6E0B"/>
+          <stop offset="48%" stop-color="#65A30D"/>
+          <stop offset="100%" stop-color="#9BE134"/>
+        </linearGradient>
+        <linearGradient id="bv-about-leaf-2" x1="248" y1="4" x2="112" y2="132" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#355E08"/>
+          <stop offset="52%" stop-color="#5B9A12"/>
+          <stop offset="100%" stop-color="#A3E635"/>
+        </linearGradient>
+        <linearGradient id="bv-about-leaf-3" x1="258" y1="48" x2="152" y2="174" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#2E5407"/>
+          <stop offset="58%" stop-color="#4D880E"/>
+          <stop offset="100%" stop-color="#84CC16"/>
+        </linearGradient>
+        <linearGradient id="bv-about-leaf-hi" x1="240" y1="10" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ECFCCB" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#ECFCCB" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="bv-about-leaf-shadow" x="-15%" y="-15%" width="130%" height="140%">
+          <feDropShadow dx="-4" dy="8" stdDeviation="6" flood-color="#2C5207" flood-opacity="0.18"/>
+        </filter>
+      </defs>
+      <g filter="url(#bv-about-leaf-shadow)">
+        <path d="M254 4C202 -2 142 14 96 52C146 58 206 42 254 4Z" fill="url(#bv-about-leaf-1)"/>
+        <path d="M252 6C204 12 150 28 102 50" stroke="#D9F99D" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+        <path d="M204 14C190 22 178 30 170 40M174 22C160 28 148 36 140 44" stroke="#ECFCCB" stroke-width="0.9" stroke-opacity="0.38" stroke-linecap="round"/>
+
+        <path d="M262 34C220 56 184 104 166 156C212 132 248 86 262 34Z" fill="url(#bv-about-leaf-3)"/>
+        <path d="M258 40C228 74 196 112 170 150" stroke="#BEF264" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+        <path d="M234 74C228 90 224 104 222 116M212 98C206 112 202 124 200 134" stroke="#D9F99D" stroke-width="0.85" stroke-opacity="0.32" stroke-linecap="round"/>
+
+        <path d="M252 -2C194 14 142 54 114 116C174 106 226 64 252 -2Z" fill="url(#bv-about-leaf-2)"/>
+        <path d="M244 4C196 24 152 62 120 112C156 84 198 52 244 4Z" fill="url(#bv-about-leaf-hi)"/>
+        <path d="M248 2C202 32 158 70 118 112" stroke="#ECFCCB" stroke-width="1.6" stroke-opacity="0.78" stroke-linecap="round"/>
+        <path d="M214 26C198 32 184 40 174 52M190 46C174 54 160 64 150 76M166 68C152 76 140 86 132 96" stroke="#ECFCCB" stroke-width="1" stroke-opacity="0.4" stroke-linecap="round"/>
+      </g>
+    </svg>
+
+    <svg class="about-bottom-wave" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-about-wave-1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#C6E59A" stop-opacity="0.34"/>
+          <stop offset="48%" stop-color="#E1F2C9" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#B9DF86" stop-opacity="0.36"/>
+        </linearGradient>
+        <linearGradient id="bv-about-wave-2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#DDF0C5" stop-opacity="0.42"/>
+          <stop offset="52%" stop-color="#EFF8E2" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#D4ECBA" stop-opacity="0.38"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 46C260 14 540 58 840 36C1120 16 1300 4 1440 26V88H0V46Z" fill="url(#bv-about-wave-1)"/>
+      <path d="M0 56C320 26 600 72 900 48C1160 28 1320 20 1440 42V88H0V56Z" fill="url(#bv-about-wave-2)"/>
+      <path d="M0 66C340 44 640 82 960 60C1200 44 1350 42 1440 56V88H0V66Z" fill="currentColor"/>
+    </svg>
+
+    <div class="container about-spotlight-grid">
+      <div class="about-spotlight-media" data-reveal>
+        <div class="about-portrait-card">
+          <img src="../media/images/real-backdrop-flowers.jpg" alt="Ms. Bình Vũ diễn giả hội thảo The Voice of The Skin 5" />
+        </div>
       </div>
-      <div data-reveal>
-        <span class="badge badge-navy mb-3">Giảng viên & Nhà sáng lập</span>
-        <h2 class="mb-4">Ms. Vũ Thị Bình — Người làm "mềm" những con số</h2>
-        <p class="text-secondary mb-4">Nguyên Kế toán trưởng và Giám đốc Tài chính (CFO) tại nhiều tập đoàn, quỹ đầu tư và dự án bệnh viện lớn (Tập đoàn TNG, Quỹ Việt Cát, Bệnh viện Đa khoa Chất lượng cao Thái Bình, Wopi...).</p>
-        <ul class="stack-sm mb-6 text-sm">
-          <li>✓ <strong>Chuyên gia phân tích, tư vấn, quyết toán & hoàn thuế</strong> thực chiến cho hàng trăm doanh nghiệp.</li>
-          <li>✓ <strong>Diễn giả thường niên</strong> của MISA (400–1.000 khách mời), Dược phẩm Nam Hà, Hoàng Đức, Song Cát.</li>
-          <li>✓ <strong>Nhà sáng tạo nội dung</strong> kênh <em>Chị Gái Kế Toán</em> trên Facebook, TikTok, YouTube.</li>
-        </ul>
-        <a href="about.html" class="btn btn-navy">Xem Hồ sơ Năng lực chi tiết →</a>
+
+      <div class="about-spotlight-body" data-reveal>
+        <div class="hero-eyebrow">
+          <span>Ms Bình Vũ</span>
+          <span class="hero-eyebrow-line" aria-hidden="true"></span>
+        </div>
+        <h2 class="about-spotlight-title">TỪ KINH NGHIỆM THỰC CHIẾN<br />ĐẾN ĐÀO TẠO CHUYÊN SÂU</h2>
+        <p class="about-spotlight-lead">
+          Với hơn <span class="about-highlight-pill">23 năm kinh nghiệm</span> trong lĩnh vực Kế toán – Thuế – Tài chính, Ms Bình Vũ từng đảm nhiệm nhiều vị trí quản lý tài chính và kế toán tại nhiều doanh nghiệp.
+        </p>
+
+        <div class="about-pillar-card">
+          <div class="about-pillar-item">
+            <div class="about-pillar-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2.5"/>
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                <path d="M2 12.5h20"/>
+                <path d="M10 12.5v2h4v-2"/>
+              </svg>
+            </div>
+            <span class="about-pillar-sep" aria-hidden="true"></span>
+            <div class="about-pillar-text">
+              <h3>Kinh nghiệm quản trị</h3>
+              <p>Từng giữ các vị trí Kế toán trưởng, Trưởng phòng Tài chính – Kế toán, Chuyên viên tài chính cao cấp và Giám đốc Tài chính.</p>
+            </div>
+          </div>
+
+          <div class="about-pillar-item">
+            <div class="about-pillar-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11l4.5-4 4 3 6-5.5"/>
+                <path d="M15.5 4.5h3v3"/>
+                <rect x="4" y="16" width="3" height="4" rx="0.8"/>
+                <rect x="10.5" y="13.5" width="3" height="6.5" rx="0.8"/>
+                <rect x="17" y="11" width="3" height="9" rx="0.8"/>
+              </svg>
+            </div>
+            <span class="about-pillar-sep" aria-hidden="true"></span>
+            <div class="about-pillar-text">
+              <h3>Chuyên môn thực tiễn</h3>
+              <p>Phân tích tài chính, tư vấn thuế, quyết toán và hoàn thuế cho doanh nghiệp.</p>
+            </div>
+          </div>
+
+          <div class="about-pillar-item">
+            <div class="about-pillar-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="2.6"/>
+                <path d="M7.5 18.5v-1a4.5 4.5 0 0 1 9 0v1"/>
+                <circle cx="5.5" cy="10" r="2"/>
+                <path d="M2.5 18.5v-.7a3.2 3.2 0 0 1 4.2-3"/>
+                <circle cx="18.5" cy="10" r="2"/>
+                <path d="M21.5 18.5v-.7a3.2 3.2 0 0 0-4.2-3"/>
+              </svg>
+            </div>
+            <span class="about-pillar-sep" aria-hidden="true"></span>
+            <div class="about-pillar-text">
+              <h3>Đào tạo và chia sẻ</h3>
+              <p>Hơn 11 năm đào tạo đội ngũ kế toán và lãnh đạo doanh nghiệp; tham gia với vai trò diễn giả tại nhiều chương trình của các doanh nghiệp lớn.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-callout">
+          <span class="about-callout-bar" aria-hidden="true"></span>
+          <p>Hiện đang là <strong>Chuyên gia tư vấn độc lập</strong> về Kế toán – Thuế – Tài chính, đồng thời là nhà sáng tạo nội dung của kênh <strong><em>Chị Gái Kế Toán</em></strong>.</p>
+        </div>
+
+        <div class="about-cta-wrap">
+          <a href="about.html" class="about-cta-pill">Xem hồ sơ năng lực chi tiết →</a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- 4. ĐÁNH GIÁ HỌC VIÊN (Slider tự động 3s) -->
-  <section class="section">
+  <section class="section home-band home-reviews-section">
     <div class="container">
       <div class="section-header center" data-reveal>
         <span class="badge badge-accent">★ Phản hồi thực tế từ Hội thảo & Lớp học</span>
@@ -141,10 +544,28 @@
         </div>
       </div>
     </div>
+
+    <svg class="home-section-wave" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-reviews-wave-1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#B9DF86" stop-opacity="0.34"/>
+          <stop offset="52%" stop-color="#D7EEBA" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#C4E498" stop-opacity="0.34"/>
+        </linearGradient>
+        <linearGradient id="bv-reviews-wave-2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#D3EBB5" stop-opacity="0.40"/>
+          <stop offset="50%" stop-color="#E7F5D4" stop-opacity="0.26"/>
+          <stop offset="100%" stop-color="#D9EEC0" stop-opacity="0.38"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 40C240 58 500 12 800 32C1080 50 1280 18 1440 36V88H0V40Z" fill="url(#bv-reviews-wave-1)"/>
+      <path d="M0 52C280 68 560 26 860 44C1120 60 1300 32 1440 48V88H0V52Z" fill="url(#bv-reviews-wave-2)"/>
+      <path d="M0 62C320 76 620 42 940 58C1180 70 1340 46 1440 58V88H0V62Z" fill="currentColor"/>
+    </svg>
   </section>
 
   <!-- 5. 3 TIN TỨC & SỰ KIỆN NỔI BẬT -->
-  <section class="section section-subtle">
+  <section class="section home-band home-news-section">
     <div class="container">
       <div class="flex-between mb-8" style="flex-wrap:wrap;" data-reveal>
         <div class="section-header mb-0">
@@ -155,10 +576,28 @@
       </div>
       <div class="grid-3" id="home-news-grid"></div>
     </div>
+
+    <svg class="home-section-wave" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-news-wave-1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#B5DC80" stop-opacity="0.34"/>
+          <stop offset="48%" stop-color="#D4ECBA" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#C6E59A" stop-opacity="0.34"/>
+        </linearGradient>
+        <linearGradient id="bv-news-wave-2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#CFE9AE" stop-opacity="0.40"/>
+          <stop offset="50%" stop-color="#E8F5D6" stop-opacity="0.26"/>
+          <stop offset="100%" stop-color="#DDF0C5" stop-opacity="0.40"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 32C260 10 540 52 840 30C1120 10 1290 42 1440 26V88H0V32Z" fill="url(#bv-news-wave-1)"/>
+      <path d="M0 46C300 24 580 64 880 42C1160 22 1310 54 1440 40V88H0V46Z" fill="url(#bv-news-wave-2)"/>
+      <path d="M0 58C340 42 640 76 960 56C1200 40 1350 64 1440 54V88H0V58Z" fill="currentColor"/>
+    </svg>
   </section>
 
   <!-- 6. 3 TÀI NGUYÊN MIỄN PHÍ -->
-  <section class="section">
+  <section class="section home-band home-resources-section">
     <div class="container">
       <div class="flex-between mb-8" style="flex-wrap:wrap;" data-reveal>
         <div class="section-header mb-0">
@@ -169,10 +608,33 @@
       </div>
       <div class="grid-3" id="home-resources-grid"></div>
     </div>
+
+    <svg class="home-section-wave is-to-navy" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-resources-wave-1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#6FA77A" stop-opacity="0.28"/>
+          <stop offset="50%" stop-color="#84CC16" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#4A8A6E" stop-opacity="0.30"/>
+        </linearGradient>
+        <linearGradient id="bv-resources-wave-2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#3E758C" stop-opacity="0.32"/>
+          <stop offset="55%" stop-color="#4E8E6E" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#3A7A56" stop-opacity="0.34"/>
+        </linearGradient>
+        <linearGradient id="bv-resources-wave-target" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0F2942"/>
+          <stop offset="56%" stop-color="#153957"/>
+          <stop offset="100%" stop-color="#1B4935"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 36C260 56 540 14 840 34C1120 52 1300 22 1440 38V88H0V36Z" fill="url(#bv-resources-wave-1)"/>
+      <path d="M0 48C300 66 580 26 880 46C1160 64 1320 36 1440 50V88H0V48Z" fill="url(#bv-resources-wave-2)"/>
+      <path d="M0 60C340 76 640 42 960 60C1200 72 1350 50 1440 60V88H0V60Z" fill="url(#bv-resources-wave-target)"/>
+    </svg>
   </section>
 
   <!-- 7. HỘP ĐĂNG KÝ TƯ VẤN -->
-  <section class="section section-navy">
+  <section class="section section-navy home-band home-consult-section">
     <div class="container grid-split">
       <div data-reveal>
         <span class="badge badge-accent mb-3">Tư vấn Doanh nghiệp & Hộ kinh doanh</span>
@@ -210,6 +672,30 @@
         </form>
       </div>
     </div>
+
+    <svg class="home-section-wave is-to-footer" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bv-consult-wave-1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+          <stop offset="50%" stop-color="#4ADE80" stop-opacity="0.14"/>
+          <stop offset="100%" stop-color="#84CC16" stop-opacity="0.18"/>
+        </linearGradient>
+        <linearGradient id="bv-consult-wave-2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+          <stop offset="52%" stop-color="#2E8B6E" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#65A30D" stop-opacity="0.18"/>
+        </linearGradient>
+        <linearGradient id="bv-consult-wave-target" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0D3547"/>
+          <stop offset="18%" stop-color="#0E3A4C"/>
+          <stop offset="58%" stop-color="#082334"/>
+          <stop offset="100%" stop-color="#061A28"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 34C280 12 560 54 860 32C1140 12 1300 44 1440 28V88H0V34Z" fill="url(#bv-consult-wave-1)"/>
+      <path d="M0 48C300 28 600 66 900 44C1160 26 1320 56 1440 42V88H0V48Z" fill="url(#bv-consult-wave-2)"/>
+      <path d="M0 60C340 44 640 76 960 58C1200 44 1350 66 1440 56V88H0V60Z" fill="url(#bv-consult-wave-target)"/>
+    </svg>
   </section>
 
   <div id="bv-footer"></div>

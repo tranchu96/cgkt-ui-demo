@@ -116,6 +116,44 @@ window.BV_DATA = {
       instructor: "Ms. Vũ Thị Bình",
       summary: "Cập nhật những thay đổi quan trọng nhất của Dự thảo thay thế TT 133/2016/TT-BTC giúp doanh nghiệp SME lựa chọn chế độ kế toán phù hợp quy mô và đặc thù vận hành.",
       active: true
+    },
+    {
+      id: "ws-thue-2026",
+      title: "Workshop: Cập nhật Luật Thuế TNDN 67 & Quản lý Thuế 108/2025",
+      category: "Workshop chuyên đề",
+      price: 490000,
+      oldPrice: 890000,
+      discount: "-45%",
+      rating: 4.9,
+      reviewsCount: 215,
+      students: 890,
+      lessons: 4,
+      exercises: 2,
+      duration: "03 giờ 30 phút",
+      level: "Chuyên đề chuyên sâu",
+      thumb: "real-stage-wide.jpg",
+      instructor: "Ms. Vũ Thị Bình",
+      summary: "Buổi chia sẻ thực chiến cập nhật toàn bộ điểm mới trọng yếu về thuế TNDN, xử phạt hóa đơn NĐ 310/2025 và giải đáp trực tiếp hồ sơ doanh nghiệp.",
+      active: true
+    },
+    {
+      id: "ws-hkd-nhathuoc",
+      title: "Workshop: Chuẩn hóa Hóa đơn & Thuế Hộ kinh doanh Nhà thuốc – Spa",
+      category: "Workshop chuyên đề",
+      price: 390000,
+      oldPrice: 690000,
+      discount: "-43%",
+      rating: 4.9,
+      reviewsCount: 178,
+      students: 740,
+      lessons: 3,
+      exercises: 2,
+      duration: "03 giờ 00 phút",
+      level: "Chủ HKD / Dược sĩ / Spa",
+      thumb: "real-hall-audience.jpg",
+      instructor: "Ms. Vũ Thị Bình",
+      summary: "Hướng dẫn thực hành lập hóa đơn máy tính tiền, tách bạch dòng tiền kinh doanh và kiểm soát chứng từ đầu vào đúng chuẩn cho nhà thuốc và cơ sở thẩm mỹ.",
+      active: true
     }
   ],
 
@@ -206,5 +244,196 @@ window.BV_DATA = {
     { courseId: "tt99-2025", completedLessons: 18, totalLessons: 24, status: "Đang học", lastScore: "9/10" },
     { courseId: "hkd-2026", completedLessons: 18, totalLessons: 18, status: "Đã hoàn thành", lastScore: "10/10" },
     { courseId: "ai-tax-2026", completedLessons: 6, totalLessons: 20, status: "Đang học", lastScore: "8/10" }
+  ],
+
+  policies: [
+    {
+      slug: "huong-dan-dang-ky",
+      navLabel: "Hướng dẫn đăng ký",
+      badge: "Hỗ trợ Học viên",
+      title: "Hướng dẫn đăng ký khóa học & kích hoạt tài khoản học tập (LMS)",
+      updatedAt: "15/12/2026",
+      author: "Ban Đào tạo Chị Gái Kế Toán",
+      summary: "Quy trình 4 bước đơn giản giúp kế toán, chủ doanh nghiệp và hộ kinh doanh đăng ký khóa học trực tuyến, workshop chuyên đề và kích hoạt lớp học nhanh chóng.",
+      sections: [
+        {
+          id: "sec-1",
+          heading: "1. Lựa chọn chương trình đào tạo phù hợp",
+          tocLabel: "Lựa chọn chương trình phù hợp",
+          paragraphs: [
+            "Truy cập mục Khóa học hoặc lựa chọn nhóm chuyên đề phù hợp với vai trò của bạn: Lớp dành cho chủ doanh nghiệp, Lớp dành cho kế toán doanh nghiệp, Lớp dành cho kế toán hộ kinh doanh hoặc Workshop chuyên đề cập nhật chính sách thuế mới nhất.",
+            "Tại trang Chi tiết khóa học, bạn có thể xem trước đề cương từng buổi học, số lượng bài giảng video, bài tập thực hành, đối tượng học viên và mức học phí ưu đãi hiện hành."
+          ]
+        },
+        {
+          id: "sec-2",
+          heading: "2. Điền thông tin đăng ký hoặc đặt lịch tư vấn 1-1",
+          tocLabel: "Điền thông tin đăng ký",
+          paragraphs: [
+            "Nhấn nút \"Đăng ký ngay\" trên trang khóa học hoặc mở hộp thoại \"Tư vấn chuyên sâu 1-1\" ở chân trang để để lại Họ tên, Số điện thoại/Zalo và Email nhận tài liệu.",
+            "Đối với doanh nghiệp đăng ký đào tạo theo nhóm (In-house) hoặc nhiều nhân sự kế toán cùng tham gia, vui lòng ghi chú số lượng học viên để Ban Đào tạo áp dụng mức chiết khấu tập thể."
+          ]
+        },
+        {
+          id: "sec-3",
+          heading: "3. Xác nhận học phí & xuất hóa đơn VAT điện tử",
+          tocLabel: "Xác nhận học phí & hóa đơn",
+          paragraphs: [
+            "Sau khi hoàn tất bước đăng ký, chuyên viên tư vấn sẽ liên hệ qua Zalo/Hotline 0986 213 681 trong vòng 15 phút (giờ hành chính) để xác nhận lộ trình học và gửi mã chuyển khoản kèm nội dung thanh toán chính xác.",
+            "Nếu doanh nghiệp có nhu cầu xuất hóa đơn GTGT (VAT), học viên cung cấp Tên công ty, Mã số thuế, Địa chỉ và Email nhận hóa đơn điện tử ngay trong bước xác nhận."
+          ]
+        },
+        {
+          id: "sec-4",
+          heading: "4. Kích hoạt tài khoản & vào học trên cổng LMS",
+          tocLabel: "Kích hoạt & vào học LMS",
+          paragraphs: [
+            "Ngay khi hệ thống ghi nhận học phí, tài khoản học viên sẽ được kích hoạt tự động và gửi thông báo qua Email/Zalo. Bạn đăng nhập vào mục \"Khóa học của tôi\" để bắt đầu xem bài giảng video, tải bộ tài liệu Excel/PDF đính kèm và làm bài kiểm tra.",
+            "Mọi vướng mắc trong quá trình học đều được hỗ trợ qua nhóm cộng đồng học viên và kênh Zalo chuyên môn của Ms. Vũ Thị Bình."
+          ]
+        }
+      ]
+    },
+    {
+      slug: "chinh-sach-thanh-toan",
+      navLabel: "Chính sách thanh toán",
+      badge: "Tài chính & Hóa đơn",
+      title: "Chính sách thanh toán học phí, hoàn phí & xuất hóa đơn GTGT",
+      updatedAt: "15/12/2026",
+      author: "Công ty TNHH Tư vấn & Đào tạo QT DN Bình Vũ",
+      summary: "Thông tin minh bạch về các phương thức thanh toán học phí, thời gian kích hoạt khóa học, điều kiện bảo lưu/chuyển đổi lớp và quy trình xuất hóa đơn điện tử hợp lệ.",
+      sections: [
+        {
+          id: "sec-1",
+          heading: "1. Phương thức thanh toán được chấp nhận",
+          tocLabel: "Phương thức thanh toán",
+          paragraphs: [
+            "Học viên và doanh nghiệp có thể thanh toán học phí qua chuyển khoản ngân hàng (VietQR / Internet Banking) tới tài khoản chính thức của Công ty TNHH Tư vấn và Đào tạo Quản trị Doanh nghiệp Bình Vũ (MST: 0108555173).",
+            "Nội dung chuyển khoản tuân theo cú pháp: [Mã khóa học] + [Số điện thoại đăng ký] để hệ thống đối soát và mở quyền truy cập nhanh nhất."
+          ]
+        },
+        {
+          id: "sec-2",
+          heading: "2. Thời gian xác nhận & kích hoạt quyền học",
+          tocLabel: "Thời gian kích hoạt quyền học",
+          paragraphs: [
+            "Với giao dịch chuyển khoản đúng cú pháp, tài khoản học tập trực tuyến (LMS) được kích hoạt trong vòng 5–15 phút (tối đa 02 giờ làm việc đối với trường hợp cần đối soát thủ công ngoài giờ hành chính).",
+            "Đối với vé tham dự Workshop chuyên đề (Online Zoom hoặc Offline hội thảo), thư mời điện tử và đường dẫn/mã check-in được gửi về Email chậm nhất 24 giờ trước giờ khai giảng."
+          ]
+        },
+        {
+          id: "sec-3",
+          heading: "3. Quy định xuất hóa đơn giá trị gia tăng (VAT)",
+          tocLabel: "Quy định xuất hóa đơn VAT",
+          paragraphs: [
+            "Công ty Bình Vũ xuất hóa đơn GTGT điện tử đầy đủ theo quy định hiện hành đối với mọi giao dịch thanh toán học phí và hợp đồng tư vấn – đào tạo doanh nghiệp.",
+            "Hóa đơn điện tử được phát hành đúng thời điểm hoàn tất thanh toán và gửi trực tiếp tới Email kế toán/học viên đã đăng ký trong vòng 24–48 giờ làm việc."
+          ]
+        },
+        {
+          id: "sec-4",
+          heading: "4. Chính sách bảo lưu, chuyển lớp & hoàn học phí",
+          tocLabel: "Bảo lưu, chuyển lớp & hoàn phí",
+          paragraphs: [
+            "Học viên đã đăng ký nhưng chưa thể thu xếp thời gian tham gia lớp trực tiếp/workshop có quyền bảo lưu sang khóa kế tiếp hoặc chuyển sang khóa học có giá trị tương đương trong thời hạn 06 tháng kể từ ngày đăng ký.",
+            "Trường hợp phát sinh giao dịch chuyển khoản trùng lặp hoặc thanh toán thừa, Bộ phận Tài chính sẽ hoàn trả 100% phần chênh lệch về đúng số tài khoản nguồn trong vòng 03–05 ngày làm việc sau khi xác minh."
+          ]
+        }
+      ]
+    },
+    {
+      slug: "chinh-sach-bao-mat",
+      navLabel: "Chính sách bảo mật",
+      badge: "An toàn Dữ liệu",
+      title: "Chính sách bảo mật thông tin cá nhân & dữ liệu doanh nghiệp",
+      updatedAt: "15/12/2026",
+      author: "Ban Quản trị Hệ thống Chị Gái Kế Toán",
+      summary: "Cam kết bảo vệ tuyệt đối thông tin cá nhân, số điện thoại, hồ sơ chứng từ và dữ liệu tài chính mà học viên, chủ doanh nghiệp cung cấp khi sử dụng nền tảng.",
+      sections: [
+        {
+          id: "sec-1",
+          heading: "1. Phạm vi thu thập thông tin",
+          tocLabel: "Phạm vi thu thập thông tin",
+          paragraphs: [
+            "Khi bạn đăng ký tài khoản LMS, tải bộ tài liệu miễn phí hoặc gửi yêu cầu tư vấn chuyên sâu 1-1, hệ thống chỉ thu thập các thông tin cần thiết gồm: Họ tên, Số điện thoại/Zalo, Email, tên doanh nghiệp/mã số thuế (nếu yêu cầu xuất hóa đơn) và tiến độ học tập trên nền tảng.",
+            "Mọi số liệu kế toán hoặc tình huống nghiệp vụ trao đổi trong phiên tư vấn chuyên sâu đều được xem là thông tin mật của khách hàng."
+          ]
+        },
+        {
+          id: "sec-2",
+          heading: "2. Mục đích sử dụng dữ liệu",
+          tocLabel: "Mục đích sử dụng dữ liệu",
+          paragraphs: [
+            "Thông tin được sử dụng duy nhất để cấp quyền truy cập bài giảng, cấp chứng chỉ điện tử, gửi tài liệu chuyên môn (Ebook, Template Excel, Slide hội thảo), thông báo cập nhật chính sách thuế mới và hỗ trợ giải đáp nghiệp vụ.",
+            "Chúng tôi không bán, cho thuê hoặc chia sẻ thông tin liên hệ của học viên cho bên thứ ba phục vụ mục đích quảng cáo ngoài phạm vi dịch vụ đào tạo của Bình Vũ."
+          ]
+        },
+        {
+          id: "sec-3",
+          heading: "3. Lưu trữ, mã hóa & thời gian bảo quản",
+          tocLabel: "Lưu trữ & bảo mật hệ thống",
+          paragraphs: [
+            "Mật khẩu tài khoản LMS được băm một chiều (hashing), dữ liệu truyền tải giữa trình duyệt và máy chủ được mã hóa qua giao thức HTTPS và phân quyền truy cập chặt chẽ theo vai trò Học viên / Giảng viên / Quản trị viên.",
+            "Hồ sơ học tập và chứng chỉ điện tử được lưu trữ xuyên suốt thời gian tài khoản hoạt động để học viên có thể tra cứu và tải lại bất kỳ lúc nào."
+          ]
+        },
+        {
+          id: "sec-4",
+          heading: "4. Quyền kiểm soát & chỉnh sửa thông tin của bạn",
+          tocLabel: "Quyền của người dùng",
+          paragraphs: [
+            "Học viên có toàn quyền xem, cập nhật thông tin cá nhân, đổi mật khẩu tại trang Hồ sơ cá nhân hoặc yêu cầu ngừng nhận email bản tin thuế bất cứ lúc nào.",
+            "Để yêu cầu trích xuất, chỉnh sửa hoặc xóa dữ liệu cá nhân, vui lòng liên hệ Email binh.vu@ketoanbinhvu.vn hoặc Hotline 0986 213 681 để được xử lý trong vòng 48 giờ."
+          ]
+        }
+      ]
+    },
+    {
+      slug: "dieu-khoan-su-dung",
+      navLabel: "Điều khoản sử dụng",
+      badge: "Quy định Chung",
+      title: "Điều khoản sử dụng nền tảng đào tạo & tài nguyên Chị Gái Kế Toán",
+      updatedAt: "15/12/2026",
+      author: "Công ty TNHH Tư vấn & Đào tạo QT DN Bình Vũ",
+      summary: "Quyền và trách nhiệm của học viên, người truy cập và đơn vị vận hành khi sử dụng website, video bài giảng, template Excel và tài liệu chuyên môn thuộc hệ sinh thái Chị Gái Kế Toán.",
+      sections: [
+        {
+          id: "sec-1",
+          heading: "1. Chấp thuận điều khoản & phạm vi áp dụng",
+          tocLabel: "Chấp thuận điều khoản",
+          paragraphs: [
+            "Việc truy cập website, tải tài nguyên miễn phí hoặc kích hoạt khóa học trên hệ thống Bình Vũ | Chị Gái Kế Toán đồng nghĩa với việc bạn đã đọc, hiểu và đồng ý tuân thủ các điều khoản sử dụng dưới đây.",
+            "Các điều khoản có thể được cập nhật định kỳ để phù hợp với quy định pháp luật và nâng cấp dịch vụ; phiên bản mới nhất luôn được công bố công khai tại trang này."
+          ]
+        },
+        {
+          id: "sec-2",
+          heading: "2. Quyền sở hữu trí tuệ đối với bài giảng & tài liệu",
+          tocLabel: "Quyền sở hữu trí tuệ",
+          paragraphs: [
+            "Toàn bộ video bài giảng, slide hội thảo, giáo trình Thông tư 99/2025, bộ biểu mẫu Excel, mã nguồn công thức và bài viết phân tích đều thuộc bản quyền của Công ty TNHH Tư vấn & Đào tạo Quản trị Doanh nghiệp Bình Vũ và Ms. Vũ Thị Bình.",
+            "Học viên được phép sử dụng tài liệu và template phục vụ công việc chuyên môn cá nhân hoặc nội bộ doanh nghiệp của mình; nghiêm cấm hành vi sao chép, quay màn hình, phát tán lại hoặc thương mại hóa khi chưa có sự đồng ý bằng văn bản."
+          ]
+        },
+        {
+          id: "sec-3",
+          heading: "3. Trách nhiệm bảo mật tài khoản học viên",
+          tocLabel: "Trách nhiệm tài khoản LMS",
+          paragraphs: [
+            "Mỗi tài khoản LMS được cấp cho một cá nhân học viên sử dụng. Học viên có trách nhiệm giữ bí mật thông tin đăng nhập và không chia sẻ tài khoản cho nhiều người sử dụng đồng thời.",
+            "Hệ thống có quyền tạm khóa quyền truy cập đối với các tài khoản phát hiện dấu hiệu chia sẻ trái phép hoặc tải hàng loạt video bài giảng trái quy định."
+          ]
+        },
+        {
+          id: "sec-4",
+          heading: "4. Miễn trừ & cập nhật văn bản pháp luật thuế",
+          tocLabel: "Lưu ý áp dụng pháp luật thuế",
+          paragraphs: [
+            "Nội dung khóa học và tài nguyên phản ánh quy định pháp luật kế toán – thuế tại thời điểm biên soạn và giảng dạy. Do văn bản pháp luật có thể được sửa đổi, bổ sung theo từng thời kỳ, người học cần đối chiếu thêm văn bản hiện hành hoặc trao đổi trong phiên tư vấn chuyên sâu cho từng hồ sơ doanh nghiệp cụ thể.",
+            "Mọi thắc mắc liên quan đến điều khoản sử dụng vui lòng liên hệ Hotline 0986 213 681 hoặc Email binh.vu@ketoanbinhvu.vn."
+          ]
+        }
+      ]
+    }
   ]
 };

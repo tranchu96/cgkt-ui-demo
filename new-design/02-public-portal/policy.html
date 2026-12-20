@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hỗ trợ Khách hàng &amp; Chính sách — Chị Gái Kế Toán</title>
+  <link rel="stylesheet" href="../tokens/tokens.css" />
+  <link rel="stylesheet" href="../assets/design-system.css" />
+</head>
+<body>
+  <div id="bv-header"></div>
+
+  <main class="section">
+    <div class="container grid-sidebar">
+      <!-- Cột trái: Nội dung biên tập + Điều hướng Tài liệu trước / sau -->
+      <div class="stack-md">
+        <article class="card" data-reveal>
+          <div class="card-body card-body-lg">
+            <div class="flex-wrap gap-3 mb-4 text-xs text-muted">
+              <span class="badge badge-primary" id="policy-badge">Hỗ trợ Khách hàng</span>
+              <span>✍ Biên soạn: <strong id="policy-author">Chị Gái Kế Toán</strong></span>
+              <span>📅 Cập nhật: <strong id="policy-date">15/12/2026</strong></span>
+            </div>
+
+            <h1 class="mb-4" id="policy-title" style="font-size:clamp(1.55rem, 2.5vw, 2.15rem);"></h1>
+            <p class="text-secondary mb-6" id="policy-summary"></p>
+
+            <!-- [BACKEND_SLOT: editorial_policy_content] -->
+            <div class="article-prose" id="policy-prose"></div>
+          </div>
+        </article>
+
+        <nav class="article-pager" id="policy-pager" aria-label="Điều hướng tài liệu hỗ trợ" data-reveal></nav>
+      </div>
+
+      <!-- Cột phải: Sticky Table of Contents (TOC) + Danh sách tài liệu liên quan -->
+      <aside class="stack-md toc-aside" data-reveal>
+        <div class="card">
+          <div class="card-header flex-between">
+            <h4>Mục lục nội dung</h4>
+            <span class="badge badge-primary" id="policy-sec-count">4 phần</span>
+          </div>
+          <div class="card-body" style="padding:12px;">
+            <nav class="toc-list" id="policy-toc" data-toc aria-label="Mục lục tài liệu"></nav>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h4>Hỗ trợ Khách hàng</h4></div>
+          <div class="card-body" style="padding:12px;">
+            <nav class="toc-list" id="policy-nav-list" aria-label="Danh mục chính sách và hướng dẫn"></nav>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body stack-sm">
+            <h4>Cần hỗ trợ trực tiếp?</h4>
+            <p class="text-xs text-secondary">Đội ngũ chuyên viên Bình Vũ sẵn sàng giải đáp thắc mắc về đăng ký khóa học, xuất hóa đơn VAT hoặc tư vấn chuyên sâu 1-1.</p>
+            <div class="flex-wrap gap-2 mt-1">
+              <button type="button" class="btn btn-primary btn-sm" data-modal-open="modal-consult">Tư vấn 1-1</button>
+              <a href="contact.html" class="btn btn-outline btn-sm">Trang Liên hệ</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="bv-footer"></div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/app.js"></script>
+  <script>
+    (function () {
+      const docs = (window.BV_DATA && window.BV_DATA.policies) || [];
+      if (!docs.length) return;
+
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('doc') || docs[0].slug;
+      const currentIdx = Math.max(0, docs.findIndex((d) => d.slug === slug));
+      const doc = docs[currentIdx];
+
+      document.title = `${doc.navLabel} — Chị Gái Kế Toán`;
+      document.getElementById('policy-badge').textContent = doc.badge;
+      document.getElementById('policy-author').textContent = doc.author;
+      document.getElementById('policy-date').textContent = doc.updatedAt;
+      document.getElementById('policy-title').textContent = doc.title;
+      document.getElementById('policy-summary').textContent = doc.summary;
+      document.getElementById('policy-sec-count').textContent = `${doc.sections.length} phần`;
+
+      document.getElementById('policy-prose').innerHTML = doc.sections.map((sec) => `
+        <section id="${sec.id}">
+          <h2>${sec.heading}</h2>
+          ${sec.paragraphs.map((p, idx) => `<p${idx > 0 ? ' class="mt-2"' : ''}>${p}</p>`).join('')}
+        </section>
+      `).join('');
+
+      document.getElementById('policy-toc').innerHTML = doc.sections.map((sec, idx) => `
+        <a href="#${sec.id}" class="toc-link ${idx === 0 ? 'is-active' : ''}">
+          <span class="toc-num">${idx + 1}</span>
+          <span>${sec.tocLabel}</span>
+        </a>
+      `).join('');
+
+      document.getElementById('policy-nav-list').innerHTML = docs.map((item, idx) => `
+        <a href="policy.html?doc=${item.slug}" class="toc-link ${item.slug === doc.slug ? 'is-active' : ''}">
+          <span class="toc-num">${idx + 1}</span>
+          <span>${item.navLabel}</span>
+        </a>
+      `).join('');
+
+      const prevDoc = docs[(currentIdx - 1 + docs.length) % docs.length];
+      const nextDoc = docs[(currentIdx + 1) % docs.length];
+      document.getElementById('policy-pager').innerHTML = `
+        <a href="policy.html?doc=${prevDoc.slug}" class="pager-btn">
+          <span class="pager-label">← Tài liệu trước</span>
+          <span class="pager-title">${prevDoc.navLabel}</span>
+        </a>
+        <a href="policy.html?doc=${nextDoc.slug}" class="pager-btn is-next">
+          <span class="pager-label">Tài liệu tiếp →</span>
+          <span class="pager-title">${nextDoc.navLabel}</span>
+        </a>
+      `;
+    })();
+  </script>
+</body>
+</html>

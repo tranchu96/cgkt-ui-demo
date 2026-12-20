@@ -150,6 +150,14 @@
       `).join('');
     }
 
+    const topicParam = (new URLSearchParams(window.location.search).get('topic') || '').toLowerCase();
+    if (topicParam === 'workshop') {
+      activeTopic = 'Sự kiện & Hội thảo';
+      document.querySelectorAll('#news-topics button').forEach((b) => {
+        b.className = b.dataset.topic === activeTopic ? 'btn btn-primary btn-sm' : 'btn btn-outline btn-sm';
+      });
+    }
+
     document.querySelectorAll('#news-topics button').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#news-topics button').forEach(b => b.className = 'btn btn-outline btn-sm');

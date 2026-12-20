@@ -35,6 +35,7 @@
               </button>
               <ul class="bv-select-menu" role="listbox">
                 <li class="bv-select-option is-selected" role="option" data-value="all">Tất cả chuyên mục</li>
+                <li class="bv-select-option" role="option" data-value="Workshop chuyên đề">Workshop chuyên đề</li>
                 <li class="bv-select-option" role="option" data-value="Thông tư & Chuẩn mực">Thông tư & Chuẩn mực</li>
                 <li class="bv-select-option" role="option" data-value="Thuế Doanh nghiệp">Thuế Doanh nghiệp</li>
                 <li class="bv-select-option" role="option" data-value="Hộ kinh doanh">Hộ kinh doanh</li>
@@ -119,6 +120,26 @@
           </div>
         </article>
       `).join('') : `<div class="card" style="grid-column:1/-1;"><div class="card-body text-center">Không tìm thấy khóa học phù hợp.</div></div>`;
+    }
+
+    const catParamMap = {
+      workshop: 'Workshop chuyên đề',
+      tt99: 'Thông tư & Chuẩn mực',
+      thue: 'Thuế Doanh nghiệp',
+      hkd: 'Hộ kinh doanh',
+      bctc: 'Báo cáo tài chính'
+    };
+    const initialCat = catParamMap[(new URLSearchParams(window.location.search).get('cat') || '').toLowerCase()];
+    if (initialCat) {
+      filterEl.value = initialCat;
+      const dd = filterEl.closest('[data-dropdown]');
+      if (dd) {
+        const lbl = dd.querySelector('.bv-select-label');
+        if (lbl) lbl.textContent = initialCat;
+        dd.querySelectorAll('.bv-select-option').forEach((opt) => {
+          opt.classList.toggle('is-selected', opt.dataset.value === initialCat);
+        });
+      }
     }
 
     [searchEl, filterEl, sortEl].forEach(el => el.addEventListener('input', renderCatalog));

@@ -59,37 +59,70 @@
               <div class="nav-item">
                 <a href="${ROOT}02-public-portal/about.html" class="nav-link">Giới thiệu</a>
               </div>
-              <div class="nav-item">
-                <a href="${ROOT}02-public-portal/courses.html" class="nav-link">Khóa học ▾</a>
-                <div class="mega-menu">
-                  <a href="${ROOT}02-public-portal/courses.html?cat=tt99" class="mega-card">
-                    <div class="mega-icon">99</div>
-                    <div>
-                      <div class="font-bold text-sm">Thông tư 99/2025 & TT 133</div>
-                      <div class="text-xs text-muted">Cập nhật chế độ kế toán mới nhất</div>
+              <div class="nav-item has-mega">
+                <a href="${ROOT}02-public-portal/courses.html" class="nav-link">
+                  <span>Khóa học</span>
+                  <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </a>
+                <div class="mega-menu" role="region" aria-label="Danh mục khóa học">
+                  <div class="mega-intro">
+                    <div class="mega-intro-icon" aria-hidden="true">
+                      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                      </svg>
                     </div>
-                  </a>
-                  <a href="${ROOT}02-public-portal/courses.html?cat=thue" class="mega-card">
-                    <div class="mega-icon">AI</div>
-                    <div>
-                      <div class="font-bold text-sm">Thuế DN & AI Kế toán</div>
-                      <div class="text-xs text-muted">Luật Thuế TNDN 67 & Quản lý Thuế 108</div>
-                    </div>
-                  </a>
-                  <a href="${ROOT}02-public-portal/courses.html?cat=hkd" class="mega-card">
-                    <div class="mega-icon">HKD</div>
-                    <div>
-                      <div class="font-bold text-sm">Thuế Hộ Kinh Doanh 2026</div>
-                      <div class="text-xs text-muted">Nhà thuốc, Spa/Clinic, Bán lẻ</div>
-                    </div>
-                  </a>
-                  <a href="${ROOT}02-public-portal/courses.html?cat=bctc" class="mega-card">
-                    <div class="mega-icon">BCTC</div>
-                    <div>
-                      <div class="font-bold text-sm">Phân tích & Kiểm soát BCTC</div>
-                      <div class="text-xs text-muted">Kinh nghiệm 23 năm CFO thực chiến</div>
-                    </div>
-                  </a>
+                    <h3 class="mega-intro-title">Khóa học</h3>
+                    <p class="mega-intro-desc">Các chương trình đào tạo thực chiến dành cho kế toán và chủ doanh nghiệp.</p>
+                  </div>
+                  <div class="mega-list">
+                    <a href="${ROOT}02-public-portal/courses.html?cat=workshop" class="mega-list-item">
+                      <span class="mega-list-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                          <circle cx="9" cy="7" r="4"/>
+                          <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                      </span>
+                      <span class="mega-list-label">Workshop</span>
+                      <svg class="mega-list-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                    </a>
+                    <a href="${ROOT}02-public-portal/courses.html?cat=bctc" class="mega-list-item">
+                      <span class="mega-list-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                          <path d="M9 22v-4h6v4"/>
+                          <path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>
+                        </svg>
+                      </span>
+                      <span class="mega-list-label">Lớp dành cho Chủ doanh nghiệp</span>
+                      <svg class="mega-list-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                    </a>
+                    <a href="${ROOT}02-public-portal/courses.html?cat=thue" class="mega-list-item">
+                      <span class="mega-list-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="16" height="20" x="4" y="2" rx="2"/>
+                          <line x1="8" x2="16" y1="6" y2="6"/>
+                          <line x1="16" x2="16" y1="14" y2="18"/>
+                          <path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/>
+                        </svg>
+                      </span>
+                      <span class="mega-list-label">Lớp dành cho Kế toán doanh nghiệp</span>
+                      <svg class="mega-list-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                    </a>
+                    <a href="${ROOT}02-public-portal/courses.html?cat=hkd" class="mega-list-item">
+                      <span class="mega-list-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+                          <polyline points="14 2 14 8 20 8"/>
+                          <path d="M8 13h2v4H8zM12 11h2v6h-2zM16 14h0"/>
+                        </svg>
+                      </span>
+                      <span class="mega-list-label">Lớp dành cho Kế toán Hộ kinh doanh</span>
+                      <svg class="mega-list-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                    </a>
+                  </div>
                 </div>
               </div>
               <div class="nav-item">
@@ -165,52 +198,107 @@
 
       const footerHost = document.getElementById('bv-footer');
       if (footerHost) {
+        const iconCheck = `<svg class="footer-item-icon is-check" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8.5" fill="currentColor"/><path d="M6.4 10.2 8.8 12.6 13.7 7.6" stroke="#082334" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+        const iconPhone = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
+        const iconMail = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`;
+        const iconInfo = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>`;
+        const iconUser = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`;
+        const iconCalendar = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>`;
+        const iconFolder = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>`;
+        const iconHeadset = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`;
+        const iconChat = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>`;
+        const iconGuide = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><path d="M8 15h5"/></svg>`;
+        const iconCard = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>`;
+        const iconShield = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>`;
+        const iconDoc = `<svg class="footer-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M8 13h8"/><path d="M8 17h6"/></svg>`;
+
         footerHost.innerHTML = `
         <footer class="site-footer">
           <div class="container">
             <div class="footer-grid">
-              <div>
-                <img src="${ROOT}media/images/logo-binhvu.png" alt="Bình Vũ — Đam mê dẫn lối thành công" style="height:48px;width:auto;border-radius:8px;margin-bottom:14px;" />
-                <h4 style="color:#BEF264;">Công ty TNHH Tư vấn & Đào tạo Quản trị Doanh nghiệp Bình Vũ</h4>
-                <p class="text-sm mb-3">MST: 0108555173 • Giám đốc: Ms. Vũ Thị Bình (Chị Gái Kế Toán — 279K+ người theo dõi). Hơn 23 năm kinh nghiệm thực chiến Kế toán — Thuế — Tài chính.</p>
-                <p class="text-xs">📍 Tòa nhà HH2C, KĐT Linh Đàm, Hoàng Mai & Số 3, Ngõ 31/18m, Hà Đông, Hà Nội</p>
-                <p class="text-xs mt-2">📞 Hotline: 0986 213 681 • ✉ binh.vu@ketoanbinhvu.vn</p>
-                <div class="flex-wrap gap-2 mt-3">
-                  <a href="https://www.facebook.com/BinhVuACC" target="_blank" rel="noopener" class="badge badge-navy">Facebook (279K)</a>
-                  <a href="https://www.tiktok.com/@chi.gai.ke.toan" target="_blank" rel="noopener" class="badge badge-primary">TikTok</a>
-                  <a href="https://www.youtube.com/@ChigaiKetoan" target="_blank" rel="noopener" class="badge badge-danger">YouTube</a>
+              <div class="footer-col footer-col-brand">
+                <a href="${ROOT}02-public-portal/home.html" class="footer-brand">
+                  <svg class="footer-tree-icon" viewBox="0 0 48 48" fill="none" stroke="#BEF264" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M24 44V22"/>
+                    <path d="M20 44h8"/>
+                    <path d="M24 31l-7-6"/>
+                    <path d="M24 28l7-5"/>
+                    <path d="M24 22l-4-6"/>
+                    <path d="M24 22l4-6"/>
+                    <path d="M15 33c-4.5 0-8-3.2-8-7.4 0-3.1 2-5.8 4.8-6.9-.4-3.7 2.4-7 6.2-7.3 1.4-2.8 4.2-4.4 7-4.4s5.6 1.6 7 4.4c3.8.3 6.6 3.6 6.2 7.3 2.8 1.1 4.8 3.8 4.8 6.9 0 4.2-3.5 7.4-8 7.4"/>
+                    <path d="M13.5 21.5c1.5-.8 3.3-.6 4.6.4"/>
+                    <path d="M30 21c1.3-1 3.1-1.2 4.6-.4"/>
+                    <path d="M19.5 15.5c1.3-1.1 3-1.4 4.5-.8"/>
+                    <path d="M24 14.7c1.5-.6 3.2-.3 4.5.8"/>
+                    <path d="M18 33h12"/>
+                  </svg>
+                  <div class="footer-brand-meta">
+                    <div class="footer-brand-title">Chị Gái Kế Toán</div>
+                    <span class="footer-tagline">Đào tạo – Tư vấn – Chia sẻ</span>
+                  </div>
+                </a>
+                <p class="footer-desc">Nền tảng đào tạo, tư vấn và chia sẻ kiến thức Kế toán – Thuế – Tài chính dành cho kế toán, chủ doanh nghiệp và hộ kinh doanh.</p>
+                <div class="footer-contact-list">
+                  <a href="tel:0986213681" class="footer-contact-item">
+                    ${iconPhone}
+                    <span>Hotline: <strong>0986 213 681</strong></span>
+                  </a>
+                  <a href="mailto:binh.vu@ketoanbinhvu.vn" class="footer-contact-item">
+                    ${iconMail}
+                    <span>Email: <strong>binh.vu@ketoanbinhvu.vn</strong></span>
+                  </a>
+                </div>
+                <div class="footer-social-row">
+                  <a href="https://www.facebook.com/BinhVuACC" target="_blank" rel="noopener noreferrer" class="footer-social-pill is-fb">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12c0-5.52-4.48-10-10-10z"/></svg>
+                    <span>Facebook</span>
+                  </a>
+                  <a href="https://www.tiktok.com/@chi.gai.ke.toan" target="_blank" rel="noopener noreferrer" class="footer-social-pill is-tiktok">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.7a8.18 8.18 0 0 0 4.78 1.54V6.79a4.85 4.85 0 0 1-1.01-.1z"/></svg>
+                    <span>TikTok</span>
+                  </a>
+                  <a href="https://www.youtube.com/@ChigaiKetoan" target="_blank" rel="noopener noreferrer" class="footer-social-pill is-yt">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.01 3.01 0 0 0-2.12-2.13C19.5 3.56 12 3.56 12 3.56s-7.5 0-9.38.51A3.01 3.01 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3.01 3.01 0 0 0 2.12 2.13c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.01 3.01 0 0 0 2.12-2.13A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.27 3.6-6.27 3.6z"/></svg>
+                    <span>YouTube</span>
+                  </a>
                 </div>
               </div>
-              <div>
-                <h4>Chương trình Đào tạo</h4>
-                <a href="${ROOT}02-public-portal/courses.html" class="footer-link">Thông tư 99/2025 & TT 133</a>
-                <a href="${ROOT}02-public-portal/courses.html" class="footer-link">Thuế Doanh nghiệp & AI 2026</a>
-                <a href="${ROOT}02-public-portal/courses.html" class="footer-link">Thuế Hộ kinh doanh & Nhà thuốc</a>
-                <a href="${ROOT}02-public-portal/courses.html" class="footer-link">Phân tích & Kiểm soát BCTC</a>
+
+              <div class="footer-col">
+                <h4>Chương trình đào tạo</h4>
+                <ul class="footer-link-list">
+                  <li><a href="${ROOT}02-public-portal/news.html?topic=workshop" class="footer-icon-link">${iconCheck}<span>Workshop chuyên đề</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/courses.html?cat=bctc" class="footer-icon-link">${iconCheck}<span>Lớp dành cho chủ doanh nghiệp</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/courses.html?cat=thue" class="footer-icon-link">${iconCheck}<span>Lớp dành cho kế toán doanh nghiệp</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/courses.html?cat=hkd" class="footer-icon-link">${iconCheck}<span>Lớp dành cho kế toán hộ kinh doanh</span></a></li>
+                </ul>
               </div>
-              <div>
-                <h4>Hệ sinh thái & Tài nguyên</h4>
-                <a href="${ROOT}02-public-portal/about.html" class="footer-link">Hồ sơ Chuyên gia Ms. Bình Vũ</a>
-                <a href="${ROOT}02-public-portal/news.html" class="footer-link">Hội thảo MISA, Hoàng Đức, Song Cát</a>
-                <a href="${ROOT}02-public-portal/resources.html" class="footer-link">Ebook & Template Excel miễn phí</a>
-                <a href="${ROOT}03-student-portal/my-courses.html" class="footer-link">Cổng Học viên (LMS)</a>
+
+              <div class="footer-col">
+                <h4>Thông tin &amp; Tài nguyên</h4>
+                <ul class="footer-link-list">
+                  <li><a href="${ROOT}02-public-portal/about.html" class="footer-icon-link">${iconInfo}<span>Giới thiệu</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/about.html#expert-profile" class="footer-icon-link">${iconUser}<span>Hồ sơ chuyên gia</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/news.html" class="footer-icon-link">${iconCalendar}<span>Tin tức &amp; Sự kiện</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/resources.html" class="footer-icon-link">${iconFolder}<span>Kho tài nguyên</span></a></li>
+                  <li><button type="button" class="footer-icon-link" data-modal-open="modal-consult">${iconHeadset}<span>Tư vấn chuyên sâu 1-1</span></button></li>
+                </ul>
               </div>
-              <div>
-                <h4>Chứng nhận & Đối tác</h4>
-                <div class="flex-wrap gap-2 mb-3">
-                  <span class="badge badge-primary">Đối tác MISA</span>
-                  <span class="badge badge-navy">Softdreams</span>
-                  <span class="badge badge-accent">Chứng nhận Đào tạo</span>
-                </div>
-                <p class="text-xs">Đồng hành truyền thông cùng Thời sự HTV9, Báo Chính Phủ, Tuổi Trẻ, CafeF, Cafebiz, Đầu tư Chứng khoán.</p>
+
+              <div class="footer-col">
+                <h4>Hỗ trợ khách hàng</h4>
+                <ul class="footer-link-list">
+                  <li><a href="${ROOT}02-public-portal/contact.html" class="footer-icon-link">${iconChat}<span>Liên hệ</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/policy.html?doc=huong-dan-dang-ky" class="footer-icon-link">${iconGuide}<span>Hướng dẫn đăng ký</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/policy.html?doc=chinh-sach-thanh-toan" class="footer-icon-link">${iconCard}<span>Chính sách thanh toán</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/policy.html?doc=chinh-sach-bao-mat" class="footer-icon-link">${iconShield}<span>Chính sách bảo mật</span></a></li>
+                  <li><a href="${ROOT}02-public-portal/policy.html?doc=dieu-khoan-su-dung" class="footer-icon-link">${iconDoc}<span>Điều khoản sử dụng</span></a></li>
+                </ul>
               </div>
             </div>
-            <div class="flex-between mt-6 text-xs" style="color:#94A3B8;flex-wrap:wrap;">
-              <span>© 2026 Bình Vũ | Chị Gái Kế Toán. Bản quyền giao diện theo HĐ 20261201/BV-MR.CHU.</span>
-              <div class="flex gap-4">
-                <a href="${ROOT}tokens/tokens.html">Design Tokens</a>
-                <a href="${ROOT}INDEX.html">Sitemap Màn hình</a>
-              </div>
+
+            <div class="footer-bottom">
+              <span>© 2026 Chị Gái Kế Toán. Bản quyền thuộc về Chị Gái Kế Toán.</span>
             </div>
           </div>
         </footer>`;
@@ -505,6 +593,26 @@
 
     /* === INTERACTIONS === */
     initInteractions() {
+      // Align Mega Menu upward caret directly under trigger link
+      const megaItem = document.querySelector('.nav-item.has-mega');
+      if (megaItem) {
+        const trigger = megaItem.querySelector('.nav-link');
+        const panel = megaItem.querySelector('.mega-menu');
+        const syncMegaCaret = () => {
+          if (!trigger || !panel) return;
+          const tRect = trigger.getBoundingClientRect();
+          const pRect = panel.getBoundingClientRect();
+          if (!pRect.width) return;
+          const offset = Math.round(tRect.left + tRect.width / 2 - pRect.left);
+          const clamped = Math.max(32, Math.min(pRect.width - 32, offset));
+          panel.style.setProperty('--mega-caret-left', `${clamped}px`);
+        };
+        megaItem.addEventListener('mouseenter', syncMegaCaret);
+        megaItem.addEventListener('focusin', syncMegaCaret);
+        window.addEventListener('resize', syncMegaCaret);
+        requestAnimationFrame(syncMegaCaret);
+      }
+
       // User dropdown
       document.addEventListener('click', (e) => {
         const btn = document.getElementById('bv-user-btn');
@@ -733,27 +841,58 @@
       // Realtime Form Validation
       document.querySelectorAll('form[data-validate-form]').forEach((form) => {
         const validateField = (field) => {
-          const err = field.parentElement.querySelector('.form-error');
-          const valid = field.checkValidity();
-          field.classList.toggle('is-invalid', !valid);
-          field.classList.toggle('is-valid', valid && field.value.trim() !== '');
+          const dd = field.closest('[data-dropdown]');
+          const ddTrigger = dd ? dd.querySelector('.bv-select-trigger') : null;
+          const visualTarget = ddTrigger || field;
+          const group = field.closest('.form-group') || field.parentElement;
+          const err = group ? group.querySelector('.form-error') : null;
+          const isDropdownRequired = field.type === 'hidden' && field.dataset.required === 'true';
+          const valid = isDropdownRequired ? field.value.trim() !== '' : field.checkValidity();
+          visualTarget.classList.toggle('is-invalid', !valid);
+          visualTarget.classList.toggle('is-valid', valid && field.value.trim() !== '');
           if (err) err.classList.toggle('show', !valid);
           return valid;
         };
         form.querySelectorAll('input, select, textarea').forEach((el) => {
           el.addEventListener('input', () => validateField(el));
-          el.addEventListener('blur', () => validateField(el));
+          if (el.type !== 'hidden') {
+            el.addEventListener('blur', () => validateField(el));
+          }
         });
         form.addEventListener('submit', (e) => {
           e.preventDefault();
           let ok = true;
+          let firstInvalid = null;
           form.querySelectorAll('input, select, textarea').forEach((el) => {
-            if (!validateField(el)) ok = false;
+            if (!validateField(el)) {
+              ok = false;
+              if (!firstInvalid) {
+                const ddTrigger = el.closest('[data-dropdown]')?.querySelector('.bv-select-trigger');
+                firstInvalid = ddTrigger || el;
+              }
+            }
           });
-          if (!ok) { BV.toast('Vui lòng kiểm tra lại các trường thông tin còn thiếu.'); return; }
+          if (!ok) {
+            BV.toast('Vui lòng kiểm tra lại các trường thông tin còn thiếu.');
+            if (firstInvalid && typeof firstInvalid.focus === 'function') firstInvalid.focus();
+            return;
+          }
           BV.toast('Gửi thông tin thành công! Chuyên viên Bình Vũ sẽ liên hệ trong 15 phút.');
           form.reset();
-          form.querySelectorAll('.is-valid').forEach((el) => el.classList.remove('is-valid'));
+          form.querySelectorAll('.is-valid, .is-invalid').forEach((el) => el.classList.remove('is-valid', 'is-invalid'));
+          form.querySelectorAll('[data-dropdown]').forEach((dd) => {
+            const hidden = dd.querySelector('input[type="hidden"]');
+            const label = dd.querySelector('.bv-select-label');
+            const defaultVal = hidden ? (hidden.dataset.defaultValue ?? '') : '';
+            if (hidden) hidden.value = defaultVal;
+            if (label && label.dataset.placeholder) {
+              label.textContent = label.dataset.placeholder;
+              label.classList.toggle('is-placeholder', defaultVal === '');
+            }
+            dd.querySelectorAll('.bv-select-option').forEach((opt) => {
+              opt.classList.toggle('is-selected', (opt.dataset.value ?? '') === defaultVal);
+            });
+          });
           const modal = form.closest('.modal-backdrop');
           if (modal) modal.classList.remove('show');
         });
@@ -886,6 +1025,38 @@
       });
 
       // Custom Styled Dropdown ([data-dropdown])
+      const closeAllDropdowns = (exceptEl) => {
+        document.querySelectorAll('[data-dropdown].open').forEach((el) => {
+          if (el === exceptEl) return;
+          el.classList.remove('open');
+          const btn = el.querySelector('.bv-select-trigger');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        });
+      };
+
+      const selectDropdownOption = (option, closeMenu = true) => {
+        const dd = option.closest('[data-dropdown]');
+        const input = dd.querySelector('input[type="hidden"]');
+        const label = dd.querySelector('.bv-select-label');
+        const btn = dd.querySelector('.bv-select-trigger');
+        dd.querySelectorAll('.bv-select-option').forEach((opt) => opt.classList.remove('is-selected'));
+        option.classList.add('is-selected');
+        const nextVal = option.dataset.value ?? option.textContent.trim();
+        if (label) {
+          label.textContent = option.textContent.trim();
+          label.classList.toggle('is-placeholder', nextVal === '');
+        }
+        if (input) {
+          input.value = nextVal;
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+          input.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+        if (closeMenu) {
+          dd.classList.remove('open');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+      };
+
       document.addEventListener('click', (e) => {
         const trigger = e.target.closest('.bv-select-trigger');
         const option = e.target.closest('.bv-select-option');
@@ -893,11 +1064,7 @@
         if (trigger) {
           const dd = trigger.closest('[data-dropdown]');
           const wasOpen = dd.classList.contains('open');
-          document.querySelectorAll('[data-dropdown].open').forEach((el) => {
-            el.classList.remove('open');
-            const btn = el.querySelector('.bv-select-trigger');
-            if (btn) btn.setAttribute('aria-expanded', 'false');
-          });
+          closeAllDropdowns();
           if (!wasOpen) {
             dd.classList.add('open');
             trigger.setAttribute('aria-expanded', 'true');
@@ -906,83 +1073,94 @@
         }
 
         if (option) {
-          const dd = option.closest('[data-dropdown]');
-          const input = dd.querySelector('input[type="hidden"]');
-          const label = dd.querySelector('.bv-select-label');
-          const btn = dd.querySelector('.bv-select-trigger');
-          dd.querySelectorAll('.bv-select-option').forEach((opt) => opt.classList.remove('is-selected'));
-          option.classList.add('is-selected');
-          if (label) label.textContent = option.textContent.trim();
-          if (input) {
-            input.value = option.dataset.value ?? option.textContent.trim();
-            input.dispatchEvent(new Event('input', { bubbles: true }));
-            input.dispatchEvent(new Event('change', { bubbles: true }));
-          }
-          dd.classList.remove('open');
-          if (btn) btn.setAttribute('aria-expanded', 'false');
+          selectDropdownOption(option, true);
           return;
         }
 
         if (!e.target.closest('[data-dropdown]')) {
-          document.querySelectorAll('[data-dropdown].open').forEach((el) => {
-            el.classList.remove('open');
-            const btn = el.querySelector('.bv-select-trigger');
-            if (btn) btn.setAttribute('aria-expanded', 'false');
-          });
+          closeAllDropdowns();
         }
       });
 
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
-          document.querySelectorAll('[data-dropdown].open').forEach((el) => {
-            el.classList.remove('open');
-            const btn = el.querySelector('.bv-select-trigger');
-            if (btn) btn.setAttribute('aria-expanded', 'false');
-          });
+          closeAllDropdowns();
+          return;
+        }
+        const dd = document.activeElement?.closest('[data-dropdown]');
+        if (!dd) return;
+        const trigger = dd.querySelector('.bv-select-trigger');
+        const options = Array.from(dd.querySelectorAll('.bv-select-option'));
+        if (!options.length) return;
+
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          if (!dd.classList.contains('open')) {
+            closeAllDropdowns(dd);
+            dd.classList.add('open');
+            if (trigger) trigger.setAttribute('aria-expanded', 'true');
+          }
+          const curIdx = options.findIndex((opt) => opt.classList.contains('is-selected'));
+          const delta = e.key === 'ArrowDown' ? 1 : -1;
+          const nextIdx = curIdx < 0 ? 0 : (curIdx + delta + options.length) % options.length;
+          selectDropdownOption(options[nextIdx], false);
+        } else if (e.key === 'Enter' && dd.classList.contains('open')) {
+          e.preventDefault();
+          dd.classList.remove('open');
+          if (trigger) trigger.setAttribute('aria-expanded', 'false');
         }
       });
 
+      BV.initToc();
+    },
+
+    initToc() {
       // Advanced TOC: Smooth scroll offset for sticky header + Scrollspy active sync
       const tocLinks = Array.from(document.querySelectorAll('[data-toc] .toc-link[href^="#"]'));
-      if (tocLinks.length) {
-        const getHeaderOffset = () => {
-          const hdr = document.getElementById('bv-header') || document.querySelector('.site-header');
-          return (hdr ? hdr.getBoundingClientRect().height : 76) + 22;
-        };
-        const setActiveToc = (id) => {
-          tocLinks.forEach((lnk) => lnk.classList.toggle('is-active', lnk.getAttribute('href') === `#${id}`));
-        };
+      if (!tocLinks.length) return;
+      const getHeaderOffset = () => {
+        const hdr = document.getElementById('bv-header') || document.querySelector('.site-header');
+        return (hdr ? hdr.getBoundingClientRect().height : 76) + 22;
+      };
+      const setActiveToc = (id) => {
+        tocLinks.forEach((lnk) => lnk.classList.toggle('is-active', lnk.getAttribute('href') === `#${id}`));
+      };
 
-        tocLinks.forEach((lnk) => {
-          lnk.addEventListener('click', (e) => {
-            const id = lnk.getAttribute('href').slice(1);
-            const target = document.getElementById(id);
-            if (!target) return;
-            e.preventDefault();
-            const top = target.getBoundingClientRect().top + window.scrollY - getHeaderOffset();
-            window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
-            setActiveToc(id);
-          });
+      tocLinks.forEach((lnk) => {
+        if (lnk.dataset.tocBound) return;
+        lnk.dataset.tocBound = '1';
+        lnk.addEventListener('click', (e) => {
+          const id = lnk.getAttribute('href').slice(1);
+          const target = document.getElementById(id);
+          if (!target) return;
+          e.preventDefault();
+          const top = target.getBoundingClientRect().top + window.scrollY - getHeaderOffset();
+          window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+          setActiveToc(id);
         });
+      });
 
-        const sections = tocLinks
-          .map((lnk) => document.getElementById(lnk.getAttribute('href').slice(1)))
-          .filter(Boolean);
+      const sections = tocLinks
+        .map((lnk) => document.getElementById(lnk.getAttribute('href').slice(1)))
+        .filter(Boolean);
 
-        const updateSpy = () => {
-          const offset = getHeaderOffset() + 24;
-          let current = sections[0]?.id;
-          for (const sec of sections) {
-            if (sec.getBoundingClientRect().top <= offset) current = sec.id;
-          }
-          if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40 && sections.length) {
-            current = sections[sections.length - 1].id;
-          }
-          if (current) setActiveToc(current);
-        };
-        window.addEventListener('scroll', updateSpy, { passive: true });
-        updateSpy();
+      const updateSpy = () => {
+        const offset = getHeaderOffset() + 24;
+        let current = sections[0]?.id;
+        for (const sec of sections) {
+          if (sec.getBoundingClientRect().top <= offset) current = sec.id;
+        }
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40 && sections.length) {
+          current = sections[sections.length - 1].id;
+        }
+        if (current) setActiveToc(current);
+      };
+      if (!BV._tocScrollBound) {
+        BV._tocScrollBound = true;
+        window.addEventListener('scroll', () => BV._activeTocSpy && BV._activeTocSpy(), { passive: true });
       }
+      BV._activeTocSpy = updateSpy;
+      updateSpy();
     }
   };
 
