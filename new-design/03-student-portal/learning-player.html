@@ -107,19 +107,70 @@
             </div>
           </div>
 
-          <!-- Khối gửi nhận xét đánh giá khóa học -->
-          <div class="card">
-            <div class="card-header"><h3>Gửi Nhận xét & Đánh giá Khóa học</h3></div>
-            <form class="card-body" data-validate-form>
-              <div class="flex-wrap gap-2 mb-3" id="star-rating">
-                <button type="button" class="btn btn-outline btn-sm" onclick="BV.toast('Bạn đã chọn 5 sao ★')">★★★★★ (5/5)</button>
-                <button type="button" class="btn btn-outline btn-sm" onclick="BV.toast('Bạn đã chọn 4 sao ★')">★★★★☆ (4/5)</button>
+          <!-- Khối Hỏi – Đáp nội dung bài giảng -->
+          <!-- [BACKEND_SLOT: lecture_qa_form] -->
+          <div class="card qa-card">
+            <form class="card-body" id="bv-lecture-qa-form" novalidate>
+              <input type="hidden" id="qa-lesson-id" name="lessonId" value="2.2" />
+
+              <div class="qa-header">
+                <div class="qa-header-main">
+                  <div class="qa-icon-box" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                      <circle cx="9" cy="12" r="0.8" fill="currentColor" />
+                      <circle cx="12" cy="12" r="0.8" fill="currentColor" />
+                      <circle cx="15" cy="12" r="0.8" fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="qa-title">Hỏi – Đáp nội dung bài giảng</h3>
+                    <p class="qa-subtitle">Bạn chưa hiểu nội dung trong bài giảng này? Hãy gửi câu hỏi để được hỗ trợ.</p>
+                  </div>
+                </div>
+                <span class="badge badge-primary" id="qa-lesson-badge">Bài 2.2</span>
               </div>
-              <div class="form-group">
-                <textarea class="textarea" required minlength="5" placeholder="Chia sẻ cảm nhận của bạn về bài giảng của Ms. Bình Vũ..."></textarea>
-                <span class="form-error">Vui lòng nhập nhận xét tối thiểu 5 ký tự.</span>
+
+              <div class="qa-notice-bar">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4" />
+                  <path d="M12 8h.01" />
+                </svg>
+                <span><strong>Lưu ý:</strong> Chỉ tiếp nhận câu hỏi liên quan trực tiếp đến nội dung bài giảng đang xem.</span>
               </div>
-              <button type="submit" class="btn btn-primary btn-sm">Gửi đánh giá</button>
+
+              <div class="form-group mb-0">
+                <label class="form-label" for="qa-question">Nội dung câu hỏi <span class="req">*</span></label>
+                <textarea class="textarea qa-textarea" id="qa-question" name="question" required minlength="5" placeholder="Bạn vui lòng nêu rõ nội dung chưa hiểu, phần nào còn vướng mắc trong bài giảng..."></textarea>
+                <span class="form-error" id="qa-question-error">Vui lòng nhập nội dung câu hỏi (tối thiểu 5 ký tự).</span>
+              </div>
+
+              <div class="qa-footer">
+                <div class="qa-attach-area">
+                  <input type="file" id="qa-file-input" accept="image/png,image/jpeg,image/webp,application/pdf" hidden />
+                  <button type="button" class="btn btn-outline qa-attach-btn" id="qa-attach-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+                    </svg>
+                    <span>Đính kèm (nếu có)</span>
+                  </button>
+                  <span class="text-xs text-muted" id="qa-file-hint">Hỗ trợ ảnh, PDF (tối đa 10MB)</span>
+                  <span class="qa-file-chip" id="qa-file-chip" hidden>
+                    <span class="qa-file-name" id="qa-file-name"></span>
+                    <button type="button" class="qa-file-remove" id="qa-file-remove" aria-label="Gỡ tệp đính kèm">✕</button>
+                  </span>
+                </div>
+
+                <button type="submit" class="btn btn-primary qa-submit-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z" />
+                    <path d="M22 2 11 13" />
+                  </svg>
+                  <span>Gửi câu hỏi để được hỗ trợ</span>
+                </button>
+              </div>
+              <span class="form-error mt-2" id="qa-file-error"></span>
             </form>
           </div>
         </div>

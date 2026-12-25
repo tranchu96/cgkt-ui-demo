@@ -26,6 +26,7 @@ window.BV_DATA = {
       id: "tt99-2025",
       title: "Làm chủ Thông tư 99/2025/TT-BTC & Chuyển đổi từ TT200",
       category: "Thông tư & Chuẩn mực",
+      courseType: "Kế toán DN",
       price: 1890000,
       oldPrice: 2800000,
       discount: "-32%",
@@ -45,6 +46,7 @@ window.BV_DATA = {
       id: "ai-tax-2026",
       title: "Ứng dụng AI trong Kế toán & Quyết toán Thuế Doanh nghiệp 2026",
       category: "Thuế Doanh nghiệp",
+      courseType: "Workshop",
       price: 2150000,
       oldPrice: 3200000,
       discount: "-33%",
@@ -64,6 +66,7 @@ window.BV_DATA = {
       id: "hkd-2026",
       title: "Quản trị Rủi ro Thuế Hộ Kinh Doanh, Nhà Thuốc & Spa/Clinic 2026",
       category: "Hộ kinh doanh",
+      courseType: "Kế toán HKD",
       price: 1290000,
       oldPrice: 1990000,
       discount: "-35%",
@@ -83,6 +86,7 @@ window.BV_DATA = {
       id: "bctc-thuc-chien",
       title: "Đọc hiểu, Phân tích & Kiểm soát Rủi ro Báo cáo Tài chính",
       category: "Báo cáo tài chính",
+      courseType: "Chủ doanh nghiệp",
       price: 2490000,
       oldPrice: 3500000,
       discount: "-29%",
@@ -102,6 +106,7 @@ window.BV_DATA = {
       id: "tt133-draft",
       title: "Dự thảo thay thế Thông tư 133/2016 & Lựa chọn Chế độ Kế toán SME",
       category: "Thông tư & Chuẩn mực",
+      courseType: "Kế toán DN",
       price: 990000,
       oldPrice: 1500000,
       discount: "-34%",
@@ -121,6 +126,7 @@ window.BV_DATA = {
       id: "ws-thue-2026",
       title: "Workshop: Cập nhật Luật Thuế TNDN 67 & Quản lý Thuế 108/2025",
       category: "Workshop chuyên đề",
+      courseType: "Workshop",
       price: 490000,
       oldPrice: 890000,
       discount: "-45%",
@@ -140,6 +146,7 @@ window.BV_DATA = {
       id: "ws-hkd-nhathuoc",
       title: "Workshop: Chuẩn hóa Hóa đơn & Thuế Hộ kinh doanh Nhà thuốc – Spa",
       category: "Workshop chuyên đề",
+      courseType: "Workshop",
       price: 390000,
       oldPrice: 690000,
       discount: "-43%",
@@ -241,9 +248,9 @@ window.BV_DATA = {
   ],
 
   studentProgress: [
-    { courseId: "tt99-2025", completedLessons: 18, totalLessons: 24, status: "Đang học", lastScore: "9/10" },
-    { courseId: "hkd-2026", completedLessons: 18, totalLessons: 18, status: "Đã hoàn thành", lastScore: "10/10" },
-    { courseId: "ai-tax-2026", completedLessons: 6, totalLessons: 20, status: "Đang học", lastScore: "8/10" }
+    { courseId: "tt99-2025", completedLessons: 18, totalLessons: 24, status: "Đang học", lastScore: "9/10", expiryDate: "30/12/2027" },
+    { courseId: "hkd-2026", completedLessons: 18, totalLessons: 18, status: "Đã hoàn thành", lastScore: "10/10", expiryDate: "30/12/2027" },
+    { courseId: "ai-tax-2026", completedLessons: 6, totalLessons: 20, status: "Đang học", lastScore: "8/10", expiryDate: "30/12/2027" }
   ],
 
   policies: [

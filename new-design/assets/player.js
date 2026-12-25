@@ -28,6 +28,8 @@
   const completeNextBtn = document.getElementById('bv-complete-next');
   const courseBadge = document.getElementById('course-progress-badge');
   const courseBar = document.getElementById('course-progress-bar');
+  const qaLessonIdInput = document.getElementById('qa-lesson-id');
+  const qaLessonBadge = document.getElementById('qa-lesson-badge');
 
   const LESSONS = {
     '1.1': {
@@ -338,6 +340,8 @@
     if (posterTitle) posterTitle.textContent = info.title;
     if (posterDur) posterDur.textContent = `Thời lượng: ${info.dur} • Giảng viên: Ms. Vũ Thị Bình`;
     if (barTitle) barTitle.textContent = info.title;
+    if (qaLessonIdInput) qaLessonIdInput.value = id;
+    if (qaLessonBadge) qaLessonBadge.textContent = `Bài ${id}`;
 
     if (videoSrc && videoEl) {
       useNativeVideo = true;
@@ -493,4 +497,118 @@
   // Init
   loadLesson('2.2', false);
   rafId = requestAnimationFrame(loop);
+
+  // Lecture Q&A Form (Attachment <= 10MB + Validation)
+  const qaForm = document.getElementById('bv-lecture-qa-form');
+  if (qaForm) {
+    const qaQuestion = document.getElementById('qa-question');
+    const qaQuestionErr = document.getElementById('qa-question-error');
+    const qaFileInput = document.getElementById('qa-file-input');
+    const qaAttachBtn = document.getElementById('qa-attach-btn');
+    const qaFileHint = document.getElementById('qa-file-hint');
+    const qaFileChip = document.getElementById('qa-file-chip');
+    const qaFileName = document.getElementById('qa-file-name');
+    const qaFileRemove = document.getElementById('qa-file-remove');
+    const qaFileErr = document.getElementById('qa-file-error');
+
+    const MAX_FILE_BYTES = 10 * 1024 * 1024;
+    const ALLOWED_TYPES = new Set(['image/png', 'image/jpeg', 'image/webp', 'application/pdf']);
+    const ALLOWED_EXT_RE = /\.(png|jpe?g|webp|pdf)$/i;
+    let selectedFile = null;
+
+    const formatFileSize = (bytes) => {
+      if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+      return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+    };
+
+    const clearFileError = () => {
+      if (!qaFileErr) return;
+      qaFileErr.textContent = '';
+      qaFileErr.classList.remove('show');
+    };
+
+    const showFileError = (msg) => {
+      if (qaFileErr) {
+        qaFileErr.textContent = msg;
+        qaFileErr.classList.add('show');
+      }
+      if (window.BV?.toast) BV.toast(msg);
+    };
+
+    const setAttachment = (file) => {
+      selectedFile = file || null;
+      if (selectedFile) {
+        qaFileName.textContent = `${selectedFile.name} (${formatFileSize(selectedFile.size)})`;
+        qaFileChip.hidden = false;
+        qaFileHint.hidden = true;
+      } else {
+        qaFileInput.value = '';
+        qaFileName.textContent = '';
+        qaFileChip.hidden = true;
+        qaFileHint.hidden = false;
+      }
+    };
+
+    const validateQuestion = () => {
+      const val = qaQuestion.value.trim();
+      const valid = val.length >= 5;
+      qaQuestion.classList.toggle('is-invalid', !valid);
+      qaQuestion.classList.toggle('is-valid', valid);
+      if (qaQuestionErr) qaQuestionErr.classList.toggle('show', !valid);
+      return valid;
+    };
+
+    qaQuestion.addEventListener('input', () => {
+      if (qaQuestion.classList.contains('is-invalid') || qaQuestion.value.trim().length >= 5) {
+        validateQuestion();
+      }
+    });
+    qaQuestion.addEventListener('blur', validateQuestion);
+
+    qaAttachBtn.addEventListener('click', () => qaFileInput.click());
+
+    qaFileInput.addEventListener('change', () => {
+      clearFileError();
+      const file = qaFileInput.files?.[0];
+      if (!file) return;
+
+      const isAllowedType = ALLOWED_TYPES.has(file.type) || ALLOWED_EXT_RE.test(file.name);
+      if (!isAllowedType) {
+        setAttachment(null);
+        showFileError('Định dạng không hợp lệ. Vui lòng chọn tệp ảnh (PNG, JPG, WEBP) hoặc PDF.');
+        return;
+      }
+      if (file.size > MAX_FILE_BYTES) {
+        setAttachment(null);
+        showFileError('Tệp vượt quá dung lượng tối đa 10MB.');
+        return;
+      }
+      setAttachment(file);
+    });
+
+    qaFileRemove.addEventListener('click', () => {
+      clearFileError();
+      setAttachment(null);
+    });
+
+    qaForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!validateQuestion()) {
+        if (window.BV?.toast) BV.toast('Vui lòng nhập nội dung câu hỏi tối thiểu 5 ký tự.');
+        qaQuestion.focus();
+        return;
+      }
+      const lessonId = qaLessonIdInput?.value || activeId;
+      const attachNote = selectedFile ? ` (kèm ${selectedFile.name})` : '';
+      if (window.BV?.toast) {
+        BV.toast(`Đã gửi câu hỏi cho Bài ${lessonId}${attachNote}! Giảng viên sẽ hỗ trợ sớm nhất.`);
+      }
+      qaForm.reset();
+      qaQuestion.classList.remove('is-valid', 'is-invalid');
+      if (qaQuestionErr) qaQuestionErr.classList.remove('show');
+      clearFileError();
+      setAttachment(null);
+      if (qaLessonIdInput) qaLessonIdInput.value = activeId;
+    });
+  }
 })();
